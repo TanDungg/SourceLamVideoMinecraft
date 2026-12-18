@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.42,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.42,0:00:04.17,Main,,0,0,0,,{\fad(80,80)}có tiệm bánh sáng đèn suốt đêm tuyết rơi,
+Dialogue: 0,0:00:04.17,0:00:06.44,Quote,,0,0,0,,{\fad(80,80)}nhưng 10 năm chưa từng bán cho ai!
+Dialogue: 0,0:00:06.89,0:00:08.95,Main,,0,0,0,,{\fad(80,80)}Mỗi tối mùi bánh nướng thơm lừng phố.
+Dialogue: 0,0:00:08.95,0:00:10.50,Main,,0,0,0,,{\fad(80,80)}Nhưng hễ ai đẩy cửa hỏi mua,
+Dialogue: 0,0:00:10.50,0:00:12.38,Main,,0,0,0,,{\fad(80,80)}bà cụ tóc bạc đều lắc đầu từ chối.
+Dialogue: 0,0:00:12.83,0:00:15.01,Main,,0,0,0,,{\fad(80,80)}Người ta đồn bà nướng bánh cho khách vô hình.
+Dialogue: 0,0:00:15.01,0:00:16.71,Main,,0,0,0,,{\fad(80,80)}Đêm Giáng Sinh tuyết rơi trắng xóa,
+Dialogue: 0,0:00:16.71,0:00:18.26,Main,,0,0,0,,{\fad(80,80)}tôi nép bên khung kính rình xem.
+Dialogue: 0,0:00:18.70,0:00:20.76,Quote,,0,0,0,,{\fad(80,80)}Đúng nửa đêm, đèn tiệm tắt phụt!
+Dialogue: 0,0:00:20.76,0:00:22.81,Main,,0,0,0,,{\fad(80,80)}Bà cụ ôm chiếc giỏ mây to tướng,
+Dialogue: 0,0:00:22.81,0:00:24.86,Main,,0,0,0,,{\fad(80,80)}rón rén bước ra con hẻm tối đen.
+Dialogue: 0,0:00:25.36,0:00:26.20,Main,,0,0,0,,{\fad(80,80)}Tim tôi đập mạnh...
+Dialogue: 0,0:00:26.20,0:00:27.71,Main,,0,0,0,,{\fad(80,80)}Tôi lặng lẽ bám theo từng dấu chân
+Dialogue: 0,0:00:27.71,0:00:29.31,Main,,0,0,0,,{\fad(80,80)}in hằn trên lớp tuyết dày lạnh buốt.
+Dialogue: 0,0:00:29.81,0:00:31.79,Quote,,0,0,0,,{\fad(80,80)}Bà không hề giấu bánh đi đâu cả!
+Dialogue: 0,0:00:31.79,0:00:33.46,Main,,0,0,0,,{\fad(80,80)}Tới từng bậc thềm lạnh giá,
+Dialogue: 0,0:00:33.46,0:00:36.19,Main,,0,0,0,,{\fad(80,80)}bà đặt từng ổ bánh nóng cho người vô gia cư.
+Dialogue: 0,0:00:36.74,0:00:38.68,Main,,0,0,0,,{\fad(80,80)}Bà khẽ đắp lại khăn len cho cậu bé,
+Dialogue: 0,0:00:38.68,0:00:40.17,Main,,0,0,0,,{\fad(80,80)}rồi lặng lẽ mỉm cười rời đi
+Dialogue: 0,0:00:40.17,0:00:41.94,Main,,0,0,0,,{\fad(80,80)}không để lại một tiếng động nào.
+Dialogue: 0,0:00:42.45,0:00:44.11,Quote,,0,0,0,,{\fad(80,80)}Hóa ra tiệm bánh không bán lấy tiền!
+Dialogue: 0,0:00:44.11,0:00:46.05,Main,,0,0,0,,{\fad(80,80)}Bà nướng bánh chỉ để người cô đơn đêm đông
+Dialogue: 0,0:00:46.05,0:00:47.90,Main,,0,0,0,,{\fad(80,80)}không bao giờ phải ngủ với cái bụng đói.
+Dialogue: 0,0:00:48.45,0:00:49.77,Main,,0,0,0,,{\fad(80,80)}Nhìn bóng lưng nhỏ bé của bà
+Dialogue: 0,0:00:49.77,0:00:51.28,Main,,0,0,0,,{\fad(80,80)}dưới ánh đèn Giáng Sinh vàng ấm,
+Dialogue: 0,0:00:51.28,0:00:52.70,Main,,0,0,0,,{\fad(80,80)}sống mũi tôi bỗng thấy cay xè.
+Dialogue: 0,0:00:53.24,0:00:55.49,Main,,0,0,0,,{\fad(80,80)}Có những cánh cửa đóng lại không vì ích kỷ...
+Dialogue: 0,0:00:55.49,0:00:57.28,Main,,0,0,0,,{\fad(80,80)}mà để giữ hơi ấm cho người cần nhất.
+Dialogue: 0,0:00:57.28,0:00:59.13,Main,,0,0,0,,{\fad(80,80)}Đêm nay bạn muốn gửi lời chúc tới ai?

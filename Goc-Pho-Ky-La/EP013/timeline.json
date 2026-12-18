@@ -1,0 +1,151 @@
+{
+  "episode": "EP013",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, có một tiệm đồng hồ mà mọi chiếc đồng hồ đều chạy chậm đúng 5 phút",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 61.75,
+  "total_frames": 1482,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_clockshop",
+      "t_start": 0.48,
+      "t_end": 6.207,
+      "dur": 5.727,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một tiệm đồng hồ cổ vô cùng kỳ lạ: cả chục chiếc đồng hồ treo trong tủ kính đều chạy chậm đúng năm phút.",
+      "chunks": [
+        "Ở góc phố này,",
+        "có tiệm đồng hồ vô cùng kỳ lạ:",
+        "chiếc nào cũng chạy chậm đúng 5 phút!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "town_laughs",
+      "t_start": 6.657,
+      "t_end": 10.916,
+      "dur": 4.259,
+      "pause_after": 0.45,
+      "text": "Người đi đường cứ nghĩ ông thợ sửa đồng hồ già đã lẩm cẩm nên mới chỉnh sai giờ suốt nhiều năm liền.",
+      "chunks": [
+        "Người đi đường cứ tưởng ông lão",
+        "đã già cả lẩm cẩm",
+        "nên chỉnh sai giờ suốt nhiều năm liền."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_rushing",
+      "t_start": 11.366,
+      "t_end": 15.93,
+      "dur": 4.564,
+      "pause_after": 0.45,
+      "text": "Chiều hôm đó tôi chạy hớt hải ngoài phố vì sợ muộn buổi thi đàn, thở dốc đến mức chỉ muốn bật khóc.",
+      "chunks": [
+        "Chiều đó tôi chạy hớt hải ngoài phố",
+        "vì sợ muộn giờ, thở dốc mệt lả",
+        "đến mức chỉ muốn bật khóc."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "sees_clocks",
+      "t_start": 16.38,
+      "t_end": 22.804,
+      "dur": 6.424,
+      "pause_after": 0.5,
+      "text": "Ngang qua tiệm đồng hồ, tôi liếc vội vào mặt kính: vẫn còn dư năm phút! Tôi bất giác khựng lại, hít một hơi thật sâu lấy lại bình tĩnh.",
+      "chunks": [
+        "Ngang tiệm đồng hồ, tôi liếc vào:",
+        "Vẫn còn dư 5 phút!",
+        "Tôi bất giác khựng lại thở phào."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "steps_inside",
+      "t_start": 23.304,
+      "t_end": 29.088,
+      "dur": 5.784,
+      "pause_after": 0.5,
+      "text": "Sau buổi thi suôn sẻ, tối đó tôi quay lại đẩy cửa tiệm bước vào, tò mò hỏi ông chủ vì sao đồng hồ nào cũng chậm năm phút.",
+      "chunks": [
+        "Tối đó tôi quay lại đẩy cửa tiệm,",
+        "tò mò hỏi ông lão sửa đồng hồ",
+        "vì sao chiếc nào cũng chậm 5 phút."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_clockmaker",
+      "t_start": 29.588,
+      "t_end": 35.363,
+      "dur": 5.775,
+      "pause_after": 0.55,
+      "text": "Ông lão nâng chiếc kính lúp lên, mỉm cười hiền hậu: Thế giới ngoài kia vội vã lắm cháu ạ, ai cũng sợ mình bị trễ một nhịp.",
+      "chunks": [
+        "Ông lão nâng kính lúp mỉm cười:",
+        "\"Thế giới ngoài kia vội vã lắm,\"",
+        "\"ai cũng sợ mình bị trễ một nhịp.\""
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "five_minutes",
+      "t_start": 35.913,
+      "t_end": 41.551,
+      "dur": 5.638,
+      "pause_after": 0.55,
+      "text": "Ta cố tình chỉnh chậm năm phút để bất kỳ ai đang chạy ngược xuôi nhìn vào cũng có thêm vài giây thở phào, bớt hoảng loạn một chút.",
+      "chunks": [
+        "\"Ta chỉnh chậm 5 phút để ai đi ngang\"",
+        "\"nhìn vào cũng có thêm vài giây thở phào,\"",
+        "\"bớt sợ mình bị bỏ lại phía sau.\""
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "golden_gears",
+      "t_start": 42.101,
+      "t_end": 47.36,
+      "dur": 5.259,
+      "pause_after": 0.5,
+      "text": "Trong tiếng tích tắc đều đặn dịu êm dưới ánh đèn vàng, những bánh răng đồng quay chầm chậm như đang ôm lấy tâm hồn mệt mỏi.",
+      "chunks": [
+        "Giữa tiếng tích tắc êm đềm,",
+        "những bánh răng đồng quay chầm chậm",
+        "như vỗ về tâm hồn đang mệt mỏi."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_grateful",
+      "t_start": 47.86,
+      "t_end": 53.598,
+      "dur": 5.738,
+      "pause_after": 0.55,
+      "text": "Tôi cúi chào cảm ơn ông rồi bước ra phố. Lần đầu tiên tôi nhận ra đi chậm lại một chút, con phố đêm đẹp đến nhường nào.",
+      "chunks": [
+        "Tôi cảm ơn ông rồi bước ra phố.",
+        "Lần đầu tiên tôi nhận ra đi chậm lại,",
+        "con phố đêm đẹp đến nhường nào."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.148,
+      "t_end": 59.665,
+      "dur": 5.517,
+      "pause_after": 2.1,
+      "text": "Đôi khi chậm lại năm phút không làm bạn thua kém ai, mà giúp bạn không đánh rơi chính mình. Bạn có đang chạy quá vội không?",
+      "chunks": [
+        "Chậm lại 5 phút giúp bạn",
+        "không đánh rơi chính mình...",
+        "Dạo này bạn có đang sống quá vội không?"
+      ]
+    }
+  ]
+}

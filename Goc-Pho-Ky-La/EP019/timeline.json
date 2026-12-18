@@ -1,0 +1,151 @@
+{
+  "episode": "EP019",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, tiệm giặt ủi cứ nửa đêm lại treo đầy áo thơm không chủ trước cửa",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 68.25,
+  "total_frames": 1638,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_laundry",
+      "t_start": 0.48,
+      "t_end": 6.793,
+      "dur": 6.313,
+      "pause_after": 0.45,
+      "text": "Ở thị trấn này, cứ đúng mười hai giờ đêm, trước cửa một tiệm giặt ủi nhỏ lại tự dưng mọc ra một giá treo đầy quần áo thơm phức.",
+      "chunks": [
+        "Ở thị trấn này, cứ đúng 12 giờ đêm,",
+        "trước tiệm giặt nhỏ lại hiện ra",
+        "một giá treo đầy quần áo thơm phức!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "free_sign",
+      "t_start": 7.243,
+      "t_end": 13.144,
+      "dur": 5.901,
+      "pause_after": 0.45,
+      "text": "Áo khoác ấm, áo sơ mi trắng đều được là phẳng phiu, kẹp thêm tấm biển gỗ nhỏ: Cứ tự nhiên mang về nếu bạn đang cần.",
+      "chunks": [
+        "Áo khoác ấm, sơ mi là phẳng phiu,",
+        "kẹp tấm biển gỗ viết nắn nót:",
+        "\"Cứ tự nhiên lấy nếu bạn đang cần.\""
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_hides",
+      "t_start": 13.594,
+      "t_end": 19.343,
+      "dur": 5.749,
+      "pause_after": 0.45,
+      "text": "Lạ ở chỗ sáng hôm sau cả giá áo đều biến mất sạch sẽ. Tối hôm đó, tôi đứng nép sau cột đèn đường chờ đúng nửa đêm.",
+      "chunks": [
+        "Sáng hôm sau giá áo lại biến mất.",
+        "Tối hôm đó, tôi nép sau cột đèn",
+        "kiên nhẫn chờ đúng thời khắc nửa đêm."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "door_opens",
+      "t_start": 19.793,
+      "t_end": 26.345,
+      "dur": 6.552,
+      "pause_after": 0.5,
+      "text": "Mười một giờ năm mươi lăm phút, cánh cửa tiệm giặt khẽ mở. Chú chủ tiệm mặc tạp dề bước ra đẩy chiếc giá gỗ đầy áo ấm đặt dưới ánh đèn.",
+      "chunks": [
+        "11 giờ 55, cửa tiệm giặt khẽ mở.",
+        "Chú chủ tiệm đẩy chiếc giá gỗ",
+        "treo đầy áo ấm ra dưới ánh đèn vàng."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_neighbors",
+      "t_start": 26.845,
+      "t_end": 33.475,
+      "dur": 6.63,
+      "pause_after": 0.55,
+      "text": "Bất ngờ hơn nữa! Từ hai đầu con phố, mấy cô chú hàng xóm lặng lẽ đi tới, treo thêm những chiếc khăn len và áo khoác sạch rồi cười hiền bước đi.",
+      "chunks": [
+        "Bất ngờ thay! Từ hai đầu phố,",
+        "mấy cô chú hàng xóm lặng lẽ bước tới",
+        "treo thêm khăn len và áo khoác mới!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "past_shirt",
+      "t_start": 34.025,
+      "t_end": 40.074,
+      "dur": 6.049,
+      "pause_after": 0.55,
+      "text": "Hóa ra năm xưa lúc chú chủ tiệm tay trắng lên phố, từng có một người lạ tặng chú chiếc áo sơ mi trắng giúp chú xin được việc làm đầu tiên.",
+      "chunks": [
+        "Năm xưa lúc chú tay trắng lên phố,",
+        "một người lạ đã tặng chiếc sơ mi trắng",
+        "giúp chú xin được việc làm đầu tiên."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "quiet_dignity",
+      "t_start": 40.624,
+      "t_end": 47.237,
+      "dur": 6.613,
+      "pause_after": 0.55,
+      "text": "Giờ có tiệm giặt riêng, đêm nào chú cũng giặt là những bộ đồ người dân gửi tặng, treo sẵn nửa đêm để người khó khăn tự chọn mà không ngại ngùng.",
+      "chunks": [
+        "Đêm nào chú cũng giặt là sạch sẽ",
+        "quần áo cả phố gửi tặng, treo lúc khuya",
+        "để ai cần cứ lấy mà không ngại ngùng."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "grateful_worker",
+      "t_start": 47.787,
+      "t_end": 54.026,
+      "dur": 6.239,
+      "pause_after": 0.5,
+      "text": "Lát sau, một anh thanh niên đi làm ca đêm ngang qua khẽ chọn chiếc áo khoác ấm, cúi đầu cảm ơn tấm biển gỗ rồi bước đi đầy tự tin.",
+      "chunks": [
+        "Một anh công nhân ca đêm đi ngang",
+        "chọn chiếc áo khoác ấm, cúi chào",
+        "rồi bước tiếp vào đêm đầy tự tin."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_hangs",
+      "t_start": 54.526,
+      "t_end": 59.516,
+      "dur": 4.99,
+      "pause_after": 0.55,
+      "text": "Lòng ấm rực, tôi chạy về lấy chiếc khăn len dự phòng treo lên giá gỗ rồi mỉm cười nhìn góc phố đêm bình yên.",
+      "chunks": [
+        "Lòng ấm rực, tôi treo thêm chiếc khăn",
+        "lên giá gỗ rồi mỉm cười",
+        "nhìn góc phố đêm thật bình yên."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 60.066,
+      "t_end": 66.144,
+      "dur": 6.078,
+      "pause_after": 2.1,
+      "text": "Sự tử tế đẹp nhất là khi người cho không cần kể tên, còn người nhận vẫn giữ trọn niềm kiêu hãnh. Bạn có yêu góc phố này không?",
+      "chunks": [
+        "Tử tế đẹp nhất là người cho ẩn danh,",
+        "còn người nhận giữ trọn tự trọng...",
+        "Bạn có yêu góc phố này không?"
+      ]
+    }
+  ]
+}

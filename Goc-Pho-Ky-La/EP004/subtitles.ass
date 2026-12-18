@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:01.22,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.22,0:00:02.46,Main,,0,0,0,,{\fad(80,80)}có một bốt điện thoại đỏ
+Dialogue: 0,0:00:02.46,0:00:04.22,Main,,0,0,0,,{\fad(80,80)}đã bị cắt đứt dây từ 20 năm trước.
+Dialogue: 0,0:00:04.67,0:00:06.11,Main,,0,0,0,,{\fad(80,80)}Vậy mà cứ đúng 11 giờ đêm,
+Dialogue: 0,0:00:06.11,0:00:07.72,Quote,,0,0,0,,{\fad(80,80)}chuông bên trong lại tự reng!
+Dialogue: 0,0:00:07.72,0:00:09.89,Main,,0,0,0,,{\fad(80,80)}Ai đi ngang qua cũng rùng mình bỏ chạy.
+Dialogue: 0,0:00:10.34,0:00:11.02,Main,,0,0,0,,{\fad(80,80)}Tối hôm đó,
+Dialogue: 0,0:00:11.02,0:00:12.70,Main,,0,0,0,,{\fad(80,80)}trời bất ngờ đổ mưa tầm tã.
+Dialogue: 0,0:00:12.70,0:00:15.18,Main,,0,0,0,,{\fad(80,80)}Tôi vội chạy vào bốt điện thoại trú mưa.
+Dialogue: 0,0:00:15.63,0:00:17.63,Main,,0,0,0,,{\fad(80,80)}Đúng lúc nhìn thấy sợi dây đã đứt lìa...
+Dialogue: 0,0:00:17.63,0:00:19.32,Main,,0,0,0,,{\fad(80,80)}chiếc điện thoại bỗng rung bần bật
+Dialogue: 0,0:00:19.32,0:00:20.47,Quote,,0,0,0,,{\fad(80,80)}rồi đổ chuông chói tai!
+Dialogue: 0,0:00:21.02,0:00:22.42,Main,,0,0,0,,{\fad(80,80)}Tim tôi đập thình thịch...
+Dialogue: 0,0:00:22.42,0:00:23.49,Main,,0,0,0,,{\fad(80,80)}Tôi lấy hết can đảm,
+Dialogue: 0,0:00:23.49,0:00:25.48,Main,,0,0,0,,{\fad(80,80)}run rẩy nhấc ống nghe áp sát vào tai.
+Dialogue: 0,0:00:26.03,0:00:28.28,Quote,,0,0,0,,{\fad(80,80)}Nhưng đầu dây bên kia không có ma!
+Dialogue: 0,0:00:28.28,0:00:30.07,Quote,,0,0,0,,{\fad(80,80)}"Con có mang áo mưa không?"
+Dialogue: 0,0:00:30.07,0:00:31.80,Quote,,0,0,0,,{\fad(80,80)}"Nhớ về sớm kẻo lạnh nhé."
+Dialogue: 0,0:00:32.34,0:00:34.19,Main,,0,0,0,,{\fad(80,80)}Tôi sững người mở hộp sắt dưới máy.
+Dialogue: 0,0:00:34.19,0:00:35.99,Main,,0,0,0,,{\fad(80,80)}Bên trong giấu chiếc máy ghi âm cũ
+Dialogue: 0,0:00:35.99,0:00:37.73,Main,,0,0,0,,{\fad(80,80)}nối với tấm pin nhỏ trên nóc bốt.
+Dialogue: 0,0:00:38.23,0:00:39.36,Main,,0,0,0,,{\fad(80,80)}Hóa ra 20 năm trước...
+Dialogue: 0,0:00:39.36,0:00:41.11,Main,,0,0,0,,{\fad(80,80)}một ông lão thợ điện sống một mình
+Dialogue: 0,0:00:41.11,0:00:42.86,Main,,0,0,0,,{\fad(80,80)}đã lặng lẽ lắp nó trước khi đi xa.
+Dialogue: 0,0:00:43.41,0:00:45.13,Main,,0,0,0,,{\fad(80,80)}Ông muốn bất kỳ ai lạc bước đêm mưa
+Dialogue: 0,0:00:45.13,0:00:46.65,Main,,0,0,0,,{\fad(80,80)}cũng nghe thấy một lời hỏi thăm
+Dialogue: 0,0:00:46.65,0:00:48.07,Main,,0,0,0,,{\fad(80,80)}dịu dàng như tiếng người nhà.
+Dialogue: 0,0:00:48.62,0:00:50.46,Main,,0,0,0,,{\fad(80,80)}Cơn mưa ngoài kia bỗng ấm lạ thường...
+Dialogue: 0,0:00:50.46,0:00:52.39,Main,,0,0,0,,{\fad(80,80)}Nếu bốt điện thoại ấy đổ chuông đêm nay,
+Dialogue: 0,0:00:52.39,0:00:53.65,Main,,0,0,0,,{\fad(80,80)}bạn có dám nhấc máy không?

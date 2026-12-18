@@ -1,0 +1,151 @@
+{
+  "episode": "EP020",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, cây cổ thụ khô héo mùa đông nào cũng tự nở hoa đủ màu",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 67.25,
+  "total_frames": 1614,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_tree",
+      "t_start": 0.48,
+      "t_end": 6.437,
+      "dur": 5.957,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, giữa quảng trường có một cây cổ thụ già đã khô cằn trụi lá suốt nhiều năm, chẳng còn đâm chồi nảy lộc nữa.",
+      "chunks": [
+        "Ở góc phố này, giữa quảng trường",
+        "có cây cổ thụ già đã khô cằn",
+        "trụi lá suốt nhiều năm nay."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "winter_bloom",
+      "t_start": 6.887,
+      "t_end": 13.321,
+      "dur": 6.434,
+      "pause_after": 0.45,
+      "text": "Vậy mà kỳ lạ thay, cứ mỗi sáng mùa đông giá rét, cả thị trấn lại trầm trồ khi thấy trên cành cây khô nở rộ hàng trăm bông hoa rực rỡ!",
+      "chunks": [
+        "Vậy mà cứ mỗi sáng mùa đông rét,",
+        "cả thị trấn lại trầm trồ khi thấy",
+        "cành cây khô nở đầy hoa rực rỡ!"
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_watches",
+      "t_start": 13.771,
+      "t_end": 19.585,
+      "dur": 5.814,
+      "pause_after": 0.45,
+      "text": "Người ta gọi đó là phép màu mùa đông. Quá tò mò, đêm lạnh hôm ấy tôi xách đèn lồng ngồi nấp bên ghế đá quảng trường chờ xem.",
+      "chunks": [
+        "Người ta gọi đó là phép màu mùa đông.",
+        "Đêm lạnh hôm ấy, tôi xách đèn lồng",
+        "ngồi chờ bên quảng trường vắng."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "tiptoe_shadows",
+      "t_start": 20.035,
+      "t_end": 26.494,
+      "dur": 6.459,
+      "pause_after": 0.5,
+      "text": "Nửa đêm, từ con hẻm nhỏ vang lên tiếng cười khúc khích khe khẽ. Vài bóng dáng nhỏ xíu rón rén chạy tới vây quanh gốc cây cổ thụ.",
+      "chunks": [
+        "Nửa đêm, tiếng cười khúc khích vang lên.",
+        "Vài bóng dáng nhỏ xíu rón rén",
+        "chạy tới vây quanh gốc cây cổ thụ!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_kids",
+      "t_start": 26.994,
+      "t_end": 33.409,
+      "dur": 6.415,
+      "pause_after": 0.55,
+      "text": "Tôi bật sáng đèn lồng rồi mỉm cười xúc động! Không phải phép thuật nào cả, mà là cô giáo già cùng đám trẻ nhỏ trong xóm mang theo giỏ hoa giấy!",
+      "chunks": [
+        "Không phải phép thuật nào cả!",
+        "Đó là cô giáo già cùng tụi nhỏ",
+        "mang theo giỏ hoa giấy đủ sắc màu!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "tying_flowers",
+      "t_start": 33.959,
+      "t_end": 39.054,
+      "dur": 5.095,
+      "pause_after": 0.55,
+      "text": "Từng bạn nhỏ trèo lên chiếc thang gỗ thấp, cẩn thận buộc hàng trăm bông hoa giấy gấp thủ công lên từng nhánh cây khẳng khiu.",
+      "chunks": [
+        "Từng bạn nhỏ cẩn thận buộc lên cành",
+        "hàng trăm bông hoa giấy gấp thủ công",
+        "rực rỡ sắc hồng, vàng, xanh biếc."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "why_flowers",
+      "t_start": 39.604,
+      "t_end": 46.527,
+      "dur": 6.923,
+      "pause_after": 0.55,
+      "text": "Hóa ra cây cổ thụ này từng che mát cho bao thế hệ trẻ con vui chơi. Tụi nhỏ sợ mùa đông cây buồn và cô đơn nên cùng nhau gấp hoa tặng cây.",
+      "chunks": [
+        "Cây từng che mát cho bao thế hệ trẻ nhỏ.",
+        "Tụi nhỏ sợ mùa đông cây cô đơn",
+        "nên đêm nào cũng gấp hoa tặng cây!"
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "boy_joins",
+      "t_start": 47.077,
+      "t_end": 52.332,
+      "dur": 5.255,
+      "pause_after": 0.5,
+      "text": "Mắt cay cay, tôi vội bước tới đỡ chiếc thang gỗ rồi xin một bông hoa giấy màu vàng gắn lên cành cao nhất cùng đám trẻ.",
+      "chunks": [
+        "Tôi vội chạy tới phụ giữ thang gỗ",
+        "rồi gắn một bông hoa giấy vàng tươi",
+        "lên nhánh cao nhất cùng tụi nhỏ."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "blooming_square",
+      "t_start": 52.832,
+      "t_end": 58.206,
+      "dur": 5.374,
+      "pause_after": 0.55,
+      "text": "Dưới ánh đèn đường vàng ấm, cả cây cổ thụ già bừng sáng rực rỡ như một khu vườn mùa xuân ngay giữa đêm đông lạnh giá.",
+      "chunks": [
+        "Dưới ánh đèn vàng ấm áp,",
+        "cây cổ thụ già bừng sáng rực rỡ",
+        "như khu vườn xuân giữa đêm đông."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 58.756,
+      "t_end": 65.169,
+      "dur": 6.413,
+      "pause_after": 2.1,
+      "text": "Cây có thể già đi, nhưng ký ức đẹp mà nó trao cho ta thì mãi mãi nở hoa. Có kỷ niệm tuổi thơ nào bạn vẫn luôn giữ trong tim không?",
+      "chunks": [
+        "Cây có thể già đi theo năm tháng,",
+        "nhưng kỷ niệm đẹp thì mãi nở hoa...",
+        "Tuổi thơ bạn có kỷ niệm nào đáng nhớ?"
+      ]
+    }
+  ]
+}

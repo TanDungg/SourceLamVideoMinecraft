@@ -1,0 +1,151 @@
+{
+  "episode": "EP004",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, có một bốt điện thoại đứt dây vẫn tự đổ chuông lúc 11 giờ đêm",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 55.833,
+  "total_frames": 1340,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_booth",
+      "t_start": 0.5,
+      "t_end": 4.221,
+      "dur": 3.721,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một bốt điện thoại đỏ đã bị cắt đứt dây từ hai mươi năm trước.",
+      "chunks": [
+        "Ở góc phố này,",
+        "có một bốt điện thoại đỏ",
+        "đã bị cắt đứt dây từ 20 năm trước."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "midnight_ring",
+      "t_start": 4.671,
+      "t_end": 9.887,
+      "dur": 5.216,
+      "pause_after": 0.45,
+      "text": "Vậy mà cứ đúng mười một giờ đêm, chuông bên trong lại tự reng lên từng hồi. Ai đi ngang qua cũng rùng mình bỏ chạy.",
+      "chunks": [
+        "Vậy mà cứ đúng 11 giờ đêm,",
+        "chuông bên trong lại tự reng!",
+        "Ai đi ngang qua cũng rùng mình bỏ chạy."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "rain_shelter",
+      "t_start": 10.337,
+      "t_end": 15.184,
+      "dur": 4.847,
+      "pause_after": 0.45,
+      "text": "Tối hôm đó, trời bất ngờ đổ mưa tầm tã. Tôi vội chạy tấp vào bốt điện thoại cũ để trú mưa.",
+      "chunks": [
+        "Tối hôm đó,",
+        "trời bất ngờ đổ mưa tầm tã.",
+        "Tôi vội chạy vào bốt điện thoại trú mưa."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "sudden_ring",
+      "t_start": 15.634,
+      "t_end": 20.471,
+      "dur": 4.837,
+      "pause_after": 0.55,
+      "text": "Đúng lúc tôi nhìn thấy sợi dây điện đã đứt lìa, chiếc điện thoại bỗng rung lên bần bật rồi đổ chuông chói tai!",
+      "chunks": [
+        "Đúng lúc nhìn thấy sợi dây đã đứt lìa...",
+        "chiếc điện thoại bỗng rung bần bật",
+        "rồi đổ chuông chói tai!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "pick_up_tense",
+      "t_start": 21.021,
+      "t_end": 25.477,
+      "dur": 4.456,
+      "pause_after": 0.55,
+      "text": "Tim tôi đập thình thịch. Tôi lấy hết can đảm, run rẩy nhấc ống nghe lạnh ngắt lên áp sát vào tai.",
+      "chunks": [
+        "Tim tôi đập thình thịch...",
+        "Tôi lấy hết can đảm,",
+        "run rẩy nhấc ống nghe áp sát vào tai."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_voice",
+      "t_start": 26.027,
+      "t_end": 31.795,
+      "dur": 5.768,
+      "pause_after": 0.55,
+      "text": "Nhưng đầu dây bên kia không hề có ma. Một giọng nói ấm áp vang lên: Con có mang áo mưa không? Nhớ về sớm kẻo lạnh nhé.",
+      "chunks": [
+        "Nhưng đầu dây bên kia không có ma!",
+        "\"Con có mang áo mưa không?\"",
+        "\"Nhớ về sớm kẻo lạnh nhé.\""
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "secret_panel",
+      "t_start": 32.345,
+      "t_end": 37.735,
+      "dur": 5.39,
+      "pause_after": 0.5,
+      "text": "Tôi sững người cúi xuống kiểm tra hộp sắt dưới máy. Bên trong giấu một chiếc máy ghi âm cũ nối với tấm pin nhỏ trên nóc.",
+      "chunks": [
+        "Tôi sững người mở hộp sắt dưới máy.",
+        "Bên trong giấu chiếc máy ghi âm cũ",
+        "nối với tấm pin nhỏ trên nóc bốt."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "old_repairman",
+      "t_start": 38.235,
+      "t_end": 42.856,
+      "dur": 4.621,
+      "pause_after": 0.55,
+      "text": "Hóa ra hai mươi năm trước, một ông lão thợ điện sống một mình đã lặng lẽ lắp nó trước khi dọn đi xa.",
+      "chunks": [
+        "Hóa ra 20 năm trước...",
+        "một ông lão thợ điện sống một mình",
+        "đã lặng lẽ lắp nó trước khi đi xa."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "warm_purpose",
+      "t_start": 43.406,
+      "t_end": 48.074,
+      "dur": 4.668,
+      "pause_after": 0.55,
+      "text": "Ông muốn bất kỳ ai lạc bước giữa đêm mưa lạnh cũng đều nghe thấy một lời hỏi thăm dịu dàng như tiếng người nhà.",
+      "chunks": [
+        "Ông muốn bất kỳ ai lạc bước đêm mưa",
+        "cũng nghe thấy một lời hỏi thăm",
+        "dịu dàng như tiếng người nhà."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 48.624,
+      "t_end": 53.646,
+      "dur": 5.022,
+      "pause_after": 2.2,
+      "text": "Cơn mưa ngoài kia bỗng thấy ấm lạ thường. Nếu bốt điện thoại ấy đổ chuông đêm nay, bạn có dám nhấc máy không?",
+      "chunks": [
+        "Cơn mưa ngoài kia bỗng ấm lạ thường...",
+        "Nếu bốt điện thoại ấy đổ chuông đêm nay,",
+        "bạn có dám nhấc máy không?"
+      ]
+    }
+  ]
+}

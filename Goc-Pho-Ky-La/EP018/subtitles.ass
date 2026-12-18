@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.34,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này, cách\Nbiển 50 cây số,
+Dialogue: 0,0:00:02.34,0:00:04.04,Main,,0,0,0,,{\fad(80,80)}trên ngọn đồi lại đứng sừng sững
+Dialogue: 0,0:00:04.04,0:00:05.69,Quote,,0,0,0,,{\fad(80,80)}một ngọn hải đăng sọc đỏ trắng!
+Dialogue: 0,0:00:06.14,0:00:08.42,Main,,0,0,0,,{\fad(80,80)}Đêm nào luồng sáng\Nvàng cũng xoay tròn.
+Dialogue: 0,0:00:08.42,0:00:10.18,Main,,0,0,0,,{\fad(80,80)}Ai cũng cười bảo trên đất liền
+Dialogue: 0,0:00:10.18,0:00:11.93,Quote,,0,0,0,,{\fad(80,80)}làm gì có con tàu nào lạc lối!
+Dialogue: 0,0:00:12.38,0:00:14.23,Main,,0,0,0,,{\fad(80,80)}Đêm sương mù dày đặc hôm ấy,
+Dialogue: 0,0:00:14.23,0:00:15.74,Main,,0,0,0,,{\fad(80,80)}tôi men theo con dốc đá
+Dialogue: 0,0:00:15.74,0:00:17.85,Main,,0,0,0,,{\fad(80,80)}leo thẳng lên đỉnh đồi hải đăng.
+Dialogue: 0,0:00:18.30,0:00:20.07,Main,,0,0,0,,{\fad(80,80)}Bước lên phòng đèn trên đỉnh tháp,
+Dialogue: 0,0:00:20.07,0:00:21.72,Main,,0,0,0,,{\fad(80,80)}chiếc đèn đồng khổng lồ xoay đều
+Dialogue: 0,0:00:21.72,0:00:23.59,Main,,0,0,0,,{\fad(80,80)}tỏa luồng sáng vàng\Nxuyên màn sương.
+Dialogue: 0,0:00:24.09,0:00:25.92,Main,,0,0,0,,{\fad(80,80)}Cạnh ngọn đèn là bác thủy thủ già
+Dialogue: 0,0:00:25.92,0:00:27.81,Main,,0,0,0,,{\fad(80,80)}mặc áo len xanh, đang lau mặt kính
+Dialogue: 0,0:00:27.81,0:00:29.58,Main,,0,0,0,,{\fad(80,80)}rồi dõi mắt nhìn xuống chân đồi.
+Dialogue: 0,0:00:30.13,0:00:32.17,Main,,0,0,0,,{\fad(80,80)}Bác chỉ xuống con\Nđường rừng tối mịt,
+Dialogue: 0,0:00:32.17,0:00:34.16,Main,,0,0,0,,{\fad(80,80)}nơi các cô y tá trực\Nđêm và học sinh
+Dialogue: 0,0:00:34.16,0:00:36.20,Quote,,0,0,0,,{\fad(80,80)}đang men theo luồng\Nsáng bước về nhà!
+Dialogue: 0,0:00:36.74,0:00:38.51,Main,,0,0,0,,{\fad(80,80)}Bác mỉm cười hiền hậu bảo:
+Dialogue: 0,0:00:38.51,0:00:40.81,Quote,,0,0,0,,{\fad(80,80)}"Đường đồi hay sương mù lắm cháu,"
+Dialogue: 0,0:00:40.81,0:00:43.31,Quote,,0,0,0,,{\fad(80,80)}"ta thắp đèn để ai\Ncũng thấy lối về!"
+Dialogue: 0,0:00:43.87,0:00:45.17,Main,,0,0,0,,{\fad(80,80)}Từ dưới con dốc mờ sương,
+Dialogue: 0,0:00:45.17,0:00:47.05,Main,,0,0,0,,{\fad(80,80)}ánh đèn pin người\Nđi đường chớp sáng
+Dialogue: 0,0:00:47.05,0:00:48.78,Main,,0,0,0,,{\fad(80,80)}như gửi lời cảm ơn lên đỉnh tháp.
+Dialogue: 0,0:00:49.28,0:00:51.42,Main,,0,0,0,,{\fad(80,80)}Nhìn luồng sáng vàng\Nquét qua thung lũng,
+Dialogue: 0,0:00:51.42,0:00:53.29,Main,,0,0,0,,{\fad(80,80)}tôi thấy ngọn hải\Nđăng giữa đất liền
+Dialogue: 0,0:00:53.29,0:00:54.75,Main,,0,0,0,,{\fad(80,80)}thật sự đẹp và ấm áp đến lạ.
+Dialogue: 0,0:00:55.30,0:00:57.48,Main,,0,0,0,,{\fad(80,80)}Hải đăng chẳng cần\Nđứng bên bờ biển,
+Dialogue: 0,0:00:57.48,0:00:59.41,Main,,0,0,0,,{\fad(80,80)}miễn là soi sáng đường về nhà...
+Dialogue: 0,0:00:59.41,0:01:01.10,Main,,0,0,0,,{\fad(80,80)}Ai là ngọn hải đăng của bạn?

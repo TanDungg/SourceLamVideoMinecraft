@@ -1,0 +1,151 @@
+{
+  "episode": "EP010",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, có một chiếc ghế đá giữa trời tuyết âm 10 độ nhưng lúc nào cũng ấm nóng",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 60.833,
+  "total_frames": 1460,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_bench",
+      "t_start": 0.48,
+      "t_end": 7.223,
+      "dur": 6.743,
+      "pause_after": 0.45,
+      "text": "Ở thị trấn này, mỗi khi trời âm mười độ, cả công viên đều phủ tuyết trắng xóa, duy chỉ có một chiếc ghế gỗ lúc nào cũng khô ráo và ấm nóng.",
+      "chunks": [
+        "Ở thị trấn này, trời âm 10 độ",
+        "cả công viên phủ tuyết trắng xóa...",
+        "trừ một chiếc ghế luôn ấm nóng!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "fire_rumor",
+      "t_start": 7.673,
+      "t_end": 12.658,
+      "dur": 4.985,
+      "pause_after": 0.45,
+      "text": "Hơi ấm bốc lên nhè nhẹ giữa trời đông lạnh cóng. Người ta đồn dưới chiếc ghế ấy giấu một linh hồn lửa kỳ bí.",
+      "chunks": [
+        "Hơi ấm bốc lên giữa trời đông!",
+        "Người ta đồn dưới chiếc ghế ấy",
+        "giấu một linh hồn lửa kỳ bí."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_sits",
+      "t_start": 13.108,
+      "t_end": 18.073,
+      "dur": 4.965,
+      "pause_after": 0.45,
+      "text": "Tối đó đi học về tay chân tôi tê cóng. Đánh liều một phen, tôi ngồi thử xuống chiếc ghế gỗ kỳ lạ ấy.",
+      "chunks": [
+        "Tối đó đi học về tay chân tê cóng.",
+        "Đánh liều một phen,",
+        "tôi ngồi thử xuống chiếc ghế lạ ấy."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "feels_warm",
+      "t_start": 18.523,
+      "t_end": 23.29,
+      "dur": 4.767,
+      "pause_after": 0.5,
+      "text": "Vừa chạm vào mặt gỗ, một luồng hơi ấm dịu nhẹ lan tỏa khắp sống lưng khiến cái lạnh tan biến ngay tức khắc!",
+      "chunks": [
+        "Vừa chạm vào mặt gỗ,",
+        "một luồng hơi ấm dịu nhẹ lan tỏa,",
+        "cái lạnh tan biến ngay tức khắc!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "look_under",
+      "t_start": 23.79,
+      "t_end": 29.418,
+      "dur": 5.628,
+      "pause_after": 0.5,
+      "text": "Quá tò mò, tôi cúi rạp xuống soi đèn lồng vào gầm ghế. Ngay dưới các thanh gỗ là một đường ống đồng uốn lượn đang tỏa nhiệt!",
+      "chunks": [
+        "Tôi cúi xuống soi đèn vào gầm ghế.",
+        "Dưới thanh gỗ là đường ống đồng",
+        "uốn lượn đang tỏa hơi ấm nhè nhẹ!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "follow_pipe",
+      "t_start": 29.918,
+      "t_end": 34.838,
+      "dur": 4.92,
+      "pause_after": 0.55,
+      "text": "Lần theo đường ống xuyên qua hàng rào gỗ, nó dẫn thẳng tới lò hơi tầng hầm của tiệm giặt cũ ngay sát công viên.",
+      "chunks": [
+        "Lần theo đường ống qua hàng rào,",
+        "nó dẫn thẳng tới lò hơi tầng hầm",
+        "của tiệm giặt cũ ngay sát công viên."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "twist_laundry",
+      "t_start": 35.388,
+      "t_end": 40.547,
+      "dur": 5.159,
+      "pause_after": 0.55,
+      "text": "Qua khung cửa sổ sáng đèn, ông chủ tiệm giặt tóc bạc đang mỉm cười vẫy tay chào tôi bên tách trà nóng nghi ngút khói.",
+      "chunks": [
+        "Qua khung cửa sổ sáng đèn,",
+        "ông chủ tiệm giặt tóc bạc mỉm cười",
+        "vẫy tay chào tôi bên tách trà nóng!"
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "why_pipe",
+      "t_start": 41.097,
+      "t_end": 47.069,
+      "dur": 5.972,
+      "pause_after": 0.5,
+      "text": "Hóa ra ông đã tự tay nối phần hơi ấm dư từ máy sấy ra dưới chiếc ghế, để các cô chú trực đêm và người chờ xe buýt không bị cóng rét.",
+      "chunks": [
+        "Ông nối phần hơi ấm dư từ máy sấy",
+        "ra dưới chiếc ghế công viên,",
+        "để người trực đêm không bị cóng rét."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "shared_warmth",
+      "t_start": 47.569,
+      "t_end": 52.259,
+      "dur": 4.69,
+      "pause_after": 0.55,
+      "text": "Ông chưa từng treo biển kể công, chỉ lặng lẽ giữ cho chiếc ghế nhỏ luôn ấm áp suốt bao mùa tuyết rơi.",
+      "chunks": [
+        "Ông chưa từng treo biển kể công,",
+        "chỉ lặng lẽ giữ chiếc ghế nhỏ",
+        "luôn ấm áp suốt bao mùa tuyết rơi."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 52.809,
+      "t_end": 58.745,
+      "dur": 5.936,
+      "pause_after": 2.1,
+      "text": "Hơi ấm lớn nhất giữa mùa đông không nằm trong đường ống đồng, mà ở tấm lòng biết nghĩ cho người khác. Hôm nay bạn có thấy ấm lòng không?",
+      "chunks": [
+        "Hơi ấm thật sự nằm ở tấm lòng",
+        "biết nghĩ cho người khác...",
+        "Câu chuyện này có làm bạn ấm lòng không?"
+      ]
+    }
+  ]
+}

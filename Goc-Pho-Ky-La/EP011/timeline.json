@@ -1,0 +1,151 @@
+{
+  "episode": "EP011",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, cứ đúng đêm Giao thừa lại có trăm chiếc đèn lồng bay lên từ gác mái bỏ trống",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 62.042,
+  "total_frames": 1489,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_attic",
+      "t_start": 0.48,
+      "t_end": 6.522,
+      "dur": 6.042,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, cứ đúng đêm Giao thừa lại có hàng trăm chiếc đèn lồng vàng rực tự bay lên từ ô cửa sổ của một căn gác mái bỏ trống.",
+      "chunks": [
+        "Ở góc phố này, cứ đêm Giao thừa",
+        "trăm chiếc đèn lồng vàng lại bay lên",
+        "từ một căn gác mái bỏ trống!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "wonder_town",
+      "t_start": 6.972,
+      "t_end": 12.216,
+      "dur": 5.244,
+      "pause_after": 0.45,
+      "text": "Cả thị trấn đứng dưới đường ngước nhìn đầy kinh ngạc. Ai cũng tưởng ngôi nhà cũ ấy đã không còn người ở từ nhiều năm trước.",
+      "chunks": [
+        "Cả thị trấn ngước nhìn kinh ngạc.",
+        "Ai cũng tưởng ngôi nhà cũ ấy",
+        "đã không còn người ở nhiều năm nay."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_climbs",
+      "t_start": 12.666,
+      "t_end": 18.307,
+      "dur": 5.641,
+      "pause_after": 0.45,
+      "text": "Đêm Giao thừa năm nay, vì quá tò mò, tôi lén trèo lên chiếc cầu thang gỗ bên hông nhà rồi ghé mắt nhìn qua ô cửa gác mái.",
+      "chunks": [
+        "Đêm nay, vì quá tò mò,",
+        "tôi trèo lên cầu thang gỗ bên hông",
+        "rồi ghé mắt nhìn qua ô cửa gác mái."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "lantern_room",
+      "t_start": 18.757,
+      "t_end": 23.741,
+      "dur": 4.984,
+      "pause_after": 0.5,
+      "text": "Trước mắt tôi là một căn phòng ngập tràn ánh nến ấm áp, chất đầy hàng chục chiếc đèn lồng giấy tinh xảo treo lơ lửng.",
+      "chunks": [
+        "Căn phòng ngập tràn ánh nến ấm,",
+        "chất đầy hàng chục chiếc đèn lồng giấy",
+        "tinh xảo treo lơ lửng khắp nơi!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_master",
+      "t_start": 24.241,
+      "t_end": 30.267,
+      "dur": 6.026,
+      "pause_after": 0.55,
+      "text": "Đứng giữa căn phòng là một ông lão đeo kính râm tròn đã mất đi thị lực, đôi bàn tay khéo léo đang buộc từng mảnh giấy nhỏ vào đèn lồng.",
+      "chunks": [
+        "Giữa phòng là một ông lão mù",
+        "đeo kính râm tròn, đôi tay khéo léo",
+        "đang buộc từng mảnh giấy vào đèn lồng!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "wish_basket",
+      "t_start": 30.817,
+      "t_end": 36.246,
+      "dur": 5.429,
+      "pause_after": 0.5,
+      "text": "Hóa ra suốt tháng mười hai, tụi trẻ con trong phố hay lén viết điều ước năm mới thả vào chiếc giỏ mây đặt trước cửa nhà ông.",
+      "chunks": [
+        "Suốt tháng 12, trẻ con trong phố",
+        "hay lén viết điều ước năm mới",
+        "thả vào chiếc giỏ mây trước cửa nhà ông."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "master_words",
+      "t_start": 36.746,
+      "t_end": 42.924,
+      "dur": 6.178,
+      "pause_after": 0.55,
+      "text": "Ông khẽ mỉm cười nói: Ta không còn nhìn thấy bầu trời sao nữa, nhưng ta muốn ước mơ của lũ nhỏ được bay thật cao mỗi đêm giao thừa.",
+      "chunks": [
+        "Ông mỉm cười hiền hậu bảo:",
+        "\"Ta không nhìn thấy bầu trời nữa,\"",
+        "\"nhưng muốn ước mơ tụi nhỏ bay thật cao!\""
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "boy_helps",
+      "t_start": 43.474,
+      "t_end": 48.509,
+      "dur": 5.035,
+      "pause_after": 0.5,
+      "text": "Tôi khẽ bước vào, nhẹ nhàng phụ ông mở rộng cửa sổ rồi cùng ông thả chiếc đèn lồng lớn nhất bay vút lên trời đêm.",
+      "chunks": [
+        "Tôi khẽ bước vào phụ ông mở cửa sổ,",
+        "rồi cùng ông thả chiếc đèn lồng lớn",
+        "bay vút lên bầu trời đêm rực rỡ."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "sky_full",
+      "t_start": 49.009,
+      "t_end": 53.969,
+      "dur": 4.96,
+      "pause_after": 0.55,
+      "text": "Cả bầu trời bỗng bừng sáng như một dải ngân hà vàng rực, mang theo hàng trăm lời cầu chúc bình an của cả thị trấn.",
+      "chunks": [
+        "Cả bầu trời bỗng bừng sáng rực rỡ",
+        "như một dải ngân hà vàng ấm,",
+        "chở trăm lời chúc bình an năm mới."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.519,
+      "t_end": 59.928,
+      "dur": 5.409,
+      "pause_after": 2.1,
+      "text": "Có những người không nhìn thấy ánh sáng, nhưng lại tạo ra ánh sáng cho cả thế giới. Điều ước năm mới của bạn là gì?",
+      "chunks": [
+        "Có người không thấy ánh sáng,",
+        "nhưng lại thắp sáng cho cả thế giới.",
+        "Điều ước năm mới của bạn là gì?"
+      ]
+    }
+  ]
+}

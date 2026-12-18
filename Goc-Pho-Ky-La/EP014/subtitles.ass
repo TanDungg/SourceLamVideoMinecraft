@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.54,Main,,0,0,0,,{\fad(80,80)}Ở con hẻm này, có cây đàn piano cũ
+Dialogue: 0,0:00:02.54,0:00:04.54,Main,,0,0,0,,{\fad(80,80)}bỏ ngoài sân, nhưng cứ 10 giờ tối
+Dialogue: 0,0:00:04.54,0:00:06.36,Quote,,0,0,0,,{\fad(80,80)}nó lại tự vang lên tiếng nhạc!
+Dialogue: 0,0:00:06.81,0:00:08.54,Main,,0,0,0,,{\fad(80,80)}Nhìn từ xa ghế đàn trống trơn,
+Dialogue: 0,0:00:08.54,0:00:10.21,Main,,0,0,0,,{\fad(80,80)}ai đi ngang cũng dựng tóc gáy
+Dialogue: 0,0:00:10.21,0:00:11.70,Quote,,0,0,0,,{\fad(80,80)}đồn rằng cây đàn bị ma ám!
+Dialogue: 0,0:00:12.15,0:00:14.48,Main,,0,0,0,,{\fad(80,80)}Đúng 10 giờ tối,\Nnghe tiếng đàn vang,
+Dialogue: 0,0:00:14.48,0:00:16.05,Main,,0,0,0,,{\fad(80,80)}tôi rón rén xách đèn lồng
+Dialogue: 0,0:00:16.05,0:00:17.74,Main,,0,0,0,,{\fad(80,80)}tiến lại gần mái hiên vắng.
+Dialogue: 0,0:00:18.19,0:00:19.86,Quote,,0,0,0,,{\fad(80,80)}Chiếc ghế đàn chẳng có ai ngồi!
+Dialogue: 0,0:00:19.86,0:00:21.14,Main,,0,0,0,,{\fad(80,80)}Nhưng các phím trắng đen
+Dialogue: 0,0:00:21.14,0:00:22.97,Quote,,0,0,0,,{\fad(80,80)}vẫn nhấn xuống từng nốt nhẹ nhàng!
+Dialogue: 0,0:00:23.47,0:00:25.69,Quote,,0,0,0,,{\fad(80,80)}Tôi soi đèn lên nắp\Nphím rồi bật cười!
+Dialogue: 0,0:00:25.69,0:00:27.51,Main,,0,0,0,,{\fad(80,80)}Nghệ sĩ đang chơi đàn hóa ra là
+Dialogue: 0,0:00:27.51,0:00:29.27,Quote,,0,0,0,,{\fad(80,80)}một chú mèo đen trắng nhỏ xíu!
+Dialogue: 0,0:00:29.82,0:00:32.01,Quote,,0,0,0,,{\fad(80,80)}Tiếng cười khúc khích\Nvang từ trên cao!
+Dialogue: 0,0:00:32.01,0:00:33.81,Main,,0,0,0,,{\fad(80,80)}Trên ban công tầng hai sáng đèn,
+Dialogue: 0,0:00:33.81,0:00:35.66,Main,,0,0,0,,{\fad(80,80)}một cô bé đang vẫy tay vui sướng.
+Dialogue: 0,0:00:36.21,0:00:38.55,Main,,0,0,0,,{\fad(80,80)}Cô bé đang dưỡng bệnh rất khó ngủ.
+Dialogue: 0,0:00:38.55,0:00:40.61,Main,,0,0,0,,{\fad(80,80)}Chú mèo nhỏ cứ đúng 10 giờ tối
+Dialogue: 0,0:00:40.61,0:00:43.02,Main,,0,0,0,,{\fad(80,80)}lại nhảy lên phím\Nđàn dỗ cô bé vui.
+Dialogue: 0,0:00:43.52,0:00:45.23,Main,,0,0,0,,{\fad(80,80)}Tôi khẽ ngồi xuống ghế đàn,
+Dialogue: 0,0:00:45.23,0:00:47.26,Main,,0,0,0,,{\fad(80,80)}đánh tặng một bản nhạc ru êm ái,
+Dialogue: 0,0:00:47.26,0:00:49.35,Main,,0,0,0,,{\fad(80,80)}chú mèo ngồi gù gù ngay bên cạnh.
+Dialogue: 0,0:00:49.90,0:00:51.79,Main,,0,0,0,,{\fad(80,80)}Cô bé trên ban công\Nvỗ tay rạng rỡ,
+Dialogue: 0,0:00:51.79,0:00:53.19,Main,,0,0,0,,{\fad(80,80)}con hẻm nhỏ bỗng tràn ngập
+Dialogue: 0,0:00:53.19,0:00:55.07,Main,,0,0,0,,{\fad(80,80)}giai điệu ngọt ngào\Ndưới ánh trăng.
+Dialogue: 0,0:00:55.57,0:00:57.14,Main,,0,0,0,,{\fad(80,80)}Điều ta tưởng đáng sợ nhất
+Dialogue: 0,0:00:57.14,0:00:59.07,Quote,,0,0,0,,{\fad(80,80)}lại giấu phép màu cực dễ thương!
+Dialogue: 0,0:00:59.07,0:01:01.48,Main,,0,0,0,,{\fad(80,80)}Bạn có muốn nghe chú\Nmèo chơi đàn không?

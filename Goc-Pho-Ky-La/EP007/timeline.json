@@ -1,0 +1,151 @@
+{
+  "episode": "EP007",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, có một cây đèn đường màu xanh ai đứng dưới cũng bật khóc",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 62.042,
+  "total_frames": 1489,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_bluelamp",
+      "t_start": 0.48,
+      "t_end": 5.798,
+      "dur": 5.318,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, cả con đường đều sáng đèn vàng, duy chỉ có một cây đèn đường luôn phát ra ánh sáng xanh lam kỳ lạ.",
+      "chunks": [
+        "Ở góc phố này,",
+        "cả con đường đều sáng đèn vàng...",
+        "duy chỉ có một cây đèn phát ánh sáng xanh lam!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "cry_rumor",
+      "t_start": 6.248,
+      "t_end": 12.18,
+      "dur": 5.932,
+      "pause_after": 0.45,
+      "text": "Người ta đồn nó bị ma ám, vì hễ ai đứng dưới tán đèn xanh ấy quá năm giây, dù đang vui đến mấy cũng bỗng dưng bật khóc nức nở.",
+      "chunks": [
+        "Người ta đồn nó bị ma ám!",
+        "Ai đứng dưới tán đèn xanh quá 5 giây",
+        "cũng bỗng dưng bật khóc nức nở."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_steps_in",
+      "t_start": 12.63,
+      "t_end": 18.808,
+      "dur": 6.178,
+      "pause_after": 0.45,
+      "text": "Tối hôm đó, vì không tin lời đồn, tôi cố tình bước thẳng tới đứng dưới cột đèn xanh lạnh lẽo ấy. Một giây, hai giây, ba giây...",
+      "chunks": [
+        "Không tin lời đồn, tôi bước thẳng vào",
+        "dưới tán đèn xanh lạnh lẽo ấy.",
+        "Một giây... hai giây... ba giây..."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "blue_beam",
+      "t_start": 19.258,
+      "t_end": 25.283,
+      "dur": 6.025,
+      "pause_after": 0.5,
+      "text": "Gió bỗng ngừng thổi! Ánh sáng xanh trên cao rọi thẳng xuống đỉnh đầu, rồi trên bức tường đá trước mặt bỗng hiện ra một luồng sáng kỳ lạ.",
+      "chunks": [
+        "Gió bỗng ngừng thổi!",
+        "Ánh đèn xanh rọi thẳng xuống,",
+        "chiếu lên tường đá một luồng sáng kỳ lạ!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_lens",
+      "t_start": 25.783,
+      "t_end": 31.528,
+      "dur": 5.745,
+      "pause_after": 0.55,
+      "text": "Đó không phải lời nguyền nào cả! Bên trong chao đèn ẩn một thấu kính nhỏ, chiếu rõ dòng chữ viết tay mộc mạc lên bức tường cũ.",
+      "chunks": [
+        "Đó không phải lời nguyền nào cả!",
+        "Trong chao đèn ẩn một thấu kính nhỏ,",
+        "chiếu dòng chữ viết tay lên bức tường cũ."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "healing_msg",
+      "t_start": 32.078,
+      "t_end": 37.034,
+      "dur": 4.956,
+      "pause_after": 0.55,
+      "text": "Dòng chữ viết: Hôm nay bạn đã vất vả nhiều rồi. Nếu mệt quá thì cứ khóc một chút đi, không sao đâu nhé!",
+      "chunks": [
+        "\"Hôm nay bạn đã vất vả nhiều rồi.\"",
+        "\"Nếu mệt quá thì cứ khóc một chút đi,\"",
+        "\"không sao đâu nhé!\""
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "old_keeper",
+      "t_start": 37.584,
+      "t_end": 43.29,
+      "dur": 5.706,
+      "pause_after": 0.5,
+      "text": "Hóa ra nhiều năm trước, một người thợ sửa đèn từng trải qua những đêm tuyệt vọng nhất đã âm thầm đặt chiếc lăng kính ấy ở góc phố vắng.",
+      "chunks": [
+        "Hóa ra nhiều năm trước...",
+        "một bác thợ sửa đèn từng rất cô đơn",
+        "đã âm thầm đặt lăng kính ấy tại đây."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "why_blue",
+      "t_start": 43.79,
+      "t_end": 49.264,
+      "dur": 5.474,
+      "pause_after": 0.5,
+      "text": "Bác chọn ánh đèn xanh dịu mắt để bất kỳ ai đang gồng mình mạnh mẽ giữa cuộc đời đều có một góc nhỏ được phép yếu lòng.",
+      "chunks": [
+        "Bác chọn ánh đèn xanh dịu mắt",
+        "để ai đang gồng mình mạnh mẽ",
+        "đều có một góc nhỏ được phép yếu lòng."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_relieved",
+      "t_start": 49.764,
+      "t_end": 53.923,
+      "dur": 4.159,
+      "pause_after": 0.55,
+      "text": "Khóe mắt tôi cũng bất giác cay xè, nhưng cả lồng ngực lại thấy nhẹ bẫng và ấm áp lạ thường.",
+      "chunks": [
+        "Khóe mắt tôi bất giác cay xè...",
+        "nhưng trong lòng lại thấy nhẹ bẫng",
+        "và ấm áp đến lạ thường."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.473,
+      "t_end": 59.906,
+      "dur": 5.433,
+      "pause_after": 2.15,
+      "text": "Nếu cuộc sống dạo này hơi nặng nề, cứ nghỉ một nhịp bạn nhé. Hôm nay bạn có đang giấu nỗi mệt mỏi nào một mình không?",
+      "chunks": [
+        "Nếu dạo này hơi nặng nề, cứ nghỉ một nhịp nhé.",
+        "Hôm nay bạn có đang giấu",
+        "nỗi mệt mỏi nào một mình không?"
+      ]
+    }
+  ]
+}

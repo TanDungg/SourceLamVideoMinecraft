@@ -1,0 +1,151 @@
+{
+  "episode": "EP014",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở con hẻm này, cây đàn piano cũ bỏ ngoài trời cứ 10 giờ tối lại tự phát ra tiếng nhạc",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 63.583,
+  "total_frames": 1526,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_piano",
+      "t_start": 0.48,
+      "t_end": 6.36,
+      "dur": 5.88,
+      "pause_after": 0.45,
+      "text": "Ở con hẻm này, dưới giàn dây leo có một cây đàn piano cũ bỏ không, nhưng cứ đúng mười giờ tối nó lại tự vang lên tiếng nhạc.",
+      "chunks": [
+        "Ở con hẻm này, có cây đàn piano cũ",
+        "bỏ ngoài sân, nhưng cứ 10 giờ tối",
+        "nó lại tự vang lên tiếng nhạc!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "empty_stool",
+      "t_start": 6.81,
+      "t_end": 11.702,
+      "dur": 4.892,
+      "pause_after": 0.45,
+      "text": "Người đi ngang nhìn từ xa thấy chiếc ghế đàn hoàn toàn trống trơn, ai cũng dựng tóc gáy đồn là cây đàn bị ma ám.",
+      "chunks": [
+        "Nhìn từ xa ghế đàn trống trơn,",
+        "ai đi ngang cũng dựng tóc gáy",
+        "đồn rằng cây đàn bị ma ám!"
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_creeps",
+      "t_start": 12.152,
+      "t_end": 17.743,
+      "dur": 5.591,
+      "pause_after": 0.45,
+      "text": "Đúng mười giờ tối hôm đó, nghe những nốt nhạc leng keng vang lên giữa sân vắng, tôi rón rén xách đèn lồng tiến lại gần.",
+      "chunks": [
+        "Đúng 10 giờ tối, nghe tiếng đàn vang,",
+        "tôi rón rén xách đèn lồng",
+        "tiến lại gần mái hiên vắng."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "keys_move",
+      "t_start": 18.193,
+      "t_end": 22.966,
+      "dur": 4.773,
+      "pause_after": 0.5,
+      "text": "Quả nhiên chiếc ghế đàn chẳng có ai ngồi! Nhưng những phím đàn trắng đen vẫn đang tự nhấn xuống từng nốt nhẹ nhàng.",
+      "chunks": [
+        "Chiếc ghế đàn chẳng có ai ngồi!",
+        "Nhưng các phím trắng đen",
+        "vẫn nhấn xuống từng nốt nhẹ nhàng!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_cat",
+      "t_start": 23.466,
+      "t_end": 29.268,
+      "dur": 5.802,
+      "pause_after": 0.55,
+      "text": "Tôi giơ cao đèn lồng soi lên nắp phím rồi bật cười thành tiếng! Nghệ sĩ đang chơi đàn là một chú mèo mướp đen trắng nhỏ xíu!",
+      "chunks": [
+        "Tôi soi đèn lên nắp phím rồi bật cười!",
+        "Nghệ sĩ đang chơi đàn hóa ra là",
+        "một chú mèo đen trắng nhỏ xíu!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "balcony_girl",
+      "t_start": 29.818,
+      "t_end": 35.66,
+      "dur": 5.842,
+      "pause_after": 0.55,
+      "text": "Đúng lúc đó, tiếng cười khúc khích vang từ trên cao. Trên ban công tầng hai sáng đèn, một cô bé đang vẫy tay đầy vui sướng.",
+      "chunks": [
+        "Tiếng cười khúc khích vang từ trên cao!",
+        "Trên ban công tầng hai sáng đèn,",
+        "một cô bé đang vẫy tay vui sướng."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "bedtime_song",
+      "t_start": 36.21,
+      "t_end": 43.02,
+      "dur": 6.81,
+      "pause_after": 0.5,
+      "text": "Hóa ra cô bé phải ở nhà dưỡng bệnh, đêm nào cũng khó ngủ. Chú mèo nhỏ cứ đúng mười giờ lại nhảy lên phím đàn gõ vài nốt gọi cô bé ra cười.",
+      "chunks": [
+        "Cô bé đang dưỡng bệnh rất khó ngủ.",
+        "Chú mèo nhỏ cứ đúng 10 giờ tối",
+        "lại nhảy lên phím đàn dỗ cô bé vui."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "play_together",
+      "t_start": 43.52,
+      "t_end": 49.35,
+      "dur": 5.83,
+      "pause_after": 0.55,
+      "text": "Thấy vậy, tôi khẽ ngồi xuống chiếc ghế gỗ, đánh một giai điệu ru ngủ êm ái thật sự trong khi chú mèo nhỏ ngồi gù gù ngay bên cạnh.",
+      "chunks": [
+        "Tôi khẽ ngồi xuống ghế đàn,",
+        "đánh tặng một bản nhạc ru êm ái,",
+        "chú mèo ngồi gù gù ngay bên cạnh."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "warm_applause",
+      "t_start": 49.9,
+      "t_end": 55.073,
+      "dur": 5.173,
+      "pause_after": 0.5,
+      "text": "Cô bé trên ban công vỗ tay rạng rỡ, cả con hẻm nhỏ bỗng tràn ngập giai điệu ngọt ngào ấm áp giữa ánh trăng.",
+      "chunks": [
+        "Cô bé trên ban công vỗ tay rạng rỡ,",
+        "con hẻm nhỏ bỗng tràn ngập",
+        "giai điệu ngọt ngào dưới ánh trăng."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 55.573,
+      "t_end": 61.477,
+      "dur": 5.904,
+      "pause_after": 2.1,
+      "text": "Đôi khi những điều ta tưởng đáng sợ nhất lại đang giấu một phép màu cực kỳ dễ thương. Bạn có muốn nghe chú mèo này chơi đàn không?",
+      "chunks": [
+        "Điều ta tưởng đáng sợ nhất",
+        "lại giấu phép màu cực dễ thương!",
+        "Bạn có muốn nghe chú mèo chơi đàn không?"
+      ]
+    }
+  ]
+}

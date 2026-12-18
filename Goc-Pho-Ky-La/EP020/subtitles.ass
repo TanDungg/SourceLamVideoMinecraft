@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.67,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này, giữa quảng trường
+Dialogue: 0,0:00:02.67,0:00:04.59,Main,,0,0,0,,{\fad(80,80)}có cây cổ thụ già đã khô cằn
+Dialogue: 0,0:00:04.59,0:00:06.44,Main,,0,0,0,,{\fad(80,80)}trụi lá suốt nhiều năm nay.
+Dialogue: 0,0:00:06.89,0:00:09.03,Main,,0,0,0,,{\fad(80,80)}Vậy mà cứ mỗi sáng mùa đông rét,
+Dialogue: 0,0:00:09.03,0:00:11.24,Main,,0,0,0,,{\fad(80,80)}cả thị trấn lại trầm trồ khi thấy
+Dialogue: 0,0:00:11.24,0:00:13.32,Quote,,0,0,0,,{\fad(80,80)}cành cây khô nở đầy hoa rực rỡ!
+Dialogue: 0,0:00:13.77,0:00:15.88,Main,,0,0,0,,{\fad(80,80)}Người ta gọi đó là\Nphép màu mùa đông.
+Dialogue: 0,0:00:15.88,0:00:17.82,Main,,0,0,0,,{\fad(80,80)}Đêm lạnh hôm ấy, tôi xách đèn lồng
+Dialogue: 0,0:00:17.82,0:00:19.59,Main,,0,0,0,,{\fad(80,80)}ngồi chờ bên quảng trường vắng.
+Dialogue: 0,0:00:20.04,0:00:22.54,Main,,0,0,0,,{\fad(80,80)}Nửa đêm, tiếng cười\Nkhúc khích vang lên.
+Dialogue: 0,0:00:22.54,0:00:24.36,Main,,0,0,0,,{\fad(80,80)}Vài bóng dáng nhỏ xíu rón rén
+Dialogue: 0,0:00:24.36,0:00:26.49,Quote,,0,0,0,,{\fad(80,80)}chạy tới vây quanh gốc cây cổ thụ!
+Dialogue: 0,0:00:26.99,0:00:28.99,Quote,,0,0,0,,{\fad(80,80)}Không phải phép thuật nào cả!
+Dialogue: 0,0:00:28.99,0:00:31.06,Main,,0,0,0,,{\fad(80,80)}Đó là cô giáo già cùng tụi nhỏ
+Dialogue: 0,0:00:31.06,0:00:33.41,Quote,,0,0,0,,{\fad(80,80)}mang theo giỏ hoa giấy đủ sắc màu!
+Dialogue: 0,0:00:33.96,0:00:35.67,Main,,0,0,0,,{\fad(80,80)}Từng bạn nhỏ cẩn\Nthận buộc lên cành
+Dialogue: 0,0:00:35.67,0:00:37.44,Main,,0,0,0,,{\fad(80,80)}hàng trăm bông hoa\Ngiấy gấp thủ công
+Dialogue: 0,0:00:37.44,0:00:39.05,Main,,0,0,0,,{\fad(80,80)}rực rỡ sắc hồng, vàng, xanh biếc.
+Dialogue: 0,0:00:39.60,0:00:42.27,Main,,0,0,0,,{\fad(80,80)}Cây từng che mát cho\Nbao thế hệ trẻ nhỏ.
+Dialogue: 0,0:00:42.27,0:00:44.26,Main,,0,0,0,,{\fad(80,80)}Tụi nhỏ sợ mùa đông cây cô đơn
+Dialogue: 0,0:00:44.26,0:00:46.53,Quote,,0,0,0,,{\fad(80,80)}nên đêm nào cũng gấp hoa tặng cây!
+Dialogue: 0,0:00:47.08,0:00:48.81,Main,,0,0,0,,{\fad(80,80)}Tôi vội chạy tới phụ giữ thang gỗ
+Dialogue: 0,0:00:48.81,0:00:50.65,Main,,0,0,0,,{\fad(80,80)}rồi gắn một bông\Nhoa giấy vàng tươi
+Dialogue: 0,0:00:50.65,0:00:52.33,Main,,0,0,0,,{\fad(80,80)}lên nhánh cao nhất cùng tụi nhỏ.
+Dialogue: 0,0:00:52.83,0:00:54.31,Main,,0,0,0,,{\fad(80,80)}Dưới ánh đèn vàng ấm áp,
+Dialogue: 0,0:00:54.31,0:00:56.23,Main,,0,0,0,,{\fad(80,80)}cây cổ thụ già bừng sáng rực rỡ
+Dialogue: 0,0:00:56.23,0:00:58.21,Main,,0,0,0,,{\fad(80,80)}như khu vườn xuân giữa đêm đông.
+Dialogue: 0,0:00:58.76,0:01:00.77,Main,,0,0,0,,{\fad(80,80)}Cây có thể già đi theo năm tháng,
+Dialogue: 0,0:01:00.77,0:01:02.91,Main,,0,0,0,,{\fad(80,80)}nhưng kỷ niệm đẹp\Nthì mãi nở hoa...
+Dialogue: 0,0:01:02.91,0:01:05.17,Main,,0,0,0,,{\fad(80,80)}Tuổi thơ bạn có kỷ\Nniệm nào đáng nhớ?

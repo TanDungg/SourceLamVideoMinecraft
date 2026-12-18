@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:01.37,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này,
+Dialogue: 0,0:00:01.37,0:00:02.36,Main,,0,0,0,,{\fad(80,80)}cứ đúng 9 giờ tối,
+Dialogue: 0,0:00:02.36,0:00:04.12,Main,,0,0,0,,{\fad(80,80)}mọi cánh cửa đều phải khóa chặt.
+Dialogue: 0,0:00:04.62,0:00:05.93,Main,,0,0,0,,{\fad(80,80)}Người lớn bảo, sau 9 giờ
+Dialogue: 0,0:00:05.93,0:00:07.83,Main,,0,0,0,,{\fad(80,80)}có một cái bóng cao lớn đi dọc phố.
+Dialogue: 0,0:00:07.83,0:00:09.08,Main,,0,0,0,,{\fad(80,80)}Hễ thấy nhà nào hé cửa,
+Dialogue: 0,0:00:09.08,0:00:10.76,Main,,0,0,0,,{\fad(80,80)}nó sẽ dừng lại ngay trước hiên.
+Dialogue: 0,0:00:11.26,0:00:12.42,Main,,0,0,0,,{\fad(80,80)}Ai cũng sợ chết khiếp.
+Dialogue: 0,0:00:12.42,0:00:13.63,Main,,0,0,0,,{\fad(80,80)}Chỉ riêng tối hôm đó...
+Dialogue: 0,0:00:13.63,0:00:14.69,Main,,0,0,0,,{\fad(80,80)}tôi giật mình nhớ ra
+Dialogue: 0,0:00:14.69,0:00:16.64,Main,,0,0,0,,{\fad(80,80)}mình để quên cặp sách ngoài bậc thềm.
+Dialogue: 0,0:00:17.19,0:00:18.90,Quote,,0,0,0,,{\fad(80,80)}Chuông đồng hồ vừa điểm 9 tiếng!
+Dialogue: 0,0:00:18.90,0:00:20.30,Main,,0,0,0,,{\fad(80,80)}Tôi vội hé nhẹ cánh cửa gỗ
+Dialogue: 0,0:00:20.30,0:00:21.70,Main,,0,0,0,,{\fad(80,80)}nhìn ra màn sương dày đặc.
+Dialogue: 0,0:00:22.25,0:00:23.48,Main,,0,0,0,,{\fad(80,80)}Tiếng bước chân nặng nề
+Dialogue: 0,0:00:23.48,0:00:24.72,Main,,0,0,0,,{\fad(80,80)}vang lên giữa phố vắng.
+Dialogue: 0,0:00:24.72,0:00:26.11,Main,,0,0,0,,{\fad(80,80)}Một cái bóng áo choàng đen
+Dialogue: 0,0:00:26.11,0:00:27.94,Main,,0,0,0,,{\fad(80,80)}dừng sừng sững ngay trước nhà tôi.
+Dialogue: 0,0:00:28.54,0:00:29.76,Main,,0,0,0,,{\fad(80,80)}Tim tôi như ngừng đập...
+Dialogue: 0,0:00:29.76,0:00:31.04,Main,,0,0,0,,{\fad(80,80)}Cái bóng từ từ cúi xuống,
+Dialogue: 0,0:00:31.04,0:00:32.02,Main,,0,0,0,,{\fad(80,80)}rồi đưa bàn tay dài
+Dialogue: 0,0:00:32.02,0:00:33.55,Main,,0,0,0,,{\fad(80,80)}chạm về phía cánh cửa đang mở.
+Dialogue: 0,0:00:34.20,0:00:35.60,Main,,0,0,0,,{\fad(80,80)}Nhưng nó không hề bước vào.
+Dialogue: 0,0:00:35.60,0:00:37.52,Main,,0,0,0,,{\fad(80,80)}Nó nhẹ nhàng nhặt chiếc cặp ướt sũng,
+Dialogue: 0,0:00:37.52,0:00:39.39,Main,,0,0,0,,{\fad(80,80)}đặt gọn gàng vào trong hiên khô ráo.
+Dialogue: 0,0:00:39.94,0:00:41.53,Main,,0,0,0,,{\fad(80,80)}Ánh đèn lồng khẽ lóe lên...
+Dialogue: 0,0:00:41.53,0:00:42.89,Quote,,0,0,0,,{\fad(80,80)}Đó không phải quái vật!
+Dialogue: 0,0:00:42.89,0:00:44.12,Main,,0,0,0,,{\fad(80,80)}Mà là ông lão gác đêm
+Dialogue: 0,0:00:44.12,0:00:46.19,Main,,0,0,0,,{\fad(80,80)}âm thầm đi tuần bảo vệ cả thị trấn.
+Dialogue: 0,0:00:46.78,0:00:48.56,Main,,0,0,0,,{\fad(80,80)}Ông khẽ khàng gài chặt cửa giúp tôi,
+Dialogue: 0,0:00:48.56,0:00:49.94,Main,,0,0,0,,{\fad(80,80)}đặt lại một viên sáng nhỏ...
+Dialogue: 0,0:00:49.94,0:00:51.72,Main,,0,0,0,,{\fad(80,80)}rồi lặng lẽ bước tiếp trong màn đêm.
+Dialogue: 0,0:00:52.42,0:00:53.86,Main,,0,0,0,,{\fad(80,80)}Đôi khi, thứ ta sợ hãi nhất...
+Dialogue: 0,0:00:53.86,0:00:55.59,Main,,0,0,0,,{\fad(80,80)}lại chỉ là thứ ta chưa từng nhìn kỹ.
+Dialogue: 0,0:00:55.59,0:00:57.17,Main,,0,0,0,,{\fad(80,80)}Bạn có đoán ra cái kết này không?

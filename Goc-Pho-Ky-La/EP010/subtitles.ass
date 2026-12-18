@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.54,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này, trời âm 10 độ
+Dialogue: 0,0:00:02.54,0:00:05.02,Main,,0,0,0,,{\fad(80,80)}cả công viên phủ\Ntuyết trắng xóa...
+Dialogue: 0,0:00:05.02,0:00:07.22,Quote,,0,0,0,,{\fad(80,80)}trừ một chiếc ghế luôn ấm nóng!
+Dialogue: 0,0:00:07.67,0:00:09.37,Quote,,0,0,0,,{\fad(80,80)}Hơi ấm bốc lên giữa trời đông!
+Dialogue: 0,0:00:09.37,0:00:11.07,Main,,0,0,0,,{\fad(80,80)}Người ta đồn dưới chiếc ghế ấy
+Dialogue: 0,0:00:11.07,0:00:12.66,Main,,0,0,0,,{\fad(80,80)}giấu một linh hồn lửa kỳ bí.
+Dialogue: 0,0:00:13.11,0:00:15.03,Main,,0,0,0,,{\fad(80,80)}Tối đó đi học về tay chân tê cóng.
+Dialogue: 0,0:00:15.03,0:00:16.10,Main,,0,0,0,,{\fad(80,80)}Đánh liều một phen,
+Dialogue: 0,0:00:16.10,0:00:18.07,Main,,0,0,0,,{\fad(80,80)}tôi ngồi thử xuống\Nchiếc ghế lạ ấy.
+Dialogue: 0,0:00:18.52,0:00:19.64,Main,,0,0,0,,{\fad(80,80)}Vừa chạm vào mặt gỗ,
+Dialogue: 0,0:00:19.64,0:00:21.50,Main,,0,0,0,,{\fad(80,80)}một luồng hơi ấm dịu nhẹ lan tỏa,
+Dialogue: 0,0:00:21.50,0:00:23.29,Quote,,0,0,0,,{\fad(80,80)}cái lạnh tan biến ngay tức khắc!
+Dialogue: 0,0:00:23.79,0:00:25.74,Main,,0,0,0,,{\fad(80,80)}Tôi cúi xuống soi đèn vào gầm ghế.
+Dialogue: 0,0:00:25.74,0:00:27.52,Main,,0,0,0,,{\fad(80,80)}Dưới thanh gỗ là đường ống đồng
+Dialogue: 0,0:00:27.52,0:00:29.42,Quote,,0,0,0,,{\fad(80,80)}uốn lượn đang tỏa hơi ấm nhè nhẹ!
+Dialogue: 0,0:00:29.92,0:00:31.49,Main,,0,0,0,,{\fad(80,80)}Lần theo đường ống qua hàng rào,
+Dialogue: 0,0:00:31.49,0:00:33.07,Main,,0,0,0,,{\fad(80,80)}nó dẫn thẳng tới lò hơi tầng hầm
+Dialogue: 0,0:00:33.07,0:00:34.84,Main,,0,0,0,,{\fad(80,80)}của tiệm giặt cũ\Nngay sát công viên.
+Dialogue: 0,0:00:35.39,0:00:36.80,Main,,0,0,0,,{\fad(80,80)}Qua khung cửa sổ sáng đèn,
+Dialogue: 0,0:00:36.80,0:00:38.65,Main,,0,0,0,,{\fad(80,80)}ông chủ tiệm giặt tóc bạc mỉm cười
+Dialogue: 0,0:00:38.65,0:00:40.55,Quote,,0,0,0,,{\fad(80,80)}vẫy tay chào tôi\Nbên tách trà nóng!
+Dialogue: 0,0:00:41.10,0:00:43.13,Main,,0,0,0,,{\fad(80,80)}Ông nối phần hơi ấm dư từ máy sấy
+Dialogue: 0,0:00:43.13,0:00:44.85,Main,,0,0,0,,{\fad(80,80)}ra dưới chiếc ghế công viên,
+Dialogue: 0,0:00:44.85,0:00:47.07,Main,,0,0,0,,{\fad(80,80)}để người trực đêm\Nkhông bị cóng rét.
+Dialogue: 0,0:00:47.57,0:00:49.15,Main,,0,0,0,,{\fad(80,80)}Ông chưa từng treo biển kể công,
+Dialogue: 0,0:00:49.15,0:00:50.58,Main,,0,0,0,,{\fad(80,80)}chỉ lặng lẽ giữ chiếc ghế nhỏ
+Dialogue: 0,0:00:50.58,0:00:52.26,Main,,0,0,0,,{\fad(80,80)}luôn ấm áp suốt bao mùa tuyết rơi.
+Dialogue: 0,0:00:52.81,0:00:54.60,Main,,0,0,0,,{\fad(80,80)}Hơi ấm thật sự nằm ở tấm lòng
+Dialogue: 0,0:00:54.60,0:00:56.27,Main,,0,0,0,,{\fad(80,80)}biết nghĩ cho người khác...
+Dialogue: 0,0:00:56.27,0:00:58.74,Main,,0,0,0,,{\fad(80,80)}Câu chuyện này có làm\Nbạn ấm lòng không?

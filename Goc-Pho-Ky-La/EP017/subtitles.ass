@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.31,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này, trên tường gạch cũ
+Dialogue: 0,0:00:02.31,0:00:04.14,Main,,0,0,0,,{\fad(80,80)}có chiếc gương đồng vô cùng kỳ lạ:
+Dialogue: 0,0:00:04.14,0:00:06.13,Quote,,0,0,0,,{\fad(80,80)}nó chẳng bao giờ\Nhiện khuôn mặt buồn!
+Dialogue: 0,0:00:06.58,0:00:08.42,Main,,0,0,0,,{\fad(80,80)}Ai mệt mỏi đứng\Ntrước chiếc gương ấy
+Dialogue: 0,0:00:08.42,0:00:09.86,Main,,0,0,0,,{\fad(80,80)}đều bất ngờ thấy trong gương
+Dialogue: 0,0:00:09.86,0:00:11.75,Quote,,0,0,0,,{\fad(80,80)}một nụ cười rạng rỡ\Nvẫy tay chào lại!
+Dialogue: 0,0:00:12.20,0:00:13.78,Main,,0,0,0,,{\fad(80,80)}Chiều đó tôi gặp chuyện buồn,
+Dialogue: 0,0:00:13.78,0:00:15.41,Main,,0,0,0,,{\fad(80,80)}bước lê thê trong con ngõ vắng
+Dialogue: 0,0:00:15.41,0:00:17.43,Main,,0,0,0,,{\fad(80,80)}rồi dừng chân trước\Nchiếc gương đồng.
+Dialogue: 0,0:00:17.88,0:00:19.64,Quote,,0,0,0,,{\fad(80,80)}Quả nhiên! Dù tôi đang buồn bã,
+Dialogue: 0,0:00:19.64,0:00:21.96,Main,,0,0,0,,{\fad(80,80)}hình bóng trong khung\Ngương vẫn cười tươi
+Dialogue: 0,0:00:21.96,0:00:23.66,Quote,,0,0,0,,{\fad(80,80)}và giơ tay vẫy chào đầy ấm áp!
+Dialogue: 0,0:00:24.16,0:00:26.30,Main,,0,0,0,,{\fad(80,80)}Tôi bước sát đưa\Ntay chạm mặt kính.
+Dialogue: 0,0:00:26.30,0:00:28.07,Main,,0,0,0,,{\fad(80,80)}Ngay lập tức, khung kính đồng
+Dialogue: 0,0:00:28.07,0:00:29.85,Quote,,0,0,0,,{\fad(80,80)}khẽ bật mở ra phía bên trong!
+Dialogue: 0,0:00:30.35,0:00:32.36,Quote,,0,0,0,,{\fad(80,80)}Đó không phải gương thần nào cả!
+Dialogue: 0,0:00:32.36,0:00:33.81,Main,,0,0,0,,{\fad(80,80)}Mà là ô cửa sổ xưởng vẽ
+Dialogue: 0,0:00:33.81,0:00:36.01,Quote,,0,0,0,,{\fad(80,80)}của một anh họa sĩ\Ntrẻ ngồi xe lăn!
+Dialogue: 0,0:00:36.56,0:00:38.13,Main,,0,0,0,,{\fad(80,80)}Anh cười hiền, đưa qua khung cửa
+Dialogue: 0,0:00:38.13,0:00:39.81,Main,,0,0,0,,{\fad(80,80)}tấm bưu thiếp vẽ mặt trời vàng rực
+Dialogue: 0,0:00:39.81,0:00:41.34,Main,,0,0,0,,{\fad(80,80)}còn thơm mùi màu nước tặng tôi.
+Dialogue: 0,0:00:41.84,0:00:43.59,Main,,0,0,0,,{\fad(80,80)}Từ ngày không thể đi lại ra phố,
+Dialogue: 0,0:00:43.59,0:00:45.62,Quote,,0,0,0,,{\fad(80,80)}anh biến cửa sổ thành\N"gương nụ cười"
+Dialogue: 0,0:00:45.62,0:00:47.60,Main,,0,0,0,,{\fad(80,80)}để tiếp thêm niềm\Nvui cho mọi người.
+Dialogue: 0,0:00:48.15,0:00:50.12,Main,,0,0,0,,{\fad(80,80)}Nỗi buồn của tôi\Nbỗng tan biến hết.
+Dialogue: 0,0:00:50.12,0:00:52.04,Main,,0,0,0,,{\fad(80,80)}Tôi giơ cao tấm bưu thiếp mặt trời
+Dialogue: 0,0:00:52.04,0:00:53.80,Main,,0,0,0,,{\fad(80,80)}và cười thật tươi chào lại anh.
+Dialogue: 0,0:00:54.34,0:00:56.42,Main,,0,0,0,,{\fad(80,80)}Phép màu đôi khi chỉ là có ai đó
+Dialogue: 0,0:00:56.42,0:00:58.05,Main,,0,0,0,,{\fad(80,80)}mỉm cười với bạn trước...
+Dialogue: 0,0:00:58.05,0:00:59.93,Main,,0,0,0,,{\fad(80,80)}Hôm nay bạn đã mỉm cười chưa?

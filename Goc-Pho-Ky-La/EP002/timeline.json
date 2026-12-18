@@ -1,0 +1,158 @@
+{
+  "episode": "EP002",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thế giới này, trên đầu mỗi người chỉ có 100 từ mỗi ngày",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 59.917,
+  "total_frames": 1438,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_market",
+      "t_start": 0.55,
+      "t_end": 3.866,
+      "dur": 3.316,
+      "pause_after": 0.5,
+      "text": "Ở thế giới này, trên đầu mỗi người chỉ hiện đúng một trăm từ mỗi ngày.",
+      "chunks": [
+        "Ở thế giới này,",
+        "trên đầu mỗi người",
+        "chỉ hiện đúng 100 từ mỗi ngày."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "zero_mute",
+      "t_start": 4.366,
+      "t_end": 10.334,
+      "dur": 5.968,
+      "pause_after": 0.5,
+      "text": "Mỗi lần bạn mở miệng nói, con số ấy lại giảm dần. Hết sạch một trăm từ, bạn sẽ mất tiếng cho tới tận nửa đêm.",
+      "chunks": [
+        "Mỗi lần bạn mở miệng nói,",
+        "con số ấy lại giảm dần.",
+        "Hết sạch 100 từ,",
+        "bạn sẽ mất tiếng tới tận nửa đêm."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "dad_bakery",
+      "t_start": 10.834,
+      "t_end": 16.381,
+      "dur": 5.547,
+      "pause_after": 0.55,
+      "text": "Nhưng có một người kỳ lạ lắm, đó là bố tôi. Cả ngày bán bánh, bố chỉ mỉm cười gật đầu chứ chẳng nói một lời nào.",
+      "chunks": [
+        "Nhưng có một người kỳ lạ lắm...",
+        "đó là bố tôi.",
+        "Cả ngày bán bánh,",
+        "bố chỉ cười chứ chẳng nói một lời."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "dinner_97",
+      "t_start": 16.931,
+      "t_end": 22.608,
+      "dur": 5.677,
+      "pause_after": 0.55,
+      "text": "Đến tận bữa tối, trên đầu bố vẫn còn nguyên một trăm từ. Bố chỉ gắp thức ăn cho tôi rồi khẽ nói, ăn đi con.",
+      "chunks": [
+        "Đến tận bữa tối,",
+        "trên đầu bố vẫn còn nguyên 100 từ.",
+        "Bố chỉ gắp thức ăn rồi khẽ nói:",
+        "\"Ăn đi con.\""
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "boy_hurt",
+      "t_start": 23.158,
+      "t_end": 28.438,
+      "dur": 5.28,
+      "pause_after": 0.65,
+      "text": "Con số nhảy xuống chín mươi bảy rồi đứng im. Tôi tủi thân lắm, tôi nghĩ chắc bố chẳng muốn nói chuyện với mình nữa.",
+      "chunks": [
+        "Con số nhảy xuống 97 rồi đứng im.",
+        "Tôi tủi thân lắm...",
+        "tôi nghĩ bố chẳng muốn",
+        "nói chuyện với mình nữa."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "night_peek",
+      "t_start": 29.088,
+      "t_end": 34.09,
+      "dur": 5.002,
+      "pause_after": 0.55,
+      "text": "Cho đến khuya hôm đó, tôi vô tình đi ngang qua căn phòng nhỏ của bà nội, và thấy ánh đèn vẫn còn sáng.",
+      "chunks": [
+        "Cho đến khuya hôm đó,",
+        "tôi vô tình đi ngang qua phòng bà nội...",
+        "và thấy ánh đèn vẫn còn sáng."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "grandma_reveal",
+      "t_start": 34.64,
+      "t_end": 40.155,
+      "dur": 5.515,
+      "pause_after": 0.55,
+      "text": "Bên trong, bố đang ngồi nắm chặt tay bà, kiên nhẫn kể từng câu chuyện nhỏ. Con số trên đầu bố cứ thế tụt dần.",
+      "chunks": [
+        "Bên trong, bố đang nắm chặt tay bà,",
+        "kiên nhẫn kể từng câu chuyện nhỏ.",
+        "Con số trên đầu bố",
+        "cứ thế tụt dần..."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "alzheimer_twist",
+      "t_start": 40.705,
+      "t_end": 47.9,
+      "dur": 7.195,
+      "pause_after": 0.6,
+      "text": "Thì ra bà bị đãng trí, cứ mỗi sáng thức dậy bà lại quên hết mọi người. Bố tiết kiệm cả ngày, chỉ để mỗi tối nhắc lại tên cả nhà cho bà nhớ.",
+      "chunks": [
+        "Thì ra bà bị đãng trí...",
+        "mỗi sáng lại quên hết mọi người.",
+        "Bố tiết kiệm cả ngày,",
+        "chỉ để mỗi tối nhắc tên cả nhà cho bà nhớ."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "countdown_zero",
+      "t_start": 48.5,
+      "t_end": 53.302,
+      "dur": 4.802,
+      "pause_after": 0.7,
+      "text": "Cho đến ba từ cuối cùng, con yêu mẹ. Con số về không, còn bà thì mỉm cười ngủ thiếp đi bình yên.",
+      "chunks": [
+        "Cho đến 3 từ cuối cùng:",
+        "\"Con yêu mẹ.\"",
+        "Con số về 0...",
+        "bà mỉm cười ngủ thiếp đi bình yên."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.002,
+      "t_end": 57.414,
+      "dur": 3.412,
+      "pause_after": 2.5,
+      "text": "Còn bạn, nếu hôm nay chỉ còn đúng ba từ cuối cùng, bạn sẽ nói với ai?",
+      "chunks": [
+        "Còn bạn...",
+        "nếu hôm nay chỉ còn đúng 3 từ,",
+        "bạn sẽ nói với ai?"
+      ]
+    }
+  ]
+}

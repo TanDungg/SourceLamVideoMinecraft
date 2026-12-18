@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.65,0:00:01.46,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này,
+Dialogue: 0,0:00:01.46,0:00:02.53,Main,,0,0,0,,{\fad(80,80)}mỗi lần bạn nói dối,
+Dialogue: 0,0:00:02.53,0:00:03.93,Main,,0,0,0,,{\fad(80,80)}một màu sắc trên người bạn
+Dialogue: 0,0:00:03.93,0:00:05.00,Main,,0,0,0,,{\fad(80,80)}sẽ biến mất mãi mãi.
+Dialogue: 0,0:00:05.55,0:00:07.20,Main,,0,0,0,,{\fad(80,80)}Vì thế, hầu hết người lớn ở đây
+Dialogue: 0,0:00:07.20,0:00:07.99,Main,,0,0,0,,{\fad(80,80)}đều chỉ còn lại
+Dialogue: 0,0:00:07.99,0:00:09.37,Main,,0,0,0,,{\fad(80,80)}một màu xám xịt, lạnh lẽo.
+Dialogue: 0,0:00:09.87,0:00:11.02,Main,,0,0,0,,{\fad(80,80)}Nhưng mẹ tôi thì khác.
+Dialogue: 0,0:00:11.02,0:00:12.16,Main,,0,0,0,,{\fad(80,80)}Suốt tuổi thơ của tôi,
+Dialogue: 0,0:00:12.16,0:00:13.20,Main,,0,0,0,,{\fad(80,80)}mẹ là người duy nhất
+Dialogue: 0,0:00:13.20,0:00:14.45,Main,,0,0,0,,{\fad(80,80)}vẫn luôn rực rỡ sắc màu.
+Dialogue: 0,0:00:15.00,0:00:15.93,Main,,0,0,0,,{\fad(80,80)}Cho đến một ngày,
+Dialogue: 0,0:00:15.93,0:00:17.29,Main,,0,0,0,,{\fad(80,80)}tôi bàng hoàng nhận ra...
+Dialogue: 0,0:00:17.29,0:00:19.20,Main,,0,0,0,,{\fad(80,80)}đôi tay, chiếc áo, rồi khuôn mặt mẹ
+Dialogue: 0,0:00:19.20,0:00:20.78,Main,,0,0,0,,{\fad(80,80)}cũng dần chuyển sang màu xám.
+Dialogue: 0,0:00:21.38,0:00:22.54,Main,,0,0,0,,{\fad(80,80)}Tôi đã rất thất vọng.
+Dialogue: 0,0:00:22.54,0:00:24.25,Main,,0,0,0,,{\fad(80,80)}Tôi nghĩ mẹ cũng như bao người,
+Dialogue: 0,0:00:24.25,0:00:25.91,Main,,0,0,0,,{\fad(80,80)}đã nói dối tôi rất nhiều điều.
+Dialogue: 0,0:00:26.61,0:00:27.61,Main,,0,0,0,,{\fad(80,80)}Nhưng mãi sau này,
+Dialogue: 0,0:00:27.61,0:00:28.89,Main,,0,0,0,,{\fad(80,80)}tôi mới hiểu ra sự thật
+Dialogue: 0,0:00:28.89,0:00:30.72,Main,,0,0,0,,{\fad(80,80)}đằng sau những màu sắc đã mất ấy.
+Dialogue: 0,0:00:31.27,0:00:32.41,Main,,0,0,0,,{\fad(80,80)}Đôi tay mẹ hóa xám...
+Dialogue: 0,0:00:32.41,0:00:34.37,Main,,0,0,0,,{\fad(80,80)}từ những tối mẹ nhường hết phần ngon
+Dialogue: 0,0:00:34.37,0:00:35.95,Quote,,0,0,0,,{\fad(80,80)}rồi cười bảo: "Mẹ ăn no rồi."
+Dialogue: 0,0:00:36.60,0:00:37.66,Main,,0,0,0,,{\fad(80,80)}Chiếc áo mẹ mất màu...
+Dialogue: 0,0:00:37.66,0:00:39.36,Main,,0,0,0,,{\fad(80,80)}từ những đêm khuya mẹ thức làm việc
+Dialogue: 0,0:00:39.36,0:00:41.05,Quote,,0,0,0,,{\fad(80,80)}nhưng luôn nói: "Mẹ không mệt đâu."
+Dialogue: 0,0:00:41.70,0:00:43.23,Main,,0,0,0,,{\fad(80,80)}Và sắc màu cuối cùng biến mất...
+Dialogue: 0,0:00:43.23,0:00:44.33,Main,,0,0,0,,{\fad(80,80)}vào buổi chiều gió lạnh
+Dialogue: 0,0:00:44.33,0:00:45.86,Main,,0,0,0,,{\fad(80,80)}mẹ khoác áo cho tôi rồi khẽ nói:
+Dialogue: 0,0:00:45.86,0:00:46.82,Quote,,0,0,0,,{\fad(80,80)}"Mẹ không lạnh đâu."
+Dialogue: 0,0:00:47.57,0:00:48.97,Main,,0,0,0,,{\fad(80,80)}Hóa ra, có những lời nói dối
+Dialogue: 0,0:00:48.97,0:00:49.87,Main,,0,0,0,,{\fad(80,80)}không hề xấu xa...
+Dialogue: 0,0:00:49.87,0:00:50.77,Main,,0,0,0,,{\fad(80,80)}mà được dệt nên từ
+Dialogue: 0,0:00:50.77,0:00:51.91,Main,,0,0,0,,{\fad(80,80)}tất cả tình yêu thương.

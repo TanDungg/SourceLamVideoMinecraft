@@ -1,0 +1,156 @@
+{
+  "episode": "EP003",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, mọi nhà phải khóa cửa trước 9 giờ tối",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 59.667,
+  "total_frames": 1432,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_clock",
+      "t_start": 0.55,
+      "t_end": 4.121,
+      "dur": 3.571,
+      "pause_after": 0.5,
+      "text": "Ở thị trấn này, cứ đúng chín giờ tối, mọi cánh cửa đều phải khóa chặt.",
+      "chunks": [
+        "Ở thị trấn này,",
+        "cứ đúng 9 giờ tối,",
+        "mọi cánh cửa đều phải khóa chặt."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "town_lockdown",
+      "t_start": 4.621,
+      "t_end": 10.762,
+      "dur": 6.141,
+      "pause_after": 0.5,
+      "text": "Người lớn bảo, sau chín giờ có một cái bóng cao lớn đi dọc con phố. Hễ thấy nhà nào hé cửa, nó sẽ dừng lại ngay trước hiên.",
+      "chunks": [
+        "Người lớn bảo, sau 9 giờ",
+        "có một cái bóng cao lớn đi dọc phố.",
+        "Hễ thấy nhà nào hé cửa,",
+        "nó sẽ dừng lại ngay trước hiên."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "forgotten_bag",
+      "t_start": 11.262,
+      "t_end": 16.636,
+      "dur": 5.374,
+      "pause_after": 0.55,
+      "text": "Ai cũng sợ chết khiếp. Chỉ riêng tối hôm đó, tôi giật mình nhớ ra mình để quên chiếc cặp sách ngoài bậc thềm.",
+      "chunks": [
+        "Ai cũng sợ chết khiếp.",
+        "Chỉ riêng tối hôm đó...",
+        "tôi giật mình nhớ ra",
+        "mình để quên cặp sách ngoài bậc thềm."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "door_ajar",
+      "t_start": 17.186,
+      "t_end": 21.698,
+      "dur": 4.512,
+      "pause_after": 0.55,
+      "text": "Chuông đồng hồ vừa điểm chín tiếng vang dội. Tôi vội hé nhẹ cánh cửa gỗ nhìn ra màn sương dày đặc.",
+      "chunks": [
+        "Chuông đồng hồ vừa điểm 9 tiếng!",
+        "Tôi vội hé nhẹ cánh cửa gỗ",
+        "nhìn ra màn sương dày đặc."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "shadow_arrives",
+      "t_start": 22.248,
+      "t_end": 27.935,
+      "dur": 5.687,
+      "pause_after": 0.6,
+      "text": "Tiếng bước chân nặng nề vang lên giữa phố vắng. Một cái bóng khoác áo choàng đen sừng sững tiến tới ngay trước bậc thềm nhà tôi.",
+      "chunks": [
+        "Tiếng bước chân nặng nề",
+        "vang lên giữa phố vắng.",
+        "Một cái bóng áo choàng đen",
+        "dừng sừng sững ngay trước nhà tôi."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "tense_reach",
+      "t_start": 28.535,
+      "t_end": 33.553,
+      "dur": 5.018,
+      "pause_after": 0.65,
+      "text": "Tim tôi như ngừng đập. Cái bóng từ từ cúi xuống, rồi đưa bàn tay dài chạm về phía cánh cửa đang khép hờ.",
+      "chunks": [
+        "Tim tôi như ngừng đập...",
+        "Cái bóng từ từ cúi xuống,",
+        "rồi đưa bàn tay dài",
+        "chạm về phía cánh cửa đang mở."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "twist_backpack",
+      "t_start": 34.203,
+      "t_end": 39.393,
+      "dur": 5.19,
+      "pause_after": 0.55,
+      "text": "Nhưng nó không hề bước vào. Nó chỉ nhẹ nhàng nhặt chiếc cặp sách ướt sũng lên, đặt gọn gàng vào trong hiên khô ráo.",
+      "chunks": [
+        "Nhưng nó không hề bước vào.",
+        "Nó nhẹ nhàng nhặt chiếc cặp ướt sũng,",
+        "đặt gọn gàng vào trong hiên khô ráo."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "guardian_reveal",
+      "t_start": 39.943,
+      "t_end": 46.185,
+      "dur": 6.242,
+      "pause_after": 0.6,
+      "text": "Ánh đèn lồng khẽ lóe lên dưới mũ trùm. Đó không phải quái vật, mà là ông lão gác đêm già nua âm thầm đi tuần bảo vệ cả thị trấn.",
+      "chunks": [
+        "Ánh đèn lồng khẽ lóe lên...",
+        "Đó không phải quái vật!",
+        "Mà là ông lão gác đêm",
+        "âm thầm đi tuần bảo vệ cả thị trấn."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "lock_door_kind",
+      "t_start": 46.785,
+      "t_end": 51.719,
+      "dur": 4.934,
+      "pause_after": 0.7,
+      "text": "Ông khẽ khàng gài chặt chốt cửa giúp tôi, đặt lại một viên sáng nhỏ, rồi lặng lẽ bước tiếp trong màn đêm.",
+      "chunks": [
+        "Ông khẽ khàng gài chặt cửa giúp tôi,",
+        "đặt lại một viên sáng nhỏ...",
+        "rồi lặng lẽ bước tiếp trong màn đêm."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 52.419,
+      "t_end": 57.169,
+      "dur": 4.75,
+      "pause_after": 2.5,
+      "text": "Đôi khi, thứ ta sợ hãi nhất lại chỉ là thứ ta chưa từng nhìn kỹ. Bạn có đoán ra cái kết này không?",
+      "chunks": [
+        "Đôi khi, thứ ta sợ hãi nhất...",
+        "lại chỉ là thứ ta chưa từng nhìn kỹ.",
+        "Bạn có đoán ra cái kết này không?"
+      ]
+    }
+  ]
+}

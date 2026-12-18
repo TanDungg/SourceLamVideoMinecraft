@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.86,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này, có hiệu sách kỳ lạ:
+Dialogue: 0,0:00:02.86,0:00:04.82,Main,,0,0,0,,{\fad(80,80)}chẳng cuốn nào dán giá tiền,
+Dialogue: 0,0:00:04.82,0:00:06.78,Quote,,0,0,0,,{\fad(80,80)}chỉ treo bảng "Trả Tùy Tâm"!
+Dialogue: 0,0:00:07.23,0:00:08.76,Main,,0,0,0,,{\fad(80,80)}Ai đi ngang cũng lắc đầu bảo
+Dialogue: 0,0:00:08.76,0:00:10.23,Main,,0,0,0,,{\fad(80,80)}bán kiểu này chẳng mấy chốc
+Dialogue: 0,0:00:10.23,0:00:12.09,Main,,0,0,0,,{\fad(80,80)}hiệu sách sẽ lỗ vốn đóng cửa thôi.
+Dialogue: 0,0:00:12.54,0:00:14.76,Main,,0,0,0,,{\fad(80,80)}Trong túi tôi chỉ\Ncòn đúng 1 đồng xu.
+Dialogue: 0,0:00:14.76,0:00:16.69,Main,,0,0,0,,{\fad(80,80)}Ngại ngùng mãi, tôi mới bước vào
+Dialogue: 0,0:00:16.69,0:00:18.55,Main,,0,0,0,,{\fad(80,80)}tìm cuốn truyện mình yêu thích.
+Dialogue: 0,0:00:19.00,0:00:21.14,Main,,0,0,0,,{\fad(80,80)}Tiệm thơm mùi giấy\Ncũ dưới đèn vàng.
+Dialogue: 0,0:00:21.14,0:00:22.98,Main,,0,0,0,,{\fad(80,80)}Tôi ôm cuốn sách bước tới quầy,
+Dialogue: 0,0:00:22.98,0:00:24.95,Main,,0,0,0,,{\fad(80,80)}ngượng ngùng chìa đồng xu nhỏ ra.
+Dialogue: 0,0:00:25.45,0:00:27.35,Main,,0,0,0,,{\fad(80,80)}Cô chủ tiệm mỉm cười thật tươi,
+Dialogue: 0,0:00:27.35,0:00:29.37,Main,,0,0,0,,{\fad(80,80)}gói sách cẩn thận rồi thả đồng xu
+Dialogue: 0,0:00:29.37,0:00:31.51,Quote,,0,0,0,,{\fad(80,80)}vào chiếc lọ thủy\Ntinh đầy ắp tiền!
+Dialogue: 0,0:00:32.06,0:00:32.98,Main,,0,0,0,,{\fad(80,80)}Cô chủ dịu dàng kể:
+Dialogue: 0,0:00:32.98,0:00:34.66,Quote,,0,0,0,,{\fad(80,80)}"Nhiều cô chú mua\Nsách hay cố tình"
+Dialogue: 0,0:00:34.66,0:00:36.40,Quote,,0,0,0,,{\fad(80,80)}"bỏ thừa tiền vào\Nchiếc lọ này lắm."
+Dialogue: 0,0:00:36.95,0:00:38.71,Main,,0,0,0,,{\fad(80,80)}Tiệm không ghi giá để bạn nhỏ
+Dialogue: 0,0:00:38.71,0:00:40.78,Main,,0,0,0,,{\fad(80,80)}chỉ có 1 đồng xu vẫn mua được sách
+Dialogue: 0,0:00:40.78,0:00:42.66,Quote,,0,0,0,,{\fad(80,80)}mà không bao giờ phải tủi thân!
+Dialogue: 0,0:00:43.21,0:00:45.15,Main,,0,0,0,,{\fad(80,80)}Ngay sau lưng tôi, một vị khách
+Dialogue: 0,0:00:45.15,0:00:46.83,Main,,0,0,0,,{\fad(80,80)}chỉ lấy một cuốn sách mỏng,
+Dialogue: 0,0:00:46.83,0:00:49.02,Main,,0,0,0,,{\fad(80,80)}rồi lặng lẽ thả tờ\Ntiền lớn vào lọ.
+Dialogue: 0,0:00:49.52,0:00:51.38,Main,,0,0,0,,{\fad(80,80)}Tôi ôm chặt cuốn sách bước ra phố,
+Dialogue: 0,0:00:51.38,0:00:53.19,Main,,0,0,0,,{\fad(80,80)}tự nhủ lớn lên nhất định quay lại
+Dialogue: 0,0:00:53.19,0:00:55.16,Main,,0,0,0,,{\fad(80,80)}góp thêm thật nhiều\Nvào chiếc lọ ấy.
+Dialogue: 0,0:00:55.71,0:00:57.37,Main,,0,0,0,,{\fad(80,80)}Sự tử tế trao đi đúng cách
+Dialogue: 0,0:00:57.37,0:00:59.02,Main,,0,0,0,,{\fad(80,80)}sẽ tự quay lại nhân đôi...
+Dialogue: 0,0:00:59.02,0:01:01.32,Main,,0,0,0,,{\fad(80,80)}Bạn có muốn ghé hiệu\Nsách này không?

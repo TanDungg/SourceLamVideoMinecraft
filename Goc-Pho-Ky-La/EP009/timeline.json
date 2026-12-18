@@ -1,0 +1,151 @@
+{
+  "episode": "EP009",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, chiếc ô màu đỏ luôn tự bật mở mỗi khi trời đổ mưa",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 61.167,
+  "total_frames": 1468,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_umbrella",
+      "t_start": 0.48,
+      "t_end": 6.117,
+      "dur": 5.637,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một chiếc ô màu đỏ buộc trên ghế đá, cứ trời đổ mưa là nó lại tự bật mở che cho người qua đường.",
+      "chunks": [
+        "Ở góc phố này,",
+        "có chiếc ô đỏ buộc trên ghế đá,",
+        "cứ trời mưa là tự bật mở!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "ghost_rumor",
+      "t_start": 6.567,
+      "t_end": 11.028,
+      "dur": 4.461,
+      "pause_after": 0.45,
+      "text": "Mọi người đều giật mình sợ hãi, đồn rằng có một bàn tay vô hình đứng sau chiếc ghế đá mỗi đêm mưa.",
+      "chunks": [
+        "Mọi người đều giật mình sợ hãi,",
+        "đồn rằng có bàn tay vô hình",
+        "đứng sau chiếc ghế mỗi đêm mưa."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_rain",
+      "t_start": 11.478,
+      "t_end": 16.733,
+      "dur": 5.255,
+      "pause_after": 0.45,
+      "text": "Tối hôm đó trời đổ cơn mưa rào bất chợt. Tôi vội chạy tới ngồi phịch xuống chiếc ghế đá lạnh ngắt để nghỉ chân.",
+      "chunks": [
+        "Tối đó trời đổ cơn mưa bất chợt.",
+        "Tôi vội chạy tới ngồi xuống",
+        "chiếc ghế đá lạnh ngắt nghỉ chân."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "auto_open",
+      "t_start": 17.183,
+      "t_end": 22.685,
+      "dur": 5.502,
+      "pause_after": 0.5,
+      "text": "Đột nhiên nghe tiếng tách nhỏ! Chiếc ô màu đỏ phía sau tự động bung rộng, che kín những hạt mưa đang rơi thẳng xuống đầu tôi.",
+      "chunks": [
+        "Đột nhiên nghe tiếng tách nhỏ!",
+        "Chiếc ô đỏ tự động bung rộng,",
+        "che kín những hạt mưa trên đầu tôi!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "peek_behind",
+      "t_start": 23.185,
+      "t_end": 27.914,
+      "dur": 4.729,
+      "pause_after": 0.5,
+      "text": "Tim tôi thót lại. Tôi từ từ quay người lại nhìn xuống phía sau gầm ghế xem thứ gì vừa kéo chiếc chốt ô.",
+      "chunks": [
+        "Tim tôi thót lại...",
+        "Tôi từ từ quay người nhìn xuống",
+        "phía sau gầm ghế xem ai vừa kéo ô."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_dog",
+      "t_start": 28.414,
+      "t_end": 34.73,
+      "dur": 6.316,
+      "pause_after": 0.55,
+      "text": "Tôi vỡ òa ngạc nhiên! Không hề có hồn ma nào cả, mà là một chú chó nhỏ lông vàng ướt sũng đang ngậm chặt sợi dây dù nối với chốt ô.",
+      "chunks": [
+        "Tôi vỡ òa ngạc nhiên!",
+        "Không hề có hồn ma nào cả,",
+        "mà là chú chó nhỏ đang ngậm dây kéo ô!"
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "old_owner",
+      "t_start": 35.28,
+      "t_end": 40.857,
+      "dur": 5.577,
+      "pause_after": 0.5,
+      "text": "Hóa ra trước đây, một ông lão hay ngồi đợi cháu ở ghế đá này đã dạy chú chó cách kéo dây mở ô mỗi khi trời đổ mưa.",
+      "chunks": [
+        "Hóa ra trước đây, một ông lão",
+        "hay ngồi đợi cháu ở ghế đá này",
+        "đã dạy chú chó cách kéo dây mở ô."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "loyal_pup",
+      "t_start": 41.357,
+      "t_end": 47.433,
+      "dur": 6.076,
+      "pause_after": 0.5,
+      "text": "Dù ông lão không còn nữa, đêm mưa nào chú chó nhỏ vẫn chạy ra nép dưới gầm ghế, kiên nhẫn bật ô che cho những người lạ mắc mưa.",
+      "chunks": [
+        "Dù ông lão không còn nữa...",
+        "đêm mưa nào chú chó vẫn ra đây,",
+        "bật ô che cho những người lạ mắc mưa."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_hugs",
+      "t_start": 47.933,
+      "t_end": 53.444,
+      "dur": 5.511,
+      "pause_after": 0.55,
+      "text": "Tôi vội cúi xuống bế chú chó ướt lạnh lên ghế ngồi cùng mình dưới tán ô đỏ ấm áp. Đuôi nó vẫy rối rít đầy hạnh phúc.",
+      "chunks": [
+        "Tôi vội bế chú chó ướt lạnh lên ghế",
+        "ngồi cùng mình dưới tán ô đỏ ấm áp.",
+        "Đuôi nó vẫy rối rít đầy hạnh phúc."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 53.994,
+      "t_end": 59.083,
+      "dur": 5.089,
+      "pause_after": 2.1,
+      "text": "Tình yêu thương của những người bạn nhỏ đôi khi ấm hơn bất kỳ mái nhà nào. Bạn có muốn ôm chú chó này một cái không?",
+      "chunks": [
+        "Tình thương của người bạn nhỏ",
+        "ấm hơn bất kỳ mái nhà nào...",
+        "Bạn có muốn ôm chú chó này không?"
+      ]
+    }
+  ]
+}

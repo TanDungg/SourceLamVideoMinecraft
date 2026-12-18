@@ -1,0 +1,151 @@
+{
+  "episode": "EP012",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, ga tàu bỏ hoang 15 năm rồi nhưng đúng 8 giờ tối còi tàu vẫn hú vang",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 64.375,
+  "total_frames": 1545,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_station",
+      "t_start": 0.48,
+      "t_end": 5.383,
+      "dur": 4.903,
+      "pause_after": 0.45,
+      "text": "Ở thị trấn này, có một nhà ga cũ đã ngừng chạy suốt mười lăm năm, đường ray rỉ sét mọc đầy cỏ dại.",
+      "chunks": [
+        "Ở thị trấn này,",
+        "có nhà ga cũ bỏ hoang 15 năm,",
+        "đường ray rỉ sét mọc đầy cỏ dại."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "ghost_whistle",
+      "t_start": 5.833,
+      "t_end": 12.17,
+      "dur": 6.337,
+      "pause_after": 0.45,
+      "text": "Vậy mà cứ đúng tám giờ tối mỗi ngày, một tiếng còi tàu vang dội lại ngân lên giữa màn sương mù. Ai cũng đồn đó là chuyến tàu ma.",
+      "chunks": [
+        "Vậy mà cứ đúng 8 giờ tối mỗi ngày,",
+        "tiếng còi tàu lại hú vang giữa sương!",
+        "Ai cũng đồn đó là chuyến tàu ma."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_platform",
+      "t_start": 12.62,
+      "t_end": 18.067,
+      "dur": 5.447,
+      "pause_after": 0.45,
+      "text": "Tối hôm đó gần đến tám giờ, tôi cầm đèn lồng bước dọc theo đường ray cũ, lặng lẽ tiến về phía sân ga mờ sương.",
+      "chunks": [
+        "Tối đó gần 8 giờ, tôi cầm đèn lồng",
+        "bước dọc theo đường ray cũ,",
+        "tiến về phía sân ga chìm trong sương."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "green_signal",
+      "t_start": 18.517,
+      "t_end": 23.903,
+      "dur": 5.386,
+      "pause_after": 0.5,
+      "text": "Đột nhiên một ánh đèn tín hiệu màu xanh lục lóe sáng ở cuối sân ga! Ngay sau đó, tiếng còi đồng vang vọng khắp thung lũng.",
+      "chunks": [
+        "Ánh đèn tín hiệu xanh lục lóe sáng!",
+        "Ngay sau đó, tiếng còi đồng",
+        "vang vọng khắp cả thung lũng đêm!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_master",
+      "t_start": 24.403,
+      "t_end": 30.567,
+      "dur": 6.164,
+      "pause_after": 0.55,
+      "text": "Bước lại gần, tôi sững người! Không hề có đoàn tàu ma nào cả — chỉ có bác trưởng ga già mặc đồng phục cũ đang tự thổi chiếc còi đồng.",
+      "chunks": [
+        "Không hề có đoàn tàu ma nào cả!",
+        "Chỉ có bác trưởng ga già tóc bạc",
+        "đang tự tay thổi chiếc còi đồng cũ!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "hill_cottage",
+      "t_start": 31.117,
+      "t_end": 36.167,
+      "dur": 5.05,
+      "pause_after": 0.55,
+      "text": "Bác khẽ chỉ tay lên căn nhà nhỏ trên sườn đồi phía xa, nơi một ô cửa sổ vàng ấm vừa sáng đèn vẫy lại.",
+      "chunks": [
+        "Bác chỉ lên căn nhà trên sườn đồi,",
+        "nơi một ô cửa sổ vàng ấm",
+        "vừa bật sáng như lời hồi đáp."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "wife_story",
+      "t_start": 36.717,
+      "t_end": 43.937,
+      "dur": 7.22,
+      "pause_after": 0.55,
+      "text": "Hóa ra vợ bác tuổi cao đã dần quên hết mọi chuyện. Nhưng mỗi tối đúng tám giờ, chỉ cần nghe tiếng còi tàu quen thuộc ngày trẻ, bà mới yên tâm đi ngủ.",
+      "chunks": [
+        "Vợ bác tuổi cao dần quên mọi chuyện.",
+        "Nhưng cứ nghe tiếng còi tàu 8 giờ tối,",
+        "bà lại mỉm cười yên tâm đi ngủ."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "promise_kept",
+      "t_start": 44.487,
+      "t_end": 50.245,
+      "dur": 5.758,
+      "pause_after": 0.5,
+      "text": "Mười lăm năm nhà ga đóng cửa cũng là mười lăm năm bác đều đặn ra sân ga thổi còi, giữ nguyên nhịp thời gian bình yên cho vợ mình.",
+      "chunks": [
+        "15 năm nhà ga ngừng chạy,",
+        "bác vẫn đều đặn ra thổi còi mỗi tối,",
+        "giữ bình yên cho người vợ già."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_salutes",
+      "t_start": 50.745,
+      "t_end": 55.891,
+      "dur": 5.146,
+      "pause_after": 0.55,
+      "text": "Dưới ánh đèn vàng sân ga vắng, bác trưởng ga khẽ vẫy chiếc đèn xanh về phía ngọn đồi với nụ cười hạnh phúc nhất.",
+      "chunks": [
+        "Bác trưởng ga khẽ vẫy đèn xanh",
+        "về phía ngọn đồi trong sương đêm",
+        "với nụ cười dịu dàng và hạnh phúc."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 56.441,
+      "t_end": 62.271,
+      "dur": 5.83,
+      "pause_after": 2.1,
+      "text": "Đoàn tàu có thể ngừng chạy, nhưng lời hứa yêu thương thì không bao giờ lỗi hẹn. Bạn có cảm động trước tình yêu của hai ông bà không?",
+      "chunks": [
+        "Đoàn tàu có thể ngừng chạy,",
+        "nhưng tình yêu thì không lỗi hẹn.",
+        "Câu chuyện này có làm bạn xúc động không?"
+      ]
+    }
+  ]
+}

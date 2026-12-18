@@ -1,0 +1,151 @@
+{
+  "episode": "EP015",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, có một hiệu sách cũ không dán giá, khách muốn trả bao nhiêu cũng được",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 63.417,
+  "total_frames": 1522,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_bookshop",
+      "t_start": 0.48,
+      "t_end": 6.777,
+      "dur": 6.297,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một hiệu sách cũ cực kỳ kỳ lạ: chẳng có cuốn sách nào dán giá tiền, ngoài cửa chỉ treo tấm bảng Trả Tùy Tâm.",
+      "chunks": [
+        "Ở góc phố này, có hiệu sách kỳ lạ:",
+        "chẳng cuốn nào dán giá tiền,",
+        "chỉ treo bảng \"Trả Tùy Tâm\"!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "skeptic_town",
+      "t_start": 7.227,
+      "t_end": 12.089,
+      "dur": 4.862,
+      "pause_after": 0.45,
+      "text": "Ai đi ngang cũng lắc đầu nghĩ rằng làm ăn kiểu này chẳng mấy chốc hiệu sách sẽ lỗ vốn rồi phải đóng cửa thôi.",
+      "chunks": [
+        "Ai đi ngang cũng lắc đầu bảo",
+        "bán kiểu này chẳng mấy chốc",
+        "hiệu sách sẽ lỗ vốn đóng cửa thôi."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_one_coin",
+      "t_start": 12.539,
+      "t_end": 18.549,
+      "dur": 6.01,
+      "pause_after": 0.45,
+      "text": "Tối hôm đó, trong túi tôi chỉ còn đúng một đồng xu lẻ. Ngại ngùng mãi, tôi mới dám đẩy cửa bước vào tìm cuốn truyện tranh mình thích.",
+      "chunks": [
+        "Trong túi tôi chỉ còn đúng 1 đồng xu.",
+        "Ngại ngùng mãi, tôi mới bước vào",
+        "tìm cuốn truyện mình yêu thích."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "warm_shelves",
+      "t_start": 18.999,
+      "t_end": 24.947,
+      "dur": 5.948,
+      "pause_after": 0.5,
+      "text": "Bên trong thơm lừng mùi giấy cũ và ánh đèn vàng ấm áp. Tôi ôm cuốn sách bìa đỏ bước tới quầy, mặt đỏ bừng chìa đồng xu nhỏ.",
+      "chunks": [
+        "Tiệm thơm mùi giấy cũ dưới đèn vàng.",
+        "Tôi ôm cuốn sách bước tới quầy,",
+        "ngượng ngùng chìa đồng xu nhỏ ra."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_jar",
+      "t_start": 25.447,
+      "t_end": 31.511,
+      "dur": 6.064,
+      "pause_after": 0.55,
+      "text": "Cô chủ tiệm đeo kính mỉm cười thật tươi, gói cuốn sách cẩn thận rồi thả đồng xu của tôi vào một chiếc lọ thủy tinh lớn đầy ắp tiền lẻ.",
+      "chunks": [
+        "Cô chủ tiệm mỉm cười thật tươi,",
+        "gói sách cẩn thận rồi thả đồng xu",
+        "vào chiếc lọ thủy tinh đầy ắp tiền!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "kind_circle",
+      "t_start": 32.061,
+      "t_end": 36.396,
+      "dur": 4.335,
+      "pause_after": 0.55,
+      "text": "Cô bảo: Nhiều người đi làm ghé đây mua sách hay cố tình bỏ thừa tiền vào chiếc lọ này lắm cháu ạ.",
+      "chunks": [
+        "Cô chủ dịu dàng kể:",
+        "\"Nhiều cô chú mua sách hay cố tình\"",
+        "\"bỏ thừa tiền vào chiếc lọ này lắm.\""
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "why_no_price",
+      "t_start": 36.946,
+      "t_end": 42.66,
+      "dur": 5.714,
+      "pause_after": 0.55,
+      "text": "Hóa ra tiệm không ghi giá để những bạn nhỏ chỉ có một đồng xu vẫn được đường hoàng mua cuốn sách mình mơ ước mà không phải thấy tủi thân.",
+      "chunks": [
+        "Tiệm không ghi giá để bạn nhỏ",
+        "chỉ có 1 đồng xu vẫn mua được sách",
+        "mà không bao giờ phải tủi thân!"
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "generous_man",
+      "t_start": 43.21,
+      "t_end": 49.015,
+      "dur": 5.805,
+      "pause_after": 0.5,
+      "text": "Ngay sau lưng tôi, một chú khách mỉm cười lấy một quyển sách mỏng, rồi lặng lẽ thả hẳn một tờ tiền lớn vào chiếc lọ sáng lấp lánh.",
+      "chunks": [
+        "Ngay sau lưng tôi, một vị khách",
+        "chỉ lấy một cuốn sách mỏng,",
+        "rồi lặng lẽ thả tờ tiền lớn vào lọ."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_hugs_book",
+      "t_start": 49.515,
+      "t_end": 55.157,
+      "dur": 5.642,
+      "pause_after": 0.55,
+      "text": "Tôi ôm chặt cuốn sách đỏ bước ra con phố đêm, lòng tự nhủ lớn lên nhất định sẽ quay lại góp thêm thật nhiều vào chiếc lọ ấy.",
+      "chunks": [
+        "Tôi ôm chặt cuốn sách bước ra phố,",
+        "tự nhủ lớn lên nhất định quay lại",
+        "góp thêm thật nhiều vào chiếc lọ ấy."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 55.707,
+      "t_end": 61.322,
+      "dur": 5.615,
+      "pause_after": 2.1,
+      "text": "Sự tử tế khi được trao đi đúng cách sẽ tự biết cách quay trở lại nhân đôi. Bạn có muốn ghé hiệu sách kỳ lạ này một lần không?",
+      "chunks": [
+        "Sự tử tế trao đi đúng cách",
+        "sẽ tự quay lại nhân đôi...",
+        "Bạn có muốn ghé hiệu sách này không?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.47,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.47,0:00:03.59,Main,,0,0,0,,{\fad(80,80)}có tiệm đồng hồ vô cùng kỳ lạ:
+Dialogue: 0,0:00:03.59,0:00:06.21,Quote,,0,0,0,,{\fad(80,80)}chiếc nào cũng chạy\Nchậm đúng 5 phút!
+Dialogue: 0,0:00:06.66,0:00:08.19,Main,,0,0,0,,{\fad(80,80)}Người đi đường cứ tưởng ông lão
+Dialogue: 0,0:00:08.19,0:00:09.03,Main,,0,0,0,,{\fad(80,80)}đã già cả lẩm cẩm
+Dialogue: 0,0:00:09.03,0:00:10.92,Main,,0,0,0,,{\fad(80,80)}nên chỉnh sai giờ\Nsuốt nhiều năm liền.
+Dialogue: 0,0:00:11.37,0:00:13.12,Main,,0,0,0,,{\fad(80,80)}Chiều đó tôi chạy\Nhớt hải ngoài phố
+Dialogue: 0,0:00:13.12,0:00:14.63,Main,,0,0,0,,{\fad(80,80)}vì sợ muộn giờ, thở dốc mệt lả
+Dialogue: 0,0:00:14.63,0:00:15.93,Main,,0,0,0,,{\fad(80,80)}đến mức chỉ muốn bật khóc.
+Dialogue: 0,0:00:16.38,0:00:18.93,Main,,0,0,0,,{\fad(80,80)}Ngang tiệm đồng hồ, tôi liếc vào:
+Dialogue: 0,0:00:18.93,0:00:20.33,Quote,,0,0,0,,{\fad(80,80)}Vẫn còn dư 5 phút!
+Dialogue: 0,0:00:20.33,0:00:22.80,Main,,0,0,0,,{\fad(80,80)}Tôi bất giác khựng lại thở phào.
+Dialogue: 0,0:00:23.30,0:00:25.29,Main,,0,0,0,,{\fad(80,80)}Tối đó tôi quay lại đẩy cửa tiệm,
+Dialogue: 0,0:00:25.29,0:00:27.04,Main,,0,0,0,,{\fad(80,80)}tò mò hỏi ông lão sửa đồng hồ
+Dialogue: 0,0:00:27.04,0:00:29.09,Main,,0,0,0,,{\fad(80,80)}vì sao chiếc nào cũng chậm 5 phút.
+Dialogue: 0,0:00:29.59,0:00:31.43,Main,,0,0,0,,{\fad(80,80)}Ông lão nâng kính lúp mỉm cười:
+Dialogue: 0,0:00:31.43,0:00:33.34,Quote,,0,0,0,,{\fad(80,80)}"Thế giới ngoài kia vội vã lắm,"
+Dialogue: 0,0:00:33.34,0:00:35.36,Quote,,0,0,0,,{\fad(80,80)}"ai cũng sợ mình bị trễ một nhịp."
+Dialogue: 0,0:00:35.91,0:00:37.78,Quote,,0,0,0,,{\fad(80,80)}"Ta chỉnh chậm 5\Nphút để ai đi ngang"
+Dialogue: 0,0:00:37.78,0:00:39.89,Quote,,0,0,0,,{\fad(80,80)}"nhìn vào cũng có thêm\Nvài giây thở phào,"
+Dialogue: 0,0:00:39.89,0:00:41.55,Quote,,0,0,0,,{\fad(80,80)}"bớt sợ mình bị bỏ lại phía sau."
+Dialogue: 0,0:00:42.10,0:00:43.63,Main,,0,0,0,,{\fad(80,80)}Giữa tiếng tích tắc êm đềm,
+Dialogue: 0,0:00:43.63,0:00:45.61,Main,,0,0,0,,{\fad(80,80)}những bánh răng\Nđồng quay chầm chậm
+Dialogue: 0,0:00:45.61,0:00:47.36,Main,,0,0,0,,{\fad(80,80)}như vỗ về tâm hồn đang mệt mỏi.
+Dialogue: 0,0:00:47.86,0:00:49.66,Main,,0,0,0,,{\fad(80,80)}Tôi cảm ơn ông rồi bước ra phố.
+Dialogue: 0,0:00:49.66,0:00:51.80,Main,,0,0,0,,{\fad(80,80)}Lần đầu tiên tôi\Nnhận ra đi chậm lại,
+Dialogue: 0,0:00:51.80,0:00:53.60,Main,,0,0,0,,{\fad(80,80)}con phố đêm đẹp đến nhường nào.
+Dialogue: 0,0:00:54.15,0:00:55.60,Main,,0,0,0,,{\fad(80,80)}Chậm lại 5 phút giúp bạn
+Dialogue: 0,0:00:55.60,0:00:57.30,Main,,0,0,0,,{\fad(80,80)}không đánh rơi chính mình...
+Dialogue: 0,0:00:57.30,0:00:59.67,Main,,0,0,0,,{\fad(80,80)}Dạo này bạn có đang\Nsống quá vội không?

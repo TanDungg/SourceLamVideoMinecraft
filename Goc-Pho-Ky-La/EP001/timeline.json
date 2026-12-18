@@ -1,0 +1,156 @@
+{
+  "episode": "EP001",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, ai nói dối sẽ mất đi một màu sắc",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 55.333,
+  "total_frames": 1328,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_street",
+      "t_start": 0.65,
+      "t_end": 5.001,
+      "dur": 4.351,
+      "pause_after": 0.55,
+      "text": "Ở thị trấn này, mỗi lần bạn nói dối, một màu sắc trên người bạn sẽ biến mất mãi mãi.",
+      "chunks": [
+        "Ở thị trấn này,",
+        "mỗi lần bạn nói dối,",
+        "một màu sắc trên người bạn",
+        "sẽ biến mất mãi mãi."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "gray_crowd",
+      "t_start": 5.551,
+      "t_end": 9.373,
+      "dur": 3.822,
+      "pause_after": 0.5,
+      "text": "Vì thế, hầu hết người lớn ở đây đều chỉ còn lại một màu xám xịt, lạnh lẽo.",
+      "chunks": [
+        "Vì thế, hầu hết người lớn ở đây",
+        "đều chỉ còn lại",
+        "một màu xám xịt, lạnh lẽo."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "colorful_mom",
+      "t_start": 9.873,
+      "t_end": 14.451,
+      "dur": 4.578,
+      "pause_after": 0.55,
+      "text": "Nhưng mẹ tôi thì khác. Suốt tuổi thơ của tôi, mẹ là người duy nhất vẫn luôn rực rỡ sắc màu.",
+      "chunks": [
+        "Nhưng mẹ tôi thì khác.",
+        "Suốt tuổi thơ của tôi,",
+        "mẹ là người duy nhất",
+        "vẫn luôn rực rỡ sắc màu."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "mom_turns_gray",
+      "t_start": 15.001,
+      "t_end": 20.776,
+      "dur": 5.775,
+      "pause_after": 0.6,
+      "text": "Cho đến một ngày, tôi bàng hoàng nhận ra, đôi tay, chiếc áo, rồi cả khuôn mặt mẹ cũng dần chuyển sang màu xám.",
+      "chunks": [
+        "Cho đến một ngày,",
+        "tôi bàng hoàng nhận ra...",
+        "đôi tay, chiếc áo, rồi khuôn mặt mẹ",
+        "cũng dần chuyển sang màu xám."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "boy_disappointed",
+      "t_start": 21.376,
+      "t_end": 25.912,
+      "dur": 4.536,
+      "pause_after": 0.7,
+      "text": "Tôi đã rất thất vọng. Tôi nghĩ rằng mẹ cũng giống bao người khác, đã nói dối tôi rất nhiều điều.",
+      "chunks": [
+        "Tôi đã rất thất vọng.",
+        "Tôi nghĩ mẹ cũng như bao người,",
+        "đã nói dối tôi rất nhiều điều."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_intro",
+      "t_start": 26.612,
+      "t_end": 30.722,
+      "dur": 4.11,
+      "pause_after": 0.55,
+      "text": "Nhưng mãi sau này lớn lên, tôi mới hiểu ra sự thật đằng sau những màu sắc đã mất ấy.",
+      "chunks": [
+        "Nhưng mãi sau này,",
+        "tôi mới hiểu ra sự thật",
+        "đằng sau những màu sắc đã mất ấy."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "flashback_dinner",
+      "t_start": 31.272,
+      "t_end": 35.948,
+      "dur": 4.676,
+      "pause_after": 0.65,
+      "text": "Đôi tay mẹ hóa xám, từ những tối mẹ gắp hết phần ngon cho tôi rồi cười bảo, mẹ ăn no rồi.",
+      "chunks": [
+        "Đôi tay mẹ hóa xám...",
+        "từ những tối mẹ nhường hết phần ngon",
+        "rồi cười bảo: \"Mẹ ăn no rồi.\""
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "flashback_night",
+      "t_start": 36.598,
+      "t_end": 41.053,
+      "dur": 4.455,
+      "pause_after": 0.65,
+      "text": "Chiếc áo mẹ mất màu, từ những đêm khuya mẹ vẫn thức làm việc nhưng luôn nói, mẹ không mệt đâu.",
+      "chunks": [
+        "Chiếc áo mẹ mất màu...",
+        "từ những đêm khuya mẹ thức làm việc",
+        "nhưng luôn nói: \"Mẹ không mệt đâu.\""
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "flashback_rain",
+      "t_start": 41.703,
+      "t_end": 46.816,
+      "dur": 5.113,
+      "pause_after": 0.75,
+      "text": "Và sắc màu cuối cùng biến mất, vào buổi chiều gió lạnh mẹ khoác áo lên vai tôi rồi khẽ nói, mẹ không lạnh đâu.",
+      "chunks": [
+        "Và sắc màu cuối cùng biến mất...",
+        "vào buổi chiều gió lạnh",
+        "mẹ khoác áo cho tôi rồi khẽ nói:",
+        "\"Mẹ không lạnh đâu.\""
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_hug",
+      "t_start": 47.566,
+      "t_end": 51.915,
+      "dur": 4.349,
+      "pause_after": 3.4,
+      "text": "Hóa ra, có những lời nói dối không hề xấu xa, mà được dệt nên từ tất cả tình yêu thương.",
+      "chunks": [
+        "Hóa ra, có những lời nói dối",
+        "không hề xấu xa...",
+        "mà được dệt nên từ",
+        "tất cả tình yêu thương."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "episode": "EP017",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở thị trấn này, chiếc gương đồng ngoài ngõ không soi ra mặt buồn mà chỉ hiện ra nụ cười",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 62.042,
+  "total_frames": 1489,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_mirror",
+      "t_start": 0.48,
+      "t_end": 6.131,
+      "dur": 5.651,
+      "pause_after": 0.45,
+      "text": "Ở thị trấn này, trên bức tường gạch cũ có treo một chiếc gương đồng vô cùng kỳ lạ: nó chưa bao giờ phản chiếu khuôn mặt buồn bã.",
+      "chunks": [
+        "Ở thị trấn này, trên tường gạch cũ",
+        "có chiếc gương đồng vô cùng kỳ lạ:",
+        "nó chẳng bao giờ hiện khuôn mặt buồn!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "smile_rumor",
+      "t_start": 6.581,
+      "t_end": 11.748,
+      "dur": 5.167,
+      "pause_after": 0.45,
+      "text": "Bất kỳ ai đi làm về mệt mỏi đứng trước gương đều ngạc nhiên thấy trong gương là một nụ cười rạng rỡ đang vẫy tay chào lại.",
+      "chunks": [
+        "Ai mệt mỏi đứng trước chiếc gương ấy",
+        "đều bất ngờ thấy trong gương",
+        "một nụ cười rạng rỡ vẫy tay chào lại!"
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_sad",
+      "t_start": 12.198,
+      "t_end": 17.43,
+      "dur": 5.232,
+      "pause_after": 0.45,
+      "text": "Chiều hôm đó tôi bị điểm kém, bước lê thê trong con ngõ vắng với khuôn mặt ỉu xìu rồi dừng chân trước chiếc gương đồng.",
+      "chunks": [
+        "Chiều đó tôi gặp chuyện buồn,",
+        "bước lê thê trong con ngõ vắng",
+        "rồi dừng chân trước chiếc gương đồng."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "mirror_waves",
+      "t_start": 17.88,
+      "t_end": 23.656,
+      "dur": 5.776,
+      "pause_after": 0.5,
+      "text": "Quả nhiên! Dù tôi đang cúi gằm buồn bã, hình bóng sáng vàng bên trong khung gương vẫn mỉm cười thật tươi và giơ tay vẫy tôi!",
+      "chunks": [
+        "Quả nhiên! Dù tôi đang buồn bã,",
+        "hình bóng trong khung gương vẫn cười tươi",
+        "và giơ tay vẫy chào đầy ấm áp!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "touch_glass",
+      "t_start": 24.156,
+      "t_end": 29.85,
+      "dur": 5.694,
+      "pause_after": 0.5,
+      "text": "Tim đập thình thịch, tôi bước sát lại đưa tay chạm nhẹ vào mặt kính. Ngay lập tức, cánh khung gỗ khẽ bật mở ra phía trong!",
+      "chunks": [
+        "Tôi bước sát đưa tay chạm mặt kính.",
+        "Ngay lập tức, khung kính đồng",
+        "khẽ bật mở ra phía bên trong!"
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_painter",
+      "t_start": 30.35,
+      "t_end": 36.007,
+      "dur": 5.657,
+      "pause_after": 0.55,
+      "text": "Tôi vỡ òa ngạc nhiên! Đó không phải gương thần, mà là ô cửa sổ trong suốt xưởng vẽ của một anh họa sĩ trẻ ngồi xe lăn!",
+      "chunks": [
+        "Đó không phải gương thần nào cả!",
+        "Mà là ô cửa sổ xưởng vẽ",
+        "của một anh họa sĩ trẻ ngồi xe lăn!"
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "sunshine_card",
+      "t_start": 36.557,
+      "t_end": 41.339,
+      "dur": 4.782,
+      "pause_after": 0.5,
+      "text": "Anh cười hiền hậu, đưa qua khung cửa một tấm bưu thiếp vẽ mặt trời rực rỡ còn thơm mùi màu nước tặng tôi.",
+      "chunks": [
+        "Anh cười hiền, đưa qua khung cửa",
+        "tấm bưu thiếp vẽ mặt trời vàng rực",
+        "còn thơm mùi màu nước tặng tôi."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "why_window",
+      "t_start": 41.839,
+      "t_end": 47.598,
+      "dur": 5.759,
+      "pause_after": 0.55,
+      "text": "Hóa ra từ ngày đôi chân không thể ra phố, anh biến ô cửa sổ thành chiếc gương nụ cười để tặng niềm vui cho người đi đường mệt mỏi.",
+      "chunks": [
+        "Từ ngày không thể đi lại ra phố,",
+        "anh biến cửa sổ thành \"gương nụ cười\"",
+        "để tiếp thêm niềm vui cho mọi người."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "both_smile",
+      "t_start": 48.148,
+      "t_end": 53.795,
+      "dur": 5.647,
+      "pause_after": 0.55,
+      "text": "Nỗi buồn của tôi tan biến sạch sẽ. Tôi giơ cao tấm bưu thiếp mặt trời và mỉm cười thật rạng rỡ chào lại anh họa sĩ.",
+      "chunks": [
+        "Nỗi buồn của tôi bỗng tan biến hết.",
+        "Tôi giơ cao tấm bưu thiếp mặt trời",
+        "và cười thật tươi chào lại anh."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.345,
+      "t_end": 59.932,
+      "dur": 5.587,
+      "pause_after": 2.1,
+      "text": "Đôi khi phép màu đơn giản chỉ là có ai đó mỉm cười với bạn trước. Hôm nay bạn đã tự thưởng cho mình một nụ cười chưa?",
+      "chunks": [
+        "Phép màu đôi khi chỉ là có ai đó",
+        "mỉm cười với bạn trước...",
+        "Hôm nay bạn đã mỉm cười chưa?"
+      ]
+    }
+  ]
+}

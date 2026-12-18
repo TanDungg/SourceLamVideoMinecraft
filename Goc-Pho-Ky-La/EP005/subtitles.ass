@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.41,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.41,0:00:04.19,Main,,0,0,0,,{\fad(80,80)}đúng 12 giờ đêm luôn có chuyến xe buýt cổ,
+Dialogue: 0,0:00:04.19,0:00:06.64,Quote,,0,0,0,,{\fad(80,80)}nhưng ghế tài xế chẳng có bóng người!
+Dialogue: 0,0:00:07.09,0:00:08.83,Main,,0,0,0,,{\fad(80,80)}Cả thị trấn đồn đó là chuyến xe ma
+Dialogue: 0,0:00:08.83,0:00:10.36,Main,,0,0,0,,{\fad(80,80)}chở người đi lạc vào cõi khác.
+Dialogue: 0,0:00:10.36,0:00:11.69,Main,,0,0,0,,{\fad(80,80)}Không một ai dám bước lên.
+Dialogue: 0,0:00:12.14,0:00:14.19,Main,,0,0,0,,{\fad(80,80)}Tối đó gió thổi lạnh buốt,
+Dialogue: 0,0:00:14.19,0:00:17.03,Main,,0,0,0,,{\fad(80,80)}đôi chân tôi đã rã rời vì lạc đường.
+Dialogue: 0,0:00:17.03,0:00:19.48,Main,,0,0,0,,{\fad(80,80)}Cửa xe buýt bỗng từ từ mở ra...
+Dialogue: 0,0:00:19.93,0:00:21.96,Main,,0,0,0,,{\fad(80,80)}Tôi lấy hết can đảm bước lên xe.
+Dialogue: 0,0:00:21.96,0:00:23.80,Main,,0,0,0,,{\fad(80,80)}Ghế lái hoàn toàn trống trơn,
+Dialogue: 0,0:00:23.80,0:00:25.84,Quote,,0,0,0,,{\fad(80,80)}còn vô lăng lại tự xoay cọt kẹt!
+Dialogue: 0,0:00:26.34,0:00:27.78,Quote,,0,0,0,,{\fad(80,80)}Cánh cửa đóng sập lại sau lưng!
+Dialogue: 0,0:00:27.78,0:00:28.94,Main,,0,0,0,,{\fad(80,80)}Chiếc xe lăn bánh đưa tôi
+Dialogue: 0,0:00:28.94,0:00:30.39,Main,,0,0,0,,{\fad(80,80)}lao thẳng vào màn đêm mù sương.
+Dialogue: 0,0:00:30.94,0:00:32.39,Main,,0,0,0,,{\fad(80,80)}Tim tôi đập thình thịch...
+Dialogue: 0,0:00:32.39,0:00:33.94,Main,,0,0,0,,{\fad(80,80)}Tôi run rẩy tiến lên đầu xe,
+Dialogue: 0,0:00:33.94,0:00:36.17,Main,,0,0,0,,{\fad(80,80)}nhìn xuống dưới vô lăng xem ai đang lái.
+Dialogue: 0,0:00:36.72,0:00:38.19,Quote,,0,0,0,,{\fad(80,80)}Tôi bật cười ngỡ ngàng!
+Dialogue: 0,0:00:38.19,0:00:40.37,Main,,0,0,0,,{\fad(80,80)}Ngồi trên chồng gối không phải ma,
+Dialogue: 0,0:00:40.37,0:00:42.55,Quote,,0,0,0,,{\fad(80,80)}mà là bác tài xế tí hon đã về hưu!
+Dialogue: 0,0:00:43.10,0:00:44.76,Main,,0,0,0,,{\fad(80,80)}Vì tuổi cao lưng còng thấp hơn vô lăng,
+Dialogue: 0,0:00:44.76,0:00:46.16,Main,,0,0,0,,{\fad(80,80)}đứng ngoài nhìn vào ai cũng tưởng
+Dialogue: 0,0:00:46.16,0:00:47.44,Main,,0,0,0,,{\fad(80,80)}chiếc xe chạy không người lái.
+Dialogue: 0,0:00:47.94,0:00:49.07,Main,,0,0,0,,{\fad(80,80)}Bác cười móm mém bảo:
+Dialogue: 0,0:00:49.07,0:00:51.38,Quote,,0,0,0,,{\fad(80,80)}"Đêm khuya nhiều người lỡ chuyến cuối lắm,"
+Dialogue: 0,0:00:51.38,0:00:53.80,Quote,,0,0,0,,{\fad(80,80)}"ta đưa mấy đứa nhỏ về an toàn rồi mới nghỉ."
+Dialogue: 0,0:00:54.35,0:00:56.46,Main,,0,0,0,,{\fad(80,80)}Chiếc xe dừng êm ru trước nhà tôi...
+Dialogue: 0,0:00:56.46,0:00:58.80,Main,,0,0,0,,{\fad(80,80)}Nếu chuyến xe đêm ấy dừng trước mặt bạn,
+Dialogue: 0,0:00:58.80,0:01:00.33,Main,,0,0,0,,{\fad(80,80)}bạn có dám bước lên không?

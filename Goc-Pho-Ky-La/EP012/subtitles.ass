@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.45,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này,
+Dialogue: 0,0:00:01.45,0:00:03.32,Main,,0,0,0,,{\fad(80,80)}có nhà ga cũ bỏ hoang 15 năm,
+Dialogue: 0,0:00:03.32,0:00:05.38,Main,,0,0,0,,{\fad(80,80)}đường ray rỉ sét mọc đầy cỏ dại.
+Dialogue: 0,0:00:05.83,0:00:07.92,Main,,0,0,0,,{\fad(80,80)}Vậy mà cứ đúng 8 giờ tối mỗi ngày,
+Dialogue: 0,0:00:07.92,0:00:10.20,Quote,,0,0,0,,{\fad(80,80)}tiếng còi tàu lại\Nhú vang giữa sương!
+Dialogue: 0,0:00:10.20,0:00:12.17,Main,,0,0,0,,{\fad(80,80)}Ai cũng đồn đó là chuyến tàu ma.
+Dialogue: 0,0:00:12.62,0:00:14.51,Main,,0,0,0,,{\fad(80,80)}Tối đó gần 8 giờ, tôi cầm đèn lồng
+Dialogue: 0,0:00:14.51,0:00:16.01,Main,,0,0,0,,{\fad(80,80)}bước dọc theo đường ray cũ,
+Dialogue: 0,0:00:16.01,0:00:18.07,Main,,0,0,0,,{\fad(80,80)}tiến về phía sân ga\Nchìm trong sương.
+Dialogue: 0,0:00:18.52,0:00:20.50,Quote,,0,0,0,,{\fad(80,80)}Ánh đèn tín hiệu\Nxanh lục lóe sáng!
+Dialogue: 0,0:00:20.50,0:00:22.03,Main,,0,0,0,,{\fad(80,80)}Ngay sau đó, tiếng còi đồng
+Dialogue: 0,0:00:22.03,0:00:23.90,Quote,,0,0,0,,{\fad(80,80)}vang vọng khắp cả thung lũng đêm!
+Dialogue: 0,0:00:24.40,0:00:26.35,Quote,,0,0,0,,{\fad(80,80)}Không hề có đoàn tàu ma nào cả!
+Dialogue: 0,0:00:26.35,0:00:28.37,Main,,0,0,0,,{\fad(80,80)}Chỉ có bác trưởng ga già tóc bạc
+Dialogue: 0,0:00:28.37,0:00:30.57,Quote,,0,0,0,,{\fad(80,80)}đang tự tay thổi\Nchiếc còi đồng cũ!
+Dialogue: 0,0:00:31.12,0:00:33.09,Main,,0,0,0,,{\fad(80,80)}Bác chỉ lên căn nhà trên sườn đồi,
+Dialogue: 0,0:00:33.09,0:00:34.48,Main,,0,0,0,,{\fad(80,80)}nơi một ô cửa sổ vàng ấm
+Dialogue: 0,0:00:34.48,0:00:36.17,Main,,0,0,0,,{\fad(80,80)}vừa bật sáng như lời hồi đáp.
+Dialogue: 0,0:00:36.72,0:00:39.19,Main,,0,0,0,,{\fad(80,80)}Vợ bác tuổi cao dần\Nquên mọi chuyện.
+Dialogue: 0,0:00:39.19,0:00:41.81,Main,,0,0,0,,{\fad(80,80)}Nhưng cứ nghe tiếng\Ncòi tàu 8 giờ tối,
+Dialogue: 0,0:00:41.81,0:00:43.94,Main,,0,0,0,,{\fad(80,80)}bà lại mỉm cười yên tâm đi ngủ.
+Dialogue: 0,0:00:44.49,0:00:46.07,Main,,0,0,0,,{\fad(80,80)}15 năm nhà ga ngừng chạy,
+Dialogue: 0,0:00:46.07,0:00:48.35,Main,,0,0,0,,{\fad(80,80)}bác vẫn đều đặn ra\Nthổi còi mỗi tối,
+Dialogue: 0,0:00:48.35,0:00:50.25,Main,,0,0,0,,{\fad(80,80)}giữ bình yên cho người vợ già.
+Dialogue: 0,0:00:50.74,0:00:52.35,Main,,0,0,0,,{\fad(80,80)}Bác trưởng ga khẽ vẫy đèn xanh
+Dialogue: 0,0:00:52.35,0:00:54.07,Main,,0,0,0,,{\fad(80,80)}về phía ngọn đồi trong sương đêm
+Dialogue: 0,0:00:54.07,0:00:55.89,Main,,0,0,0,,{\fad(80,80)}với nụ cười dịu dàng và hạnh phúc.
+Dialogue: 0,0:00:56.44,0:00:58.00,Main,,0,0,0,,{\fad(80,80)}Đoàn tàu có thể ngừng chạy,
+Dialogue: 0,0:00:58.00,0:00:59.90,Main,,0,0,0,,{\fad(80,80)}nhưng tình yêu thì không lỗi hẹn.
+Dialogue: 0,0:00:59.90,0:01:02.27,Main,,0,0,0,,{\fad(80,80)}Câu chuyện này có làm\Nbạn xúc động không?

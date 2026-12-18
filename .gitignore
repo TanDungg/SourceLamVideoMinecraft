@@ -1,0 +1,52 @@
+# =========================================================
+# SECURITY — TUYỆT ĐỐI KHÔNG ĐẨY KHÓA / TOKEN LÊN GIT
+# =========================================================
+secrets/
+*client_secret*.json
+token_*.json
+facebook_config.json
+.env
+.env.*
+
+# =========================================================
+# RENDERED MEDIA & LARGE BINARIES (tái tạo lại bằng code)
+# =========================================================
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.pcm
+*.ppm
+*.onnx
+
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Temporary outputs & raw test clips
+tmp_previews/
+Pip-An-Studio/output/
+Goc-Pho-Ky-La/*/voice_clips/

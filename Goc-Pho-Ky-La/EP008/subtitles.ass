@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.49,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.49,0:00:03.93,Main,,0,0,0,,{\fad(80,80)}có thùng thư bỏ hoang suốt 30 năm,
+Dialogue: 0,0:00:03.93,0:00:07.03,Quote,,0,0,0,,{\fad(80,80)}nhưng thả thư vào là sáng hôm sau biến mất!
+Dialogue: 0,0:00:07.48,0:00:10.01,Main,,0,0,0,,{\fad(80,80)}Bưu điện cạnh đó đã đóng cửa từ lâu.
+Dialogue: 0,0:00:10.01,0:00:11.77,Main,,0,0,0,,{\fad(80,80)}Người ta đồn thùng thư ấy
+Dialogue: 0,0:00:11.77,0:00:13.89,Quote,,0,0,0,,{\fad(80,80)}thông sang một thế giới bí ẩn!
+Dialogue: 0,0:00:14.34,0:00:16.30,Main,,0,0,0,,{\fad(80,80)}Tò mò, tối đó tôi viết vội một lá thư,
+Dialogue: 0,0:00:16.30,0:00:18.27,Main,,0,0,0,,{\fad(80,80)}nhét vào khe sắt rồi nép sau góc tường
+Dialogue: 0,0:00:18.27,0:00:20.14,Main,,0,0,0,,{\fad(80,80)}kiên nhẫn rình xem chuyện gì xảy ra.
+Dialogue: 0,0:00:20.59,0:00:22.49,Main,,0,0,0,,{\fad(80,80)}Nửa đêm giữa màn sương tĩnh lặng...
+Dialogue: 0,0:00:22.49,0:00:24.57,Main,,0,0,0,,{\fad(80,80)}Một bóng người đeo túi da cũ bước tới,
+Dialogue: 0,0:00:24.57,0:00:26.75,Quote,,0,0,0,,{\fad(80,80)}tra chìa khóa đồng mở nắp sau thùng thư!
+Dialogue: 0,0:00:27.25,0:00:29.33,Quote,,0,0,0,,{\fad(80,80)}Đó không phải thế giới ma thuật nào cả!
+Dialogue: 0,0:00:29.33,0:00:31.69,Main,,0,0,0,,{\fad(80,80)}Mà là gương mặt hiền hậu của ông lão đưa thư
+Dialogue: 0,0:00:31.69,0:00:33.19,Quote,,0,0,0,,{\fad(80,80)}đã nghỉ hưu từ 30 năm trước!
+Dialogue: 0,0:00:33.74,0:00:35.33,Main,,0,0,0,,{\fad(80,80)}Ông biết nhiều người hay lén viết
+Dialogue: 0,0:00:35.33,0:00:36.87,Main,,0,0,0,,{\fad(80,80)}những tâm sự chẳng dám kể với ai
+Dialogue: 0,0:00:36.87,0:00:38.55,Main,,0,0,0,,{\fad(80,80)}rồi thả vào chiếc thùng thư cũ này.
+Dialogue: 0,0:00:39.05,0:00:41.11,Main,,0,0,0,,{\fad(80,80)}Đêm nào ông cũng gom từng lá thư về đọc,
+Dialogue: 0,0:00:41.11,0:00:42.90,Main,,0,0,0,,{\fad(80,80)}rồi tự tay viết thiệp động viên nhỏ
+Dialogue: 0,0:00:42.90,0:00:44.60,Main,,0,0,0,,{\fad(80,80)}lặng lẽ đặt lại trước cửa nhà họ.
+Dialogue: 0,0:00:45.15,0:00:46.90,Main,,0,0,0,,{\fad(80,80)}Sáng hôm sau mở cửa đón nắng sớm...
+Dialogue: 0,0:00:46.90,0:00:48.70,Main,,0,0,0,,{\fad(80,80)}tôi sững sờ thấy ngay trước bậc thềm
+Dialogue: 0,0:00:48.70,0:00:50.35,Quote,,0,0,0,,{\fad(80,80)}một phong bì trắng có dấu sáp đỏ!
+Dialogue: 0,0:00:50.90,0:00:52.60,Main,,0,0,0,,{\fad(80,80)}Bên trong chỉ viết đúng một câu:
+Dialogue: 0,0:00:52.60,0:00:54.20,Quote,,0,0,0,,{\fad(80,80)}"Cảm ơn cháu đã viết thư nhé,"
+Dialogue: 0,0:00:54.20,0:00:55.79,Quote,,0,0,0,,{\fad(80,80)}"chúc cháu một ngày thật vui!"
+Dialogue: 0,0:00:56.34,0:00:58.71,Main,,0,0,0,,{\fad(80,80)}Phép màu nằm trong sự tử tế thầm lặng...
+Dialogue: 0,0:00:58.71,0:01:00.43,Main,,0,0,0,,{\fad(80,80)}Nếu có một thùng thư như thế,
+Dialogue: 0,0:01:00.43,0:01:02.02,Main,,0,0,0,,{\fad(80,80)}bạn sẽ viết điều gì gửi đi?

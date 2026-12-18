@@ -1,0 +1,151 @@
+{
+  "episode": "EP005",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, đúng 12 giờ đêm luôn có chuyến xe buýt không người lái",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 62.458,
+  "total_frames": 1499,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_bus",
+      "t_start": 0.48,
+      "t_end": 6.637,
+      "dur": 6.157,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, đúng mười hai giờ đêm luôn có một chuyến xe buýt cổ tự dừng lại trước trạm, nhưng trên ghế tài xế chẳng có một bóng người.",
+      "chunks": [
+        "Ở góc phố này,",
+        "đúng 12 giờ đêm luôn có chuyến xe buýt cổ,",
+        "nhưng ghế tài xế chẳng có bóng người!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "ghost_rumor",
+      "t_start": 7.087,
+      "t_end": 11.69,
+      "dur": 4.603,
+      "pause_after": 0.45,
+      "text": "Cả thị trấn rỉ tai nhau đó là chuyến xe ma chở người đi lạc vào cõi khác. Không một ai dám bước lên.",
+      "chunks": [
+        "Cả thị trấn đồn đó là chuyến xe ma",
+        "chở người đi lạc vào cõi khác.",
+        "Không một ai dám bước lên."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "cold_tired",
+      "t_start": 12.14,
+      "t_end": 19.482,
+      "dur": 7.342,
+      "pause_after": 0.45,
+      "text": "Tối đó gió thổi lạnh buốt, đôi chân tôi đã rã rời sau cả buổi tối lạc đường. Cánh cửa xe buýt bỗng từ từ mở ra, hơi ấm dịu nhẹ ùa ra ngoài.",
+      "chunks": [
+        "Tối đó gió thổi lạnh buốt,",
+        "đôi chân tôi đã rã rời vì lạc đường.",
+        "Cửa xe buýt bỗng từ từ mở ra..."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "board_empty",
+      "t_start": 19.932,
+      "t_end": 25.836,
+      "dur": 5.904,
+      "pause_after": 0.5,
+      "text": "Lấy hết can đảm, tôi bước lên bậc thang. Đúng như lời đồn: ghế lái trống trơn, còn vô lăng lại tự xoay nhẹ kêu cọt kẹt!",
+      "chunks": [
+        "Tôi lấy hết can đảm bước lên xe.",
+        "Ghế lái hoàn toàn trống trơn,",
+        "còn vô lăng lại tự xoay cọt kẹt!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "bus_moves",
+      "t_start": 26.336,
+      "t_end": 30.389,
+      "dur": 4.053,
+      "pause_after": 0.55,
+      "text": "Cánh cửa đóng sập lại sau lưng tôi. Chiếc xe lăn bánh đưa tôi lao vào màn đêm mù sương.",
+      "chunks": [
+        "Cánh cửa đóng sập lại sau lưng!",
+        "Chiếc xe lăn bánh đưa tôi",
+        "lao thẳng vào màn đêm mù sương."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "peek_wheel",
+      "t_start": 30.939,
+      "t_end": 36.171,
+      "dur": 5.232,
+      "pause_after": 0.55,
+      "text": "Tim tôi đập thình thịch. Tôi run rẩy tiến sát lên đầu xe, thò đầu nhìn xuống dưới vô lăng xem thứ gì đang lái nó.",
+      "chunks": [
+        "Tim tôi đập thình thịch...",
+        "Tôi run rẩy tiến lên đầu xe,",
+        "nhìn xuống dưới vô lăng xem ai đang lái."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "twist_driver",
+      "t_start": 36.721,
+      "t_end": 42.548,
+      "dur": 5.827,
+      "pause_after": 0.55,
+      "text": "Tôi bật cười ngỡ ngàng! Ngồi trên chồng gối dày phía dưới không phải hồn ma, mà là một bác tài xế tí hon già nua đã về hưu.",
+      "chunks": [
+        "Tôi bật cười ngỡ ngàng!",
+        "Ngồi trên chồng gối không phải ma,",
+        "mà là bác tài xế tí hon đã về hưu!"
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "why_hidden",
+      "t_start": 43.098,
+      "t_end": 47.438,
+      "dur": 4.34,
+      "pause_after": 0.5,
+      "text": "Vì tuổi cao lưng còng thấp hơn cả vô lăng, đứng ngoài nhìn vào ai cũng tưởng xe chạy không người lái.",
+      "chunks": [
+        "Vì tuổi cao lưng còng thấp hơn vô lăng,",
+        "đứng ngoài nhìn vào ai cũng tưởng",
+        "chiếc xe chạy không người lái."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "kind_words",
+      "t_start": 47.938,
+      "t_end": 53.797,
+      "dur": 5.859,
+      "pause_after": 0.55,
+      "text": "Bác cười móm mém bảo: Đêm khuya nhiều người lỡ chuyến cuối lắm, ta chỉ muốn đưa mấy đứa nhỏ về nhà an toàn rồi mới nghỉ hẳn.",
+      "chunks": [
+        "Bác cười móm mém bảo:",
+        "\"Đêm khuya nhiều người lỡ chuyến cuối lắm,\"",
+        "\"ta đưa mấy đứa nhỏ về an toàn rồi mới nghỉ.\""
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.347,
+      "t_end": 60.325,
+      "dur": 5.978,
+      "pause_after": 2.15,
+      "text": "Chiếc xe dừng êm ru ngay trước cửa nhà tôi trong ánh đèn ấm áp. Nếu chuyến xe đêm ấy dừng trước mặt bạn, bạn có dám bước lên không?",
+      "chunks": [
+        "Chiếc xe dừng êm ru trước nhà tôi...",
+        "Nếu chuyến xe đêm ấy dừng trước mặt bạn,",
+        "bạn có dám bước lên không?"
+      ]
+    }
+  ]
+}

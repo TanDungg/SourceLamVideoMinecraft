@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.53,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này, có máy bán hàng cũ
+Dialogue: 0,0:00:02.53,0:00:04.21,Main,,0,0,0,,{\fad(80,80)}đã đứt dây điện suốt 5 năm,
+Dialogue: 0,0:00:04.21,0:00:06.08,Main,,0,0,0,,{\fad(80,80)}màn hình lúc nào cũng tối đen.
+Dialogue: 0,0:00:06.53,0:00:08.39,Main,,0,0,0,,{\fad(80,80)}Kỳ lạ thay, cứ đêm khuya lạnh cóng
+Dialogue: 0,0:00:08.39,0:00:10.40,Main,,0,0,0,,{\fad(80,80)}ai ấn đại một nút,\Nkhe máy lại rơi ra
+Dialogue: 0,0:00:10.40,0:00:12.09,Quote,,0,0,0,,{\fad(80,80)}một chai sữa nóng hổi bốc khói!
+Dialogue: 0,0:00:12.54,0:00:14.71,Main,,0,0,0,,{\fad(80,80)}Tối gió mùa hôm đó\Ntay tôi rét run.
+Dialogue: 0,0:00:14.71,0:00:16.51,Main,,0,0,0,,{\fad(80,80)}Tôi tiến lại chiếc máy rỉ sét
+Dialogue: 0,0:00:16.51,0:00:18.19,Main,,0,0,0,,{\fad(80,80)}và bấm thử nút tròn màu đỏ.
+Dialogue: 0,0:00:18.64,0:00:20.13,Quote,,0,0,0,,{\fad(80,80)}Lộc cộc! Chỉ hai giây sau,
+Dialogue: 0,0:00:20.13,0:00:21.86,Main,,0,0,0,,{\fad(80,80)}một chai sữa ấm nghi ngút khói
+Dialogue: 0,0:00:21.86,0:00:23.59,Quote,,0,0,0,,{\fad(80,80)}lăn ra gọn gàng trong khe máy!
+Dialogue: 0,0:00:24.09,0:00:25.55,Main,,0,0,0,,{\fad(80,80)}Tôi cầm đèn lồng rón rén
+Dialogue: 0,0:00:25.55,0:00:27.30,Main,,0,0,0,,{\fad(80,80)}vòng ra phía sau chiếc máy cũ
+Dialogue: 0,0:00:27.30,0:00:29.18,Main,,0,0,0,,{\fad(80,80)}để kiểm tra xem điện nối ở đâu.
+Dialogue: 0,0:00:29.68,0:00:31.39,Quote,,0,0,0,,{\fad(80,80)}Không hề có phép màu nào cả!
+Dialogue: 0,0:00:31.39,0:00:33.47,Main,,0,0,0,,{\fad(80,80)}Lưng máy thông thẳng vào ô cửa bếp
+Dialogue: 0,0:00:33.47,0:00:35.37,Quote,,0,0,0,,{\fad(80,80)}của một bà cụ tóc bạc hiền hậu!
+Dialogue: 0,0:00:35.92,0:00:37.61,Main,,0,0,0,,{\fad(80,80)}Cạnh nồi sữa đang sôi lăn tăn
+Dialogue: 0,0:00:37.61,0:00:39.37,Main,,0,0,0,,{\fad(80,80)}là máng gỗ nhỏ nối ra khe máy,
+Dialogue: 0,0:00:39.37,0:00:41.47,Main,,0,0,0,,{\fad(80,80)}bà cụ khẽ mỉm cười\Nvẫy tay chào tôi.
+Dialogue: 0,0:00:41.97,0:00:44.11,Main,,0,0,0,,{\fad(80,80)}Ngày trước ông cụ\Nbán sữa đêm cho phố.
+Dialogue: 0,0:00:44.11,0:00:46.03,Main,,0,0,0,,{\fad(80,80)}Máy hỏng đã lâu, nhưng bà không nỡ
+Dialogue: 0,0:00:46.03,0:00:47.89,Main,,0,0,0,,{\fad(80,80)}để người đi đêm về nhà lạnh bụng.
+Dialogue: 0,0:00:48.44,0:00:50.39,Main,,0,0,0,,{\fad(80,80)}Tôi nâng chai sữa ấm cảm ơn bà.
+Dialogue: 0,0:00:50.39,0:00:52.09,Main,,0,0,0,,{\fad(80,80)}Hơi ấm lan tỏa khắp bàn tay
+Dialogue: 0,0:00:52.09,0:00:53.92,Main,,0,0,0,,{\fad(80,80)}làm cả con phố đêm bừng sáng.
+Dialogue: 0,0:00:54.47,0:00:56.13,Main,,0,0,0,,{\fad(80,80)}Cỗ máy đã ngừng chạy từ lâu,
+Dialogue: 0,0:00:56.13,0:00:58.34,Main,,0,0,0,,{\fad(80,80)}nhưng trái tim phía\Nsau vẫn ấm mãi...
+Dialogue: 0,0:00:58.34,0:01:00.36,Main,,0,0,0,,{\fad(80,80)}Đêm nay bạn có thấy ấm lòng không?

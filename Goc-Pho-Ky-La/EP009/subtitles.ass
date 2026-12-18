@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.61,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này,
+Dialogue: 0,0:00:01.61,0:00:04.10,Main,,0,0,0,,{\fad(80,80)}có chiếc ô đỏ buộc trên ghế đá,
+Dialogue: 0,0:00:04.10,0:00:06.12,Quote,,0,0,0,,{\fad(80,80)}cứ trời mưa là tự bật mở!
+Dialogue: 0,0:00:06.57,0:00:08.12,Main,,0,0,0,,{\fad(80,80)}Mọi người đều giật mình sợ hãi,
+Dialogue: 0,0:00:08.12,0:00:09.47,Main,,0,0,0,,{\fad(80,80)}đồn rằng có bàn tay vô hình
+Dialogue: 0,0:00:09.47,0:00:11.03,Main,,0,0,0,,{\fad(80,80)}đứng sau chiếc ghế mỗi đêm mưa.
+Dialogue: 0,0:00:11.48,0:00:13.31,Main,,0,0,0,,{\fad(80,80)}Tối đó trời đổ cơn mưa bất chợt.
+Dialogue: 0,0:00:13.31,0:00:14.85,Main,,0,0,0,,{\fad(80,80)}Tôi vội chạy tới ngồi xuống
+Dialogue: 0,0:00:14.85,0:00:16.73,Main,,0,0,0,,{\fad(80,80)}chiếc ghế đá lạnh ngắt nghỉ chân.
+Dialogue: 0,0:00:17.18,0:00:18.94,Quote,,0,0,0,,{\fad(80,80)}Đột nhiên nghe tiếng tách nhỏ!
+Dialogue: 0,0:00:18.94,0:00:20.64,Main,,0,0,0,,{\fad(80,80)}Chiếc ô đỏ tự động bung rộng,
+Dialogue: 0,0:00:20.64,0:00:22.68,Quote,,0,0,0,,{\fad(80,80)}che kín những hạt\Nmưa trên đầu tôi!
+Dialogue: 0,0:00:23.18,0:00:24.25,Main,,0,0,0,,{\fad(80,80)}Tim tôi thót lại...
+Dialogue: 0,0:00:24.25,0:00:26.00,Main,,0,0,0,,{\fad(80,80)}Tôi từ từ quay người nhìn xuống
+Dialogue: 0,0:00:26.00,0:00:27.91,Main,,0,0,0,,{\fad(80,80)}phía sau gầm ghế xem ai vừa kéo ô.
+Dialogue: 0,0:00:28.41,0:00:29.97,Quote,,0,0,0,,{\fad(80,80)}Tôi vỡ òa ngạc nhiên!
+Dialogue: 0,0:00:29.97,0:00:31.91,Main,,0,0,0,,{\fad(80,80)}Không hề có hồn ma nào cả,
+Dialogue: 0,0:00:31.91,0:00:34.73,Quote,,0,0,0,,{\fad(80,80)}mà là chú chó nhỏ\Nđang ngậm dây kéo ô!
+Dialogue: 0,0:00:35.28,0:00:37.04,Main,,0,0,0,,{\fad(80,80)}Hóa ra trước đây, một ông lão
+Dialogue: 0,0:00:37.04,0:00:38.86,Main,,0,0,0,,{\fad(80,80)}hay ngồi đợi cháu ở ghế đá này
+Dialogue: 0,0:00:38.86,0:00:40.86,Main,,0,0,0,,{\fad(80,80)}đã dạy chú chó cách kéo dây mở ô.
+Dialogue: 0,0:00:41.36,0:00:43.08,Main,,0,0,0,,{\fad(80,80)}Dù ông lão không còn nữa...
+Dialogue: 0,0:00:43.08,0:00:45.07,Main,,0,0,0,,{\fad(80,80)}đêm mưa nào chú chó vẫn ra đây,
+Dialogue: 0,0:00:45.07,0:00:47.43,Main,,0,0,0,,{\fad(80,80)}bật ô che cho những\Nngười lạ mắc mưa.
+Dialogue: 0,0:00:47.93,0:00:49.79,Main,,0,0,0,,{\fad(80,80)}Tôi vội bế chú chó\Nướt lạnh lên ghế
+Dialogue: 0,0:00:49.79,0:00:51.64,Main,,0,0,0,,{\fad(80,80)}ngồi cùng mình dưới\Ntán ô đỏ ấm áp.
+Dialogue: 0,0:00:51.64,0:00:53.44,Main,,0,0,0,,{\fad(80,80)}Đuôi nó vẫy rối rít đầy hạnh phúc.
+Dialogue: 0,0:00:53.99,0:00:55.63,Main,,0,0,0,,{\fad(80,80)}Tình thương của người bạn nhỏ
+Dialogue: 0,0:00:55.63,0:00:57.22,Main,,0,0,0,,{\fad(80,80)}ấm hơn bất kỳ mái nhà nào...
+Dialogue: 0,0:00:57.22,0:00:59.08,Main,,0,0,0,,{\fad(80,80)}Bạn có muốn ôm chú chó này không?

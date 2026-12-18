@@ -1,0 +1,151 @@
+{
+  "episode": "EP018",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, ngọn hải đăng cách biển 50 cây số nhưng đêm nào cũng xoay đèn sáng rực",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 63.208,
+  "total_frames": 1517,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_lighthouse",
+      "t_start": 0.48,
+      "t_end": 5.69,
+      "dur": 5.21,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, trên ngọn đồi cỏ cách biển tận năm mươi cây số lại đứng sừng sững một ngọn hải đăng sọc đỏ trắng.",
+      "chunks": [
+        "Ở góc phố này, cách biển 50 cây số,",
+        "trên ngọn đồi lại đứng sừng sững",
+        "một ngọn hải đăng sọc đỏ trắng!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "inland_rumor",
+      "t_start": 6.14,
+      "t_end": 11.932,
+      "dur": 5.792,
+      "pause_after": 0.45,
+      "text": "Đêm nào luồng sáng vàng rực từ đỉnh tháp cũng quét vòng qua bầu trời. Ai cũng bật cười bảo làm gì có con tàu nào đi qua đất liền.",
+      "chunks": [
+        "Đêm nào luồng sáng vàng cũng xoay tròn.",
+        "Ai cũng cười bảo trên đất liền",
+        "làm gì có con tàu nào lạc lối!"
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_climbs",
+      "t_start": 12.382,
+      "t_end": 17.855,
+      "dur": 5.473,
+      "pause_after": 0.45,
+      "text": "Đêm sương mù dày đặc hôm đó, tò mò trước luồng sáng ấm áp ấy, tôi cầm đèn lồng men theo con dốc đá leo lên đỉnh đồi.",
+      "chunks": [
+        "Đêm sương mù dày đặc hôm ấy,",
+        "tôi men theo con dốc đá",
+        "leo thẳng lên đỉnh đồi hải đăng."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "lantern_room",
+      "t_start": 18.305,
+      "t_end": 23.589,
+      "dur": 5.284,
+      "pause_after": 0.5,
+      "text": "Đẩy cánh cửa gỗ bước lên phòng đèn, tôi thấy một chiếc đèn đồng xoay chậm rãi tỏa ra vầng sáng vàng rực xuyên màn sương.",
+      "chunks": [
+        "Bước lên phòng đèn trên đỉnh tháp,",
+        "chiếc đèn đồng khổng lồ xoay đều",
+        "tỏa luồng sáng vàng xuyên màn sương."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "twist_sailor",
+      "t_start": 24.089,
+      "t_end": 29.582,
+      "dur": 5.493,
+      "pause_after": 0.55,
+      "text": "Đứng cạnh ngọn đèn là bác thủy thủ già tóc bạc mặc áo len xanh, đang cẩn thận lau mặt kính rồi dõi mắt nhìn xuống chân đồi.",
+      "chunks": [
+        "Cạnh ngọn đèn là bác thủy thủ già",
+        "mặc áo len xanh, đang lau mặt kính",
+        "rồi dõi mắt nhìn xuống chân đồi."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "misty_trails",
+      "t_start": 30.132,
+      "t_end": 36.195,
+      "dur": 6.063,
+      "pause_after": 0.55,
+      "text": "Bác chỉ tay xuống những con đường mòn rừng tối mịt bên dưới — nơi từng tốp cô y tá trực đêm và các em nhỏ đang men theo ánh đèn bước về.",
+      "chunks": [
+        "Bác chỉ xuống con đường rừng tối mịt,",
+        "nơi các cô y tá trực đêm và học sinh",
+        "đang men theo luồng sáng bước về nhà!"
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "sailor_words",
+      "t_start": 36.745,
+      "t_end": 43.315,
+      "dur": 6.57,
+      "pause_after": 0.55,
+      "text": "Bác hiền hậu bảo: Không phải soi cho tàu ngoài biển đâu cháu. Con đường đồi này hay sương mù, ta giữ ngọn đèn để chẳng ai lạc lối về nhà.",
+      "chunks": [
+        "Bác mỉm cười hiền hậu bảo:",
+        "\"Đường đồi hay sương mù lắm cháu,\"",
+        "\"ta thắp đèn để ai cũng thấy lối về!\""
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "warm_waves",
+      "t_start": 43.865,
+      "t_end": 48.777,
+      "dur": 4.912,
+      "pause_after": 0.5,
+      "text": "Từ dưới con dốc mờ sương, ánh đèn pin của người đi đường khẽ chớp sáng hai nhịp như gửi lời cảm ơn lên đỉnh tháp.",
+      "chunks": [
+        "Từ dưới con dốc mờ sương,",
+        "ánh đèn pin người đi đường chớp sáng",
+        "như gửi lời cảm ơn lên đỉnh tháp."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "golden_beam",
+      "t_start": 49.277,
+      "t_end": 54.753,
+      "dur": 5.476,
+      "pause_after": 0.55,
+      "text": "Đứng bên cạnh bác thủy thủ già nhìn luồng sáng vàng quét ngang thung lũng, tôi thấy ngọn hải đăng giữa đất liền đẹp đến lạ thường.",
+      "chunks": [
+        "Nhìn luồng sáng vàng quét qua thung lũng,",
+        "tôi thấy ngọn hải đăng giữa đất liền",
+        "thật sự đẹp và ấm áp đến lạ."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 55.303,
+      "t_end": 61.101,
+      "dur": 5.798,
+      "pause_after": 2.1,
+      "text": "Ngọn hải đăng đâu nhất thiết phải đứng bên bờ biển, miễn là nó soi sáng đường về cho ai đó. Ai là ngọn hải đăng của cuộc đời bạn?",
+      "chunks": [
+        "Hải đăng chẳng cần đứng bên bờ biển,",
+        "miễn là soi sáng đường về nhà...",
+        "Ai là ngọn hải đăng của bạn?"
+      ]
+    }
+  ]
+}

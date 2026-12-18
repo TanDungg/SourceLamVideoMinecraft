@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.45,Main,,0,0,0,,{\fad(80,80)}Ở góc phố này, cứ đêm Giao thừa
+Dialogue: 0,0:00:02.45,0:00:04.74,Main,,0,0,0,,{\fad(80,80)}trăm chiếc đèn lồng\Nvàng lại bay lên
+Dialogue: 0,0:00:04.74,0:00:06.52,Quote,,0,0,0,,{\fad(80,80)}từ một căn gác mái bỏ trống!
+Dialogue: 0,0:00:06.97,0:00:08.77,Main,,0,0,0,,{\fad(80,80)}Cả thị trấn ngước nhìn kinh ngạc.
+Dialogue: 0,0:00:08.77,0:00:10.30,Main,,0,0,0,,{\fad(80,80)}Ai cũng tưởng ngôi nhà cũ ấy
+Dialogue: 0,0:00:10.30,0:00:12.22,Main,,0,0,0,,{\fad(80,80)}đã không còn người\Nở nhiều năm nay.
+Dialogue: 0,0:00:12.67,0:00:14.03,Main,,0,0,0,,{\fad(80,80)}Đêm nay, vì quá tò mò,
+Dialogue: 0,0:00:14.03,0:00:16.14,Main,,0,0,0,,{\fad(80,80)}tôi trèo lên cầu thang gỗ bên hông
+Dialogue: 0,0:00:16.14,0:00:18.31,Main,,0,0,0,,{\fad(80,80)}rồi ghé mắt nhìn\Nqua ô cửa gác mái.
+Dialogue: 0,0:00:18.76,0:00:20.30,Main,,0,0,0,,{\fad(80,80)}Căn phòng ngập tràn ánh nến ấm,
+Dialogue: 0,0:00:20.30,0:00:22.20,Main,,0,0,0,,{\fad(80,80)}chất đầy hàng chục\Nchiếc đèn lồng giấy
+Dialogue: 0,0:00:22.20,0:00:23.74,Quote,,0,0,0,,{\fad(80,80)}tinh xảo treo lơ lửng khắp nơi!
+Dialogue: 0,0:00:24.24,0:00:25.91,Main,,0,0,0,,{\fad(80,80)}Giữa phòng là một ông lão mù
+Dialogue: 0,0:00:25.91,0:00:28.00,Main,,0,0,0,,{\fad(80,80)}đeo kính râm tròn,\Nđôi tay khéo léo
+Dialogue: 0,0:00:28.00,0:00:30.27,Quote,,0,0,0,,{\fad(80,80)}đang buộc từng mảnh\Ngiấy vào đèn lồng!
+Dialogue: 0,0:00:30.82,0:00:32.54,Main,,0,0,0,,{\fad(80,80)}Suốt tháng 12, trẻ con trong phố
+Dialogue: 0,0:00:32.54,0:00:34.10,Main,,0,0,0,,{\fad(80,80)}hay lén viết điều ước năm mới
+Dialogue: 0,0:00:34.10,0:00:36.25,Main,,0,0,0,,{\fad(80,80)}thả vào chiếc giỏ mây\Ntrước cửa nhà ông.
+Dialogue: 0,0:00:36.75,0:00:38.34,Main,,0,0,0,,{\fad(80,80)}Ông mỉm cười hiền hậu bảo:
+Dialogue: 0,0:00:38.34,0:00:40.42,Quote,,0,0,0,,{\fad(80,80)}"Ta không nhìn thấy bầu trời nữa,"
+Dialogue: 0,0:00:40.42,0:00:42.92,Quote,,0,0,0,,{\fad(80,80)}"nhưng muốn ước mơ tụi\Nnhỏ bay thật cao!"
+Dialogue: 0,0:00:43.47,0:00:45.20,Main,,0,0,0,,{\fad(80,80)}Tôi khẽ bước vào\Nphụ ông mở cửa sổ,
+Dialogue: 0,0:00:45.20,0:00:46.93,Main,,0,0,0,,{\fad(80,80)}rồi cùng ông thả\Nchiếc đèn lồng lớn
+Dialogue: 0,0:00:46.93,0:00:48.51,Main,,0,0,0,,{\fad(80,80)}bay vút lên bầu trời đêm rực rỡ.
+Dialogue: 0,0:00:49.01,0:00:50.73,Main,,0,0,0,,{\fad(80,80)}Cả bầu trời bỗng bừng sáng rực rỡ
+Dialogue: 0,0:00:50.73,0:00:52.19,Main,,0,0,0,,{\fad(80,80)}như một dải ngân hà vàng ấm,
+Dialogue: 0,0:00:52.19,0:00:53.97,Main,,0,0,0,,{\fad(80,80)}chở trăm lời chúc bình an năm mới.
+Dialogue: 0,0:00:54.52,0:00:56.15,Main,,0,0,0,,{\fad(80,80)}Có người không thấy ánh sáng,
+Dialogue: 0,0:00:56.15,0:00:58.18,Main,,0,0,0,,{\fad(80,80)}nhưng lại thắp sáng\Ncho cả thế giới.
+Dialogue: 0,0:00:58.18,0:00:59.93,Main,,0,0,0,,{\fad(80,80)}Điều ước năm mới của bạn là gì?

@@ -1,0 +1,151 @@
+{
+  "episode": "EP006",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, tiệm bánh sáng đèn suốt đêm tuyết rơi nhưng 10 năm không bán cho ai",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 61.292,
+  "total_frames": 1471,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_bakery",
+      "t_start": 0.48,
+      "t_end": 6.444,
+      "dur": 5.964,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một tiệm bánh cũ luôn sáng đèn suốt đêm tuyết rơi, nhưng mười năm nay bà chủ chưa từng bán bánh cho bất kỳ ai.",
+      "chunks": [
+        "Ở góc phố này,",
+        "có tiệm bánh sáng đèn suốt đêm tuyết rơi,",
+        "nhưng 10 năm chưa từng bán cho ai!"
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "refuse_buyers",
+      "t_start": 6.894,
+      "t_end": 12.383,
+      "dur": 5.489,
+      "pause_after": 0.45,
+      "text": "Mỗi tối mùi bánh nướng thơm lừng khắp phố. Nhưng hễ ai đẩy cửa hỏi mua, bà cụ tóc bạc đều chỉ lắc đầu từ chối.",
+      "chunks": [
+        "Mỗi tối mùi bánh nướng thơm lừng phố.",
+        "Nhưng hễ ai đẩy cửa hỏi mua,",
+        "bà cụ tóc bạc đều lắc đầu từ chối."
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "rumor_peek",
+      "t_start": 12.833,
+      "t_end": 18.255,
+      "dur": 5.422,
+      "pause_after": 0.45,
+      "text": "Người ta đồn bà nướng bánh cho những vị khách vô hình. Đêm Giáng Sinh tuyết phủ trắng xóa, tôi nép bên khung kính rình xem.",
+      "chunks": [
+        "Người ta đồn bà nướng bánh cho khách vô hình.",
+        "Đêm Giáng Sinh tuyết rơi trắng xóa,",
+        "tôi nép bên khung kính rình xem."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "lights_out",
+      "t_start": 18.705,
+      "t_end": 24.861,
+      "dur": 6.156,
+      "pause_after": 0.5,
+      "text": "Đúng nửa đêm, đèn tiệm bỗng tắt phụt! Bà cụ lặng lẽ ôm chiếc giỏ mây to tướng, rón rén mở cửa sau bước vào con hẻm tối.",
+      "chunks": [
+        "Đúng nửa đêm, đèn tiệm tắt phụt!",
+        "Bà cụ ôm chiếc giỏ mây to tướng,",
+        "rón rén bước ra con hẻm tối đen."
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "follow_snow",
+      "t_start": 25.361,
+      "t_end": 29.308,
+      "dur": 3.947,
+      "pause_after": 0.5,
+      "text": "Tim tôi đập mạnh. Tôi lặng lẽ bám theo từng dấu chân in hằn trên lớp tuyết dày lạnh buốt.",
+      "chunks": [
+        "Tim tôi đập mạnh...",
+        "Tôi lặng lẽ bám theo từng dấu chân",
+        "in hằn trên lớp tuyết dày lạnh buốt."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_share",
+      "t_start": 29.808,
+      "t_end": 36.186,
+      "dur": 6.378,
+      "pause_after": 0.55,
+      "text": "Bà không hề giấu bánh đi đâu cả. Tới từng bậc thềm nơi những người vô gia cư đang co ro ngủ thiếp, bà nhẹ nhàng đặt một ổ bánh nóng hổi.",
+      "chunks": [
+        "Bà không hề giấu bánh đi đâu cả!",
+        "Tới từng bậc thềm lạnh giá,",
+        "bà đặt từng ổ bánh nóng cho người vô gia cư."
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "warm_note",
+      "t_start": 36.736,
+      "t_end": 41.945,
+      "dur": 5.209,
+      "pause_after": 0.5,
+      "text": "Bà còn khẽ đắp lại chiếc khăn len cũ cho cậu bé bán diêm đang run cầm cập, rồi mỉm cười rời đi không một tiếng động.",
+      "chunks": [
+        "Bà khẽ đắp lại khăn len cho cậu bé,",
+        "rồi lặng lẽ mỉm cười rời đi",
+        "không để lại một tiếng động nào."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "true_meaning",
+      "t_start": 42.445,
+      "t_end": 47.901,
+      "dur": 5.456,
+      "pause_after": 0.55,
+      "text": "Hóa ra tiệm bánh ấy không bán lấy tiền. Bà nướng bánh mỗi đêm chỉ để những người cô đơn nhất đêm đông không bao giờ phải đói bụng.",
+      "chunks": [
+        "Hóa ra tiệm bánh không bán lấy tiền!",
+        "Bà nướng bánh chỉ để người cô đơn đêm đông",
+        "không bao giờ phải ngủ với cái bụng đói."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_moved",
+      "t_start": 48.451,
+      "t_end": 52.695,
+      "dur": 4.244,
+      "pause_after": 0.55,
+      "text": "Nhìn bóng lưng nhỏ bé của bà dưới ánh đèn Giáng Sinh vàng ấm, sống mũi tôi bỗng thấy cay xè.",
+      "chunks": [
+        "Nhìn bóng lưng nhỏ bé của bà",
+        "dưới ánh đèn Giáng Sinh vàng ấm,",
+        "sống mũi tôi bỗng thấy cay xè."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 53.245,
+      "t_end": 59.13,
+      "dur": 5.885,
+      "pause_after": 2.15,
+      "text": "Có những cánh cửa đóng lại không phải vì ích kỷ, mà để giữ trọn hơi ấm cho người cần nhất. Đêm nay bạn muốn gửi lời chúc tới ai?",
+      "chunks": [
+        "Có những cánh cửa đóng lại không vì ích kỷ...",
+        "mà để giữ hơi ấm cho người cần nhất.",
+        "Đêm nay bạn muốn gửi lời chúc tới ai?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Anton,116,&H00FFFFFF,&H0000D7FF,&H00100E16,&H96000000,0,0,0,0,100,100,2,0,1,9,4,2,80,80,430,1
+Style: Quote,Anton,122,&H0062DEFF,&H00FFFFFF,&H00181008,&HA000000,0,0,0,0,100,100,2,0,1,10,5,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:02.67,Main,,0,0,0,,{\fad(80,80)}Ở thị trấn này, cứ\Nđúng 12 giờ đêm,
+Dialogue: 0,0:00:02.67,0:00:04.61,Main,,0,0,0,,{\fad(80,80)}trước tiệm giặt nhỏ lại hiện ra
+Dialogue: 0,0:00:04.61,0:00:06.79,Quote,,0,0,0,,{\fad(80,80)}một giá treo đầy\Nquần áo thơm phức!
+Dialogue: 0,0:00:07.24,0:00:09.25,Main,,0,0,0,,{\fad(80,80)}Áo khoác ấm, sơ mi là phẳng phiu,
+Dialogue: 0,0:00:09.25,0:00:11.01,Main,,0,0,0,,{\fad(80,80)}kẹp tấm biển gỗ viết nắn nót:
+Dialogue: 0,0:00:11.01,0:00:13.14,Quote,,0,0,0,,{\fad(80,80)}"Cứ tự nhiên lấy\Nnếu bạn đang cần."
+Dialogue: 0,0:00:13.59,0:00:15.47,Main,,0,0,0,,{\fad(80,80)}Sáng hôm sau giá áo lại biến mất.
+Dialogue: 0,0:00:15.47,0:00:17.24,Main,,0,0,0,,{\fad(80,80)}Tối hôm đó, tôi nép sau cột đèn
+Dialogue: 0,0:00:17.24,0:00:19.34,Main,,0,0,0,,{\fad(80,80)}kiên nhẫn chờ đúng\Nthời khắc nửa đêm.
+Dialogue: 0,0:00:19.79,0:00:21.95,Main,,0,0,0,,{\fad(80,80)}11 giờ 55, cửa tiệm giặt khẽ mở.
+Dialogue: 0,0:00:21.95,0:00:23.91,Main,,0,0,0,,{\fad(80,80)}Chú chủ tiệm đẩy chiếc giá gỗ
+Dialogue: 0,0:00:23.91,0:00:26.35,Main,,0,0,0,,{\fad(80,80)}treo đầy áo ấm ra\Ndưới ánh đèn vàng.
+Dialogue: 0,0:00:26.84,0:00:28.77,Quote,,0,0,0,,{\fad(80,80)}Bất ngờ thay! Từ hai đầu phố,
+Dialogue: 0,0:00:28.77,0:00:31.15,Main,,0,0,0,,{\fad(80,80)}mấy cô chú hàng xóm\Nlặng lẽ bước tới
+Dialogue: 0,0:00:31.15,0:00:33.48,Quote,,0,0,0,,{\fad(80,80)}treo thêm khăn len\Nvà áo khoác mới!
+Dialogue: 0,0:00:34.02,0:00:35.93,Main,,0,0,0,,{\fad(80,80)}Năm xưa lúc chú tay trắng lên phố,
+Dialogue: 0,0:00:35.93,0:00:38.06,Main,,0,0,0,,{\fad(80,80)}một người lạ đã tặng\Nchiếc sơ mi trắng
+Dialogue: 0,0:00:38.06,0:00:40.07,Main,,0,0,0,,{\fad(80,80)}giúp chú xin được\Nviệc làm đầu tiên.
+Dialogue: 0,0:00:40.62,0:00:42.58,Main,,0,0,0,,{\fad(80,80)}Đêm nào chú cũng giặt là sạch sẽ
+Dialogue: 0,0:00:42.58,0:00:44.97,Main,,0,0,0,,{\fad(80,80)}quần áo cả phố gửi\Ntặng, treo lúc khuya
+Dialogue: 0,0:00:44.97,0:00:47.24,Main,,0,0,0,,{\fad(80,80)}để ai cần cứ lấy mà\Nkhông ngại ngùng.
+Dialogue: 0,0:00:47.79,0:00:49.89,Main,,0,0,0,,{\fad(80,80)}Một anh công nhân ca đêm đi ngang
+Dialogue: 0,0:00:49.89,0:00:51.93,Main,,0,0,0,,{\fad(80,80)}chọn chiếc áo khoác ấm, cúi chào
+Dialogue: 0,0:00:51.93,0:00:54.03,Main,,0,0,0,,{\fad(80,80)}rồi bước tiếp vào đêm đầy tự tin.
+Dialogue: 0,0:00:54.53,0:00:56.55,Main,,0,0,0,,{\fad(80,80)}Lòng ấm rực, tôi\Ntreo thêm chiếc khăn
+Dialogue: 0,0:00:56.55,0:00:57.82,Main,,0,0,0,,{\fad(80,80)}lên giá gỗ rồi mỉm cười
+Dialogue: 0,0:00:57.82,0:00:59.52,Main,,0,0,0,,{\fad(80,80)}nhìn góc phố đêm thật bình yên.
+Dialogue: 0,0:01:00.07,0:01:02.25,Main,,0,0,0,,{\fad(80,80)}Tử tế đẹp nhất là\Nngười cho ẩn danh,
+Dialogue: 0,0:01:02.25,0:01:04.38,Main,,0,0,0,,{\fad(80,80)}còn người nhận giữ\Ntrọn tự trọng...
+Dialogue: 0,0:01:04.38,0:01:06.14,Main,,0,0,0,,{\fad(80,80)}Bạn có yêu góc phố này không?

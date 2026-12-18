@@ -1,0 +1,151 @@
+{
+  "episode": "EP016",
+  "channel": "Góc Phố Kỳ Lạ",
+  "title_vi": "Ở góc phố này, máy bán hàng hỏng điện 5 năm rồi nhưng ấn nút nào cũng rơi ra sữa nóng",
+  "voice": "piper:minhquang",
+  "fps": 24,
+  "total_sec": 62.458,
+  "total_frames": 1499,
+  "lines": [
+    {
+      "id": "L01",
+      "tag": "hook_vending",
+      "t_start": 0.48,
+      "t_end": 6.081,
+      "dur": 5.601,
+      "pause_after": 0.45,
+      "text": "Ở góc phố này, có một chiếc máy bán hàng tự động cũ kỹ đã đứt phích cắm suốt năm năm liền, màn hình lúc nào cũng tối đen.",
+      "chunks": [
+        "Ở góc phố này, có máy bán hàng cũ",
+        "đã đứt dây điện suốt 5 năm,",
+        "màn hình lúc nào cũng tối đen."
+      ]
+    },
+    {
+      "id": "L02",
+      "tag": "milk_rumor",
+      "t_start": 6.531,
+      "t_end": 12.094,
+      "dur": 5.563,
+      "pause_after": 0.45,
+      "text": "Kỳ lạ thay, cứ nửa đêm ai lạnh cóng đi ngang ấn đại một nút, từ khe máy lại lăn ra một chai sữa nóng hổi bốc khói!",
+      "chunks": [
+        "Kỳ lạ thay, cứ đêm khuya lạnh cóng",
+        "ai ấn đại một nút, khe máy lại rơi ra",
+        "một chai sữa nóng hổi bốc khói!"
+      ]
+    },
+    {
+      "id": "L03",
+      "tag": "boy_presses",
+      "t_start": 12.544,
+      "t_end": 18.185,
+      "dur": 5.641,
+      "pause_after": 0.45,
+      "text": "Tối gió mùa hôm đó tay tôi rét run. Quá tò mò, tôi tiến lại gần chiếc máy rỉ sét và bấm thử nút tròn màu đỏ.",
+      "chunks": [
+        "Tối gió mùa hôm đó tay tôi rét run.",
+        "Tôi tiến lại chiếc máy rỉ sét",
+        "và bấm thử nút tròn màu đỏ."
+      ]
+    },
+    {
+      "id": "L04",
+      "tag": "bottle_drops",
+      "t_start": 18.635,
+      "t_end": 23.593,
+      "dur": 4.958,
+      "pause_after": 0.5,
+      "text": "Lộc cộc! Chỉ hai giây sau, một chai sữa trắng ấm nóng nghi ngút khói lăn ra gọn gàng ngay trong khe nhận hàng.",
+      "chunks": [
+        "Lộc cộc! Chỉ hai giây sau,",
+        "một chai sữa ấm nghi ngút khói",
+        "lăn ra gọn gàng trong khe máy!"
+      ]
+    },
+    {
+      "id": "L05",
+      "tag": "peek_back",
+      "t_start": 24.093,
+      "t_end": 29.181,
+      "dur": 5.088,
+      "pause_after": 0.5,
+      "text": "Không tin vào mắt mình, tôi cầm đèn lồng rón rén vòng ra phía sau lưng chiếc máy bán hàng để kiểm tra dây điện.",
+      "chunks": [
+        "Tôi cầm đèn lồng rón rén",
+        "vòng ra phía sau chiếc máy cũ",
+        "để kiểm tra xem điện nối ở đâu."
+      ]
+    },
+    {
+      "id": "L06",
+      "tag": "twist_grandma",
+      "t_start": 29.681,
+      "t_end": 35.37,
+      "dur": 5.689,
+      "pause_after": 0.55,
+      "text": "Tôi sững người rưng rưng! Không hề có phép màu nào cả — lưng máy thông thẳng vào ô cửa gỗ nhỏ căn bếp của một bà cụ tóc bạc!",
+      "chunks": [
+        "Không hề có phép màu nào cả!",
+        "Lưng máy thông thẳng vào ô cửa bếp",
+        "của một bà cụ tóc bạc hiền hậu!"
+      ]
+    },
+    {
+      "id": "L07",
+      "tag": "warm_chute",
+      "t_start": 35.92,
+      "t_end": 41.472,
+      "dur": 5.552,
+      "pause_after": 0.5,
+      "text": "Bên cạnh chiếc nồi sữa đang sôi lăn tăn là một máng gỗ nhỏ nối thẳng ra khe máy, và bà vừa mỉm cười vẫy tay chào tôi.",
+      "chunks": [
+        "Cạnh nồi sữa đang sôi lăn tăn",
+        "là máng gỗ nhỏ nối ra khe máy,",
+        "bà cụ khẽ mỉm cười vẫy tay chào tôi."
+      ]
+    },
+    {
+      "id": "L08",
+      "tag": "why_grandma",
+      "t_start": 41.972,
+      "t_end": 47.891,
+      "dur": 5.919,
+      "pause_after": 0.55,
+      "text": "Hóa ra ngày trước ông cụ hay bán sữa đêm cho cô chú quét rác. Máy hỏng đã lâu, nhưng bà không nỡ để ai về nhà với bụng đói rét.",
+      "chunks": [
+        "Ngày trước ông cụ bán sữa đêm cho phố.",
+        "Máy hỏng đã lâu, nhưng bà không nỡ",
+        "để người đi đêm về nhà lạnh bụng."
+      ]
+    },
+    {
+      "id": "L09",
+      "tag": "boy_sips",
+      "t_start": 48.441,
+      "t_end": 53.919,
+      "dur": 5.478,
+      "pause_after": 0.55,
+      "text": "Tôi nâng chai sữa nóng thơm lừng cảm ơn bà cụ. Hơi ấm từ lòng bàn tay lan tỏa khiến cả con phố đêm như bừng sáng.",
+      "chunks": [
+        "Tôi nâng chai sữa ấm cảm ơn bà.",
+        "Hơi ấm lan tỏa khắp bàn tay",
+        "làm cả con phố đêm bừng sáng."
+      ]
+    },
+    {
+      "id": "L10",
+      "tag": "ending_cta",
+      "t_start": 54.469,
+      "t_end": 60.358,
+      "dur": 5.889,
+      "pause_after": 2.1,
+      "text": "Có những cỗ máy đã ngừng chạy từ lâu, nhưng trái tim đứng phía sau nó thì chưa từng ngừng đập. Đêm nay bạn đã uống gì ấm bụng chưa?",
+      "chunks": [
+        "Cỗ máy đã ngừng chạy từ lâu,",
+        "nhưng trái tim phía sau vẫn ấm mãi...",
+        "Đêm nay bạn có thấy ấm lòng không?"
+      ]
+    }
+  ]
+}
