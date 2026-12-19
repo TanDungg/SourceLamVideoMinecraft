@@ -50,3 +50,15 @@ Thumbs.db
 tmp_previews/
 Pip-An-Studio/output/
 Goc-Pho-Ky-La/*/voice_clips/
+Snack-Trouble/output/
+Snack-Trouble/episodes/*/voice_clips/
+Snack-Trouble/episodes/*/output/qc*/
+Snack-Trouble/episodes/*/output/*ContactSheet.jpg
+Snack-Trouble/episodes/*/output/preview-sheet.jpg
+Snack-Trouble/episodes/*/output/frame*.jpg
+Snack-Trouble/episodes/*/output/frame*.png
+
+# Keep shared reusable SFX library for Snack Trouble (3.88 MB)
+!Snack-Trouble/sfx/
+!Snack-Trouble/sfx/**
+!Snack-Trouble/sfx/**/*.wav

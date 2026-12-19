@@ -1,11 +1,13 @@
-# Studio Manager — Hệ thống quản lý đa nền tảng (2 kênh YouTube + Fanpage Facebook)
+# Studio Manager — Hệ thống quản lý đa nền tảng (3 kênh Voxel YouTube + Kênh nhạc Nấmm + Fanpage Facebook)
 
 ## 1. Danh sách kênh đã kết nối (YouTube Data API v3 + Analytics API)
 
 | Mã kênh (`--channel`) | Tên kênh | Handle | Channel ID | Định dạng & phong cách |
 | :--- | :--- | :--- | :--- | :--- |
-| `pip_an` | **Pip & An** | `@pipandan` | `UCp04yDxXTP59fls8IYVz2Yw` | Hoạt hình 3D voxel **không lời thoại**, chữa lành, 9:16 2K 24fps, mở rộng đa bối cảnh & đa nhân vật. Nguồn gốc trong `Pip-An-Studio/` (giữ nguyên `boot.cpp`, `opening.cpp`, `rain.cpp`). |
-| `goc_pho` | **Góc Phố Kỳ Lạ** | `@gocphokylavn` | `UCn0by-tGbyaDPT0NEDVyBxQ` | Hoạt hình 3D voxel kể chuyện kỳ lạ + **giọng Nam offline Piper (`minhquang.onnx`)** + phụ đề phông **Anton** + Plot Twist, 9:16 2K 24fps (Shorts/Reels 55–80s + ghép Tổng hợp YouTube). Tài sản trong `Goc-Pho-Ky-La/`. |
+| `pip_an` | **Pip & An** | `@pipandan` | `UCp04yDxXTP59fls8IYVz2Yw` | Hoạt hình 3D voxel **không lời thoại**, chữa lành, 9:16 2K 24fps, mở rộng đa bối cảnh & đa nhân vật. Nguồn gốc trong `Pip-An-Studio/`. |
+| `goc_pho` | **Góc Phố Kỳ Lạ** | `@gocphokylavn` | `UCn0by-tGbyaDPT0NEDVyBxQ` | Hoạt hình 3D voxel kể chuyện kỳ lạ + **giọng Nam offline Piper (`minhquang.onnx`)** + phụ đề phông **Anton** + Plot Twist, 9:16 2K 24fps. Tài sản trong `Goc-Pho-Ky-La/`. |
+| `snack_trouble` | **Snack Trouble** | `@snacktrouble2026` | `UC5DmU4BGLiZGHnCe9GTeGKQ` | Hoạt hình hài 3D voxel tiếng Anh (`32s`, `24fps`, `9:16`), 4 giọng nhân vật `edge-tts` (*Jax, Bruno, Maya, Marco*) đồng bộ khẩu hình `voice_envelope.h` + ảnh bìa chữ 3D Impact. Tài sản trong `Snack-Trouble/`. |
+| `namm` | **Nấmm Music** | *(tùy chọn kết nối OAuth)* | — | Kênh nhạc Suno AI & MV Lyric nằm tại `../SangTacNhac/` (chạy `python youtube_manager.py auth --channel namm` khi muốn đẩy video trực tiếp qua CLI). |
 
 ## 2. Bộ nhận diện & đa nền tảng Kênh 2 — Góc Phố Kỳ Lạ
 - **YouTube:** `@gocphokylavn` (`UCn0by-tGbyaDPT0NEDVyBxQ`)
@@ -29,6 +31,9 @@ python youtube_manager.py reply --channel goc_pho --comment-id <ID> --text "..."
 
 # Đăng video 2K + thumbnail (mặc định private hoặc hẹn lịch publish-at)
 python youtube_manager.py upload --channel goc_pho --video "..." --title "..." --description-file "..." --tags "..." --thumbnail "..." --privacy private
+
+# Đăng & hẹn lịch nhanh 1 tập Snack Trouble từ publish.json
+python youtube_manager.py upload-snack --slug the-campground-marshmallow-catapult --publish-at 2026-12-27T23:00:00Z
 ```
 
 ### Lệnh quản lý Fanpage Facebook — Trạm Phim (`facebook_manager.py`)
@@ -147,3 +152,26 @@ python facebook_manager.py reply --comment-id <ID> --text "..."
   - **Thành phẩm sẵn sàng:** `Goc-Pho-Ky-La/EP019/EP019-1440p.mp4` (`68,25s`, `1638f`, `1440×2560`, `72,45 MB`) + `Thumbnail_YT.jpg` (`1080×1920`) + `bgm.wav` / `sfx.wav` / `mix_full.wav` + `description_yt.txt` / `caption_fb.txt` / `upload_info.txt`.
 - **EP020 (Dự kiến: 14/01/2027 19:30 VN — Chưa đăng, chờ duyệt lên lịch):** *Ở góc phố này, cây cổ thụ khô héo mùa đông nào cũng tự nở hoa đủ màu... 🌸🌳*
   - **Thành phẩm sẵn sàng:** `Goc-Pho-Ky-La/EP020/EP020-1440p.mp4` (`67,25s`, `1614f`, `1440×2560`, `82,27 MB`) + `Thumbnail_YT.jpg` (`1080×1920`) + `bgm.wav` / `sfx.wav` / `mix_full.wav` + `description_yt.txt` / `caption_fb.txt` / `upload_info.txt`.
+
+### Kênh 3 — Snack Trouble (`@snacktrouble2026`) *(chu kỳ: **2 ngày đăng – nghỉ 1 ngày**, khung giờ **23:00 UTC / 06:00 sáng VN**)*
+- **EP001 (`the-tnt-cake-trap`):** *He Swapped the Cake Trap With a Brick… BIG Mistake! 🎂💥 | Snack Trouble* — ID `AMCwStwLpAM` (Đã đăng `2026-12-17T23:00:00Z`)
+- **EP002 (`the-magnet-cookie-jar`):** *He Used a GIANT MAGNET to Steal My Cookies… BIG Mistake! 🧲🍪 | Snack Trouble* — ID `3yZXuHNuafE` (Đã đăng `2026-12-18T23:00:00Z`)
+- **EP003 (`the-spring-pizza-box`):** *He Dodge-Tricked My Pizza Trap… Then Looked UP! 🍕💥 | Snack Trouble* — ID `P_69OM58x7g` (Lên lịch `2026-12-20T23:00:00Z`)
+- **EP004 (`the-popcorn-volcano`):** *He Cranked My Popcorn Machine to MAX… BIG Mistake! 🍿💥 | Snack Trouble* — ID `VwiHd_49XlE` (Lên lịch `2026-12-21T23:00:00Z`)
+- **EP005 (`the-drone-burger-heist`):** *He Used a DRONE to Steal My Burger… BIG Mistake! 🍔🚁 | Snack Trouble* — ID `7imJTYEqRgI` (Lên lịch `2026-12-23T23:00:00Z`)
+- **EP006 (`the-beach-ice-cream-heist`):** *He Stole a 5-Scoop Ice Cream on the Beach… BIG Mistake! 🍦🦀 | Snack Trouble* — ID `D3cAPDoioD8` (Lên lịch `2026-12-24T23:00:00Z`)
+- **EP007 (`the-cinema-snack-ninja`):** *He Used a GRABBER CLAW in a Movie Theater… BIG Mistake! 🎬🧀 | Snack Trouble* — ID `tmOt75q9oNc` (Lên lịch `2026-12-26T23:00:00Z`)
+- **13 tập đã render hoàn thiện (`*-Final.mp4` + Thumbnail + `publish.json`), sẵn sàng lên lịch tiếp (`upload-snack`):**
+  1. `the-campground-marshmallow-catapult` — *He Built a Marshmallow CATAPULT at Camp… BIG Mistake! 🔥🦝 | Snack Trouble*
+  2. `the-great-sausage-chase` — *That Cat Stole Chef Marco's Sausages... Until We Saw WHY 🥺🌭 | Snack Trouble*
+  3. `the-sky-high-burger-duel` — *He Used SPRINGS to Win the Burger Tower Duel... BIG Mistake! 🍔💥 | Snack Trouble*
+  4. `the-laser-snack-vault` — *He Built an "Unbeatable" Laser Vault... And Trapped HIMSELF! 🚨😂 | Snack Trouble*
+  5. `the-ghost-pepper-dare` — *He Ate a 1,000,000 Scoville Ghost Pepper... Wait For the Lake! 🌶️💨 | Snack Trouble*
+  6. `dont-drop-the-wedding-cake` — *"DO NOT Drop This $500 Wedding Cake!" ...Watch The High-Five! 🎂💀 | Snack Trouble*
+  7. `the-fishing-dock-lunch-tug` — *He Used My BURGER as Fishing Bait... Wait For What Bit! 🍔🐟 | Snack Trouble*
+  8. `the-skateboard-pizza-express` — *He Tried a Skateboard Pizza Launch Over a Foam Pit... Watch Who Caught It! 🛹🍕 | Snack Trouble*
+  9. `the-runaway-ice-cream-cart` — *He Kicked the Wheel Stopper on a Steep Hill... NO BRAKES! 🍦💨 | Snack Trouble*
+  10. `the-midnight-fridge-raid` — *He Snuck to the Fridge at 2 AM... Someone Was ALREADY Inside! 🥪🔦 | Snack Trouble*
+  11. `the-conveyor-sushi-roulette` — *He Stole Every Gold Sushi Plate... Until the WASABI Trap! 🍣🔥 | Snack Trouble*
+  12. `the-giant-bubblegum-balloon` — *He Chewed the WHOLE Pack of Turbo Bubblegum... Watch the Pigeon! 🫧🐦 | Snack Trouble*
+  13. `the-pool-floatie-snack-island` — *He Guarded His Nachos in the Middle of the Pool... Watch the Cat! 🏊‍♂️🧀 | Snack Trouble*

@@ -21,26 +21,76 @@ SCOPES = [
 ]
 
 CHANNELS = {
-    "pip_an": {"label": "Pip & An", "token": SECRETS_DIR / "token_pip_an.json"},
-    "goc_pho": {"label": "Góc Phố Kỳ Lạ", "token": SECRETS_DIR / "token_goc_pho.json"},
+    "pip_an": {
+        "label": "Pip & An",
+        "token": SECRETS_DIR / "token_pip_an.json",
+        "client_secret": CLIENT_SECRET_FILE,
+    },
+    "goc_pho": {
+        "label": "Góc Phố Kỳ Lạ",
+        "token": SECRETS_DIR / "token_goc_pho.json",
+        "client_secret": CLIENT_SECRET_FILE,
+    },
+    "snack_trouble": {
+        "label": "Snack Trouble",
+        "token": SECRETS_DIR / "token_snack_trouble.json",
+        "client_secret": SECRETS_DIR / "client_secret_snack_trouble.json",
+    },
+    "namm": {
+        "label": "Nấmm Music (SangTacNhac)",
+        "token": SECRETS_DIR / "token_namm.json",
+        "client_secret": CLIENT_SECRET_FILE,
+    },
 }
 
 
+def resolve_client_secret(channel_key: str) -> Path:
+    preferred = CHANNELS[channel_key]["client_secret"]
+    if preferred.exists():
+        return preferred
+    if CLIENT_SECRET_FILE.exists():
+        return CLIENT_SECRET_FILE
+    sys.exit(
+        f"Thiếu file OAuth Client JSON ({preferred} hoặc {CLIENT_SECRET_FILE}). "
+        "Hãy đặt client_secret.json vào thư mục secrets/."
+    )
+
+
+def save_token_compat(token_path: Path, creds: Credentials):
+    out_data = json.loads(creds.to_json())
+    if out_data.get("token"):
+        out_data["access_token"] = out_data["token"]
+    if creds.expiry:
+        exp_dt = creds.expiry if creds.expiry.tzinfo else creds.expiry.replace(tzinfo=dt.timezone.utc)
+        out_data["expires_at"] = int(exp_dt.timestamp() * 1000)
+    token_path.write_text(json.dumps(out_data, indent=2) + "\n", encoding="utf-8")
+
+
 def get_credentials(channel_key: str, force_reauth: bool = False) -> Credentials:
-    if not CLIENT_SECRET_FILE.exists():
-        sys.exit(
-            f"Thiếu file {CLIENT_SECRET_FILE}. Hãy tải OAuth Desktop JSON từ Google Cloud và đổi tên thành client_secret.json."
-        )
+    cs_file = resolve_client_secret(channel_key)
     token_path = CHANNELS[channel_key]["token"]
     creds = None
+
     if token_path.exists() and not force_reauth:
-        creds = Credentials.from_authorized_user_file(str(token_path), SCOPES)
+        tdata = json.loads(token_path.read_text(encoding="utf-8"))
+        raw_cs = json.loads(cs_file.read_text(encoding="utf-8"))
+        cs_cfg = raw_cs.get("installed") or raw_cs.get("web") or {}
+        info = dict(tdata)
+        if "token" not in info and "access_token" in info:
+            info["token"] = info["access_token"]
+        info.setdefault("client_id", cs_cfg.get("client_id"))
+        info.setdefault("client_secret", cs_cfg.get("client_secret"))
+        info.setdefault("token_uri", cs_cfg.get("token_uri", "https://oauth2.googleapis.com/token"))
+        granted_scopes = info.get("scopes") or (
+            info["scope"].split() if isinstance(info.get("scope"), str) and info.get("scope") else None
+        )
+        creds = Credentials.from_authorized_user_info(info, scopes=granted_scopes)
 
     if not creds or not creds.valid:
-        if creds and creds.expired and creds.refresh_token and not force_reauth:
+        if creds and creds.refresh_token and not force_reauth:
             creds.refresh(Request())
         else:
-            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET_FILE), SCOPES)
+            flow = InstalledAppFlow.from_client_secrets_file(str(cs_file), SCOPES)
             print(f"\n>>> Đang mở trình duyệt để cấp quyền cho kênh: {CHANNELS[channel_key]['label']} ({channel_key})")
             print(">>> Hãy đăng nhập đúng tài khoản & chọn đúng kênh YouTube tương ứng!\n", flush=True)
             creds = flow.run_local_server(
@@ -48,7 +98,7 @@ def get_credentials(channel_key: str, force_reauth: bool = False) -> Credentials
                 prompt="select_account consent",
                 access_type="offline",
             )
-        token_path.write_text(creds.to_json(), encoding="utf-8")
+        save_token_compat(token_path, creds)
     return creds
 
 
@@ -103,7 +153,10 @@ def cmd_status(args):
     targets = list(CHANNELS.keys()) if args.channel == "all" else [args.channel]
     for k in targets:
         if not CHANNELS[k]["token"].exists():
-            print(f"=== {CHANNELS[k]['label']} ({k}) === CHƯA KẾT NỐI (chạy lệnh: python youtube_manager.py auth --channel {k})")
+            print(
+                f"=== {CHANNELS[k]['label']} ({k}) === CHƯA KẾT NỐI "
+                f"(chạy lệnh: python youtube_manager.py auth --channel {k})"
+            )
             continue
         yt, _ = build_clients(k)
         show_status(k, yt)
@@ -165,6 +218,62 @@ def cmd_reply(args):
     print(f"Đã trả lời bình luận thành công! Reply ID: {resp['id']}")
 
 
+def _upload_video_with_thumb(
+    yt,
+    channel_label: str,
+    video_path: Path,
+    title: str,
+    description: str,
+    tags: list[str],
+    category_id: str,
+    lang: str,
+    privacy: str,
+    publish_at: str,
+    made_for_kids: bool,
+    thumbnail_path: Path | None,
+) -> dict:
+    status_body = {
+        "privacyStatus": "private" if publish_at else privacy,
+        "selfDeclaredMadeForKids": made_for_kids,
+    }
+    if publish_at:
+        status_body["publishAt"] = publish_at
+
+    body = {
+        "snippet": {
+            "title": title,
+            "description": description,
+            "tags": tags,
+            "categoryId": str(category_id),
+            "defaultLanguage": lang,
+            "defaultAudioLanguage": lang,
+        },
+        "status": status_body,
+    }
+
+    media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    print(f"Đang tải lên '{video_path.name}' vào kênh {channel_label}...")
+    response = None
+    while response is None:
+        status, response = req.next_chunk()
+        if status:
+            print(f"  Tiến độ: {int(status.progress() * 100)}%", flush=True)
+    vid_id = response["id"]
+    print(f"Upload thành công! Video ID: {vid_id} | https://youtu.be/{vid_id}")
+    print("Status trả về:", json.dumps(response.get("status", {}), ensure_ascii=False))
+
+    if thumbnail_path and thumbnail_path.exists():
+        try:
+            mime = "image/jpeg" if thumbnail_path.suffix.lower() in (".jpg", ".jpeg") else "image/png"
+            yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(thumbnail_path), mimetype=mime)).execute()
+            print(f"Đã gắn Thumbnail: {thumbnail_path.name}")
+        except Exception as e:
+            print(f"Lưu ý: Không gắn được Thumbnail qua API: {e}")
+
+    return response
+
+
 def cmd_upload(args):
     yt, _ = build_clients(args.channel)
     video_path = Path(args.video)
@@ -176,44 +285,63 @@ def cmd_upload(args):
         desc = Path(args.description_file).read_text(encoding="utf-8")
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()] if args.tags else []
-    status_body = {
-        "privacyStatus": "private" if args.publish_at else args.privacy,
-        "selfDeclaredMadeForKids": args.made_for_kids,
+    thumb = Path(args.thumbnail) if args.thumbnail else None
+    _upload_video_with_thumb(
+        yt=yt,
+        channel_label=CHANNELS[args.channel]["label"],
+        video_path=video_path,
+        title=args.title,
+        description=desc,
+        tags=tags,
+        category_id=str(args.category),
+        lang=args.lang,
+        privacy=args.privacy,
+        publish_at=args.publish_at,
+        made_for_kids=args.made_for_kids,
+        thumbnail_path=thumb,
+    )
+
+
+def cmd_upload_snack(args):
+    out_dir = BASE_DIR / "Snack-Trouble" / "episodes" / args.slug / "output"
+    pub_file = out_dir / "publish.json"
+    if not pub_file.exists():
+        sys.exit(f"Không tìm thấy {pub_file}")
+    pub = json.loads(pub_file.read_text(encoding="utf-8"))
+    video_path = (out_dir / pub["videoFile"]).resolve()
+    thumb_path = (out_dir / pub["thumbnailFile"]).resolve()
+    if not video_path.exists():
+        sys.exit(f"Thiếu file video: {video_path}")
+    if not thumb_path.exists():
+        sys.exit(f"Thiếu file thumbnail: {thumb_path}")
+
+    yt, _ = build_clients("snack_trouble")
+    resp = _upload_video_with_thumb(
+        yt=yt,
+        channel_label=CHANNELS["snack_trouble"]["label"],
+        video_path=video_path,
+        title=pub["title"],
+        description=pub.get("description", ""),
+        tags=pub.get("tags", []),
+        category_id=str(pub.get("categoryId", "23")),
+        lang="en-US",
+        privacy="private",
+        publish_at=args.publish_at,
+        made_for_kids=False,
+        thumbnail_path=thumb_path,
+    )
+    vid_id = resp["id"]
+    result = {
+        "slug": args.slug,
+        "videoId": vid_id,
+        "title": pub["title"],
+        "privacyStatus": resp.get("status", {}).get("privacyStatus", "private"),
+        "publishAt": resp.get("status", {}).get("publishAt") or args.publish_at,
+        "studioUrl": f"https://studio.youtube.com/video/{vid_id}/edit",
+        "shortsUrl": f"https://youtube.com/shorts/{vid_id}",
     }
-    if args.publish_at:
-        status_body["publishAt"] = args.publish_at
-
-    body = {
-        "snippet": {
-            "title": args.title,
-            "description": desc,
-            "tags": tags,
-            "categoryId": str(args.category),
-            "defaultLanguage": args.lang,
-        },
-        "status": status_body,
-    }
-
-    media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
-    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
-    print(f"Đang tải lên '{video_path.name}' vào kênh {CHANNELS[args.channel]['label']}...")
-    response = None
-    while response is None:
-        status, response = req.next_chunk()
-        if status:
-            print(f"  Tiến độ: {int(status.progress() * 100)}%", flush=True)
-    vid_id = response["id"]
-    print(f"Upload thành công! Video ID: {vid_id} | https://youtu.be/{vid_id}")
-    print("Status trả về:", json.dumps(response.get("status", {}), ensure_ascii=False))
-
-    if args.thumbnail:
-        thumb = Path(args.thumbnail)
-        if thumb.exists():
-            try:
-                yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(thumb))).execute()
-                print(f"Đã gắn Thumbnail: {thumb.name}")
-            except Exception as e:
-                print(f"Lưu ý: Không gắn được Thumbnail qua API (thường do kênh mới chưa xác minh SĐT hoặc giới hạn Shorts): {e}")
+    (out_dir / "upload_result.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Đã lưu kết quả vào {out_dir / 'upload_result.json'}")
 
 
 def cmd_set_thumbnail(args):
@@ -229,7 +357,7 @@ def cmd_set_thumbnail(args):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Quản lý 2 kênh YouTube (Pip & An / Góc Phố Kỳ Lạ)")
+    p = argparse.ArgumentParser(description="Quản lý đa kênh YouTube (Pip & An / Góc Phố Kỳ Lạ / Snack Trouble / Nấmm)")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     p_auth = sub.add_parser("auth", help="Đăng nhập & cấp quyền OAuth cho 1 kênh")
@@ -256,7 +384,7 @@ def main():
     p_rp.add_argument("--text", required=True)
     p_rp.set_defaults(func=cmd_reply)
 
-    p_up = sub.add_parser("upload", help="Đăng video MP4 lên kênh")
+    p_up = sub.add_parser("upload", help="Đăng video MP4 lên kênh bất kỳ")
     p_up.add_argument("--channel", choices=list(CHANNELS.keys()), required=True)
     p_up.add_argument("--video", required=True)
     p_up.add_argument("--title", required=True)
@@ -264,12 +392,17 @@ def main():
     p_up.add_argument("--description-file", default="")
     p_up.add_argument("--tags", default="")
     p_up.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
-    p_up.add_argument("--publish-at", default="", help="ISO-8601 UTC, vd: 2026-12-20T12:00:00Z")
+    p_up.add_argument("--publish-at", default="", help="ISO-8601 UTC, vd: 2026-12-27T23:00:00Z")
     p_up.add_argument("--thumbnail", default="")
-    p_up.add_argument("--category", type=int, default=1, help="1 = Film & Animation")
+    p_up.add_argument("--category", type=int, default=1, help="1 = Film & Animation, 23 = Comedy")
     p_up.add_argument("--lang", default="vi")
     p_up.add_argument("--made-for-kids", action="store_true")
     p_up.set_defaults(func=cmd_upload)
+
+    p_us = sub.add_parser("upload-snack", help="Đăng & hẹn lịch nhanh 1 tập Snack Trouble theo publish.json")
+    p_us.add_argument("--slug", required=True, help="Tên thư mục tập trong Snack-Trouble/episodes/<slug>")
+    p_us.add_argument("--publish-at", required=True, help="ISO-8601 UTC, vd: 2026-12-27T23:00:00Z")
+    p_us.set_defaults(func=cmd_upload_snack)
 
     p_th = sub.add_parser("set-thumbnail", help="Cập nhật thumbnail cho video đã tải lên")
     p_th.add_argument("--channel", choices=list(CHANNELS.keys()), required=True)

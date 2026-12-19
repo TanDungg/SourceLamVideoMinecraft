@@ -1,11 +1,12 @@
-# Pip & An Studio + Góc Phố Kỳ Lạ — Hệ thống Sản xuất Hoạt hình 3D Micro-Voxel Tự động
+# Pip & An + Góc Phố Kỳ Lạ + Snack Trouble — Hệ thống Sản xuất Hoạt hình 3D Micro-Voxel Tự động
 
-Kho mã nguồn hoàn chỉnh để biên dịch, render hoạt hình 3D Micro-Voxel chuẩn **2K dọc (`1440×2560`, 24fps, 9:16)**, tổng hợp giọng đọc tiếng Việt offline, phối nhạc/SFX tách kênh, kiểm định QA và tự động quản lý đăng/lên lịch cho **2 kênh YouTube + Fanpage Facebook**:
+Kho mã nguồn hoàn chỉnh để biên dịch, render hoạt hình 3D Micro-Voxel chuẩn **9:16 dọc (24fps)**, tổng hợp giọng đọc tiếng Việt & tiếng Anh, đồng bộ khẩu hình, phối nhạc/SFX tách kênh, kiểm định QA và tự động quản lý đăng/lên lịch cho **3 kênh YouTube + Fanpage Facebook**:
 
 | Kênh | Handle / Nền tảng | Phong cách & đặc trưng | Kho tập hiện có |
 | :--- | :--- | :--- | :--- |
 | **Kênh 1 — Pip & An** | YouTube `@pipandan` | Hoạt hình 3D Micro-Voxel **không lời thoại**, chữa lành, 42 giây, 2K 24fps, ảnh bìa Micro-Voxel không chữ | `EP001 → EP015` *(gốc `boot.cpp`, `opening.cpp`, `rain.cpp` + `EP003–EP015`)* |
 | **Kênh 2 — Góc Phố Kỳ Lạ** | YouTube `@gocphokylavn` & Facebook Page **Góc Phố Kỳ Lạ** | Kể chuyện kỳ lạ + **Plot Twist chữa lành**, giọng Nam offline **Piper (`minhquang.onnx`)**, phụ đề phông **Anton**, nhạc/SFX tách kênh, ảnh bìa 3D Pixar có chữ vòm tiếng Việt | `EP001 → EP020` |
+| **Kênh 3 — Snack Trouble** | YouTube `@snacktrouble2026` | Hoạt hình hài 3D Voxel tiếng Anh, 32 giây, 4 giọng `edge-tts` (*Jax, Bruno, Maya, Marco*) đồng bộ khẩu hình `voice_envelope.h`, ảnh bìa chữ 3D Impact | `20 tập` trong `Snack-Trouble/episodes/` *(7 tập đã hẹn lịch + 13 tập sẵn sàng đăng)* |
 
 > **Lưu ý về dung lượng & bảo mật trên Git:**
 > Kho Git này chỉ lưu **mã nguồn (`.cpp`, `.py`), kịch bản/phụ đề (`.ass`, `.json`, `.txt`), phông chữ (`.ttf`), ảnh bìa (`Thumbnail_YT.jpg`) và bộ nhận diện kênh**.
@@ -40,10 +41,18 @@ SourceLamVideoMinecraft/
 │   ├── voices/               # Đã có sẵn config.json (chạy download_voice.py để tải minhquang.onnx)
 │   ├── Avatar.png, Banner.png, Banner_FB.png
 │   └── EP001/ .. EP020/      # Mã nguồn C++, build_ep0XX.py, subtitles.ass, timeline.json, Thumbnail_YT.jpg...
+├── Snack-Trouble/            # Kênh 3
+│   ├── engine/ & assets/     # Engine C++ voxel_core.hpp, nhân vật, đạo cụ & bối cảnh dùng chung
+│   ├── sfx/                  # Thư viện 12 file hiệu ứng âm thanh gốc đóng gói nội bộ
+│   ├── tools/                # ep_audio_lib.py (edge-tts + lip-sync envelope) & make_thumb.py
+│   ├── studio.py             # CLI tự động build audio -> compile C++ -> render MP4 9:16
+│   └── episodes/             # 20 tập (scene.cpp, audio.py, output/publish.json & Thumbnail)
 └── secrets/                  # (KHÔNG nằm trên Git — tạo mới hoặc chép thủ công từ máy cũ)
     ├── client_secret.json
+    ├── client_secret_snack_trouble.json
     ├── token_pip_an.json
     ├── token_goc_pho.json
+    ├── token_snack_trouble.json
     └── facebook_config.json
 ```
 
@@ -197,6 +206,27 @@ Vì file `.wav` và `.mp4` không lưu trên Git, mỗi khi bạn muốn xuất 
 4. **Chạy kiểm định QA tự động (kiểm tra độ phân giải, số khung hình, âm thanh AAC 48kHz, ảnh bìa & xuất dải kiểm tra phụ đề):**
    ```powershell
    python tools/qa_gocpho.py EP016 EP017 EP018 EP019 EP020
+   ```
+
+---
+
+### C. Kênh 3 — **Snack Trouble** (`32s`, 24fps, 4 giọng tiếng Anh `edge-tts` + đồng bộ khẩu hình)
+
+1. **Tự động tổng hợp thoại `edge-tts`, khẩu hình `voice_envelope.h`, biên dịch `scene.cpp` & render video hoàn chỉnh bằng 1 lệnh duy nhất:**
+   ```powershell
+   python Snack-Trouble/studio.py the-campground-marshmallow-catapult --width 1080 --threads 12 --full --out Snack-Trouble-The-Campground-Marshmallow-Catapult-Final.mp4
+   ```
+2. **Tạo ảnh bìa chữ 3D Impact `1080×1920` từ khung hình cao trào:**
+   ```powershell
+   python Snack-Trouble/tools/make_thumb.py `
+     "Snack-Trouble/episodes/the-campground-marshmallow-catapult/output/Snack-Trouble-The-Campground-Marshmallow-Catapult-Final.mp4" `
+     18.5 `
+     "Snack-Trouble/episodes/the-campground-marshmallow-catapult/output/Snack-Trouble-The-Campground-Marshmallow-Catapult-Thumbnail.jpg" `
+     "MARSHMALLOW" "CATAPULT?!"
+   ```
+3. **Đăng & hẹn lịch tự động lên kênh `@snacktrouble2026`:**
+   ```powershell
+   python youtube_manager.py upload-snack --slug the-campground-marshmallow-catapult --publish-at 2026-12-27T23:00:00Z
    ```
 
 ---
