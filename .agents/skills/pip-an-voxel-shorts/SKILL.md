@@ -30,4 +30,4 @@ description: >-
    - Chạy kiểm định tự động: `python tools/qa_pipan.py EP0XX`.
 4. **Ảnh bìa & Metadata:**
    - Xuất `Thumbnail_YT.jpg` (`1080×1920`) từ khung hình đắt giá nhất, **100% Micro-Voxel đồng bộ với video, tuyệt đối KHÔNG chèn chữ và KHÔNG gắn mã số tập**.
-   - Soạn `description_yt.txt` và `upload_info.txt` bằng tiếng Anh chuẩn quốc tế. Khung giờ hẹn lịch chuẩn: `18:00 UTC` (`01:00 VN`), chu kỳ **2 ngày đăng – nghỉ 1 ngày** qua `Voxel-Studio/youtube_manager.py --channel pip_an`.
+   - Soạn `description_yt.txt` và `upload_info.txt` bằng tiếng Anh chuẩn quốc tế. Khung giờ hẹn lịch chuẩn: `22:00 UTC` (`05:00 VN`), chu kỳ **2 ngày đăng – nghỉ 1 ngày** qua `Voxel-Studio/youtube_manager.py --channel pip_an`.

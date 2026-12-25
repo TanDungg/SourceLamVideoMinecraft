@@ -1,0 +1,19 @@
+{
+  "channel": "pip_an",
+  "key": "EP012",
+  "videoId": "12lDJO41vJY",
+  "title": "The Puppy Who Stopped a Little Train for Ducklings 🚂🦆 | Pip & An",
+  "privacyStatus": "private",
+  "publishAt": "2027-01-02T22:00:00Z",
+  "studioUrl": "https://studio.youtube.com/video/12lDJO41vJY/edit",
+  "shortsUrl": "https://youtube.com/shorts/12lDJO41vJY",
+  "thumbnailSet": true,
+  "thumbnailSize": {
+    "default": "120x90",
+    "medium": "320x180",
+    "high": "480x360",
+    "standard": "640x480",
+    "maxres": "1280x720",
+    "qhd": "2560x1440"
+  }
+}

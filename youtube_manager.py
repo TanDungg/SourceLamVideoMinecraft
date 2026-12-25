@@ -41,6 +41,11 @@ CHANNELS = {
         "token": SECRETS_DIR / "token_namm.json",
         "client_secret": CLIENT_SECRET_FILE,
     },
+    "remix": {
+        "label": "Kênh 5 (Short Remix)",
+        "token": SECRETS_DIR / "token_remix.json",
+        "client_secret": CLIENT_SECRET_FILE,
+    },
 }
 
 
@@ -356,6 +361,35 @@ def cmd_set_thumbnail(args):
         print(f"  {k}: {v.get('width')}x{v.get('height')}")
 
 
+def cmd_reschedule(args):
+    yt, _ = build_clients(args.channel)
+    resp = yt.videos().list(part="snippet,status", id=args.video_id).execute()
+    items = resp.get("items", [])
+    if not items:
+        sys.exit(f"Không tìm thấy video ID={args.video_id} trên kênh {args.channel}")
+    item = items[0]
+    title = item["snippet"].get("title", "")
+    cur_status = item.get("status", {})
+    if cur_status.get("privacyStatus") != "private":
+        sys.exit(
+            f"Video ID={args.video_id} ({title}) hiện đang ở chế độ '{cur_status.get('privacyStatus')}', "
+            "chỉ hỗ trợ đổi lịch cho video 'private'."
+        )
+    old_pub = cur_status.get("publishAt") or "(chưa hẹn lịch)"
+    status_body = {
+        "privacyStatus": "private",
+        "publishAt": args.publish_at,
+    }
+    for key in ("selfDeclaredMadeForKids", "embeddable", "license", "publicStatsViewable"):
+        if key in cur_status:
+            status_body[key] = cur_status[key]
+
+    upd = yt.videos().update(part="status", body={"id": args.video_id, "status": status_body}).execute()
+    new_pub = upd.get("status", {}).get("publishAt", args.publish_at)
+    print(f"Đã đổi lịch Video ID={args.video_id} | {title}")
+    print(f"  publishAt: {old_pub} -> {new_pub}")
+
+
 def main():
     p = argparse.ArgumentParser(description="Quản lý đa kênh YouTube (Pip & An / Góc Phố Kỳ Lạ / Snack Trouble / Nấmm)")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -409,6 +443,12 @@ def main():
     p_th.add_argument("--video-id", required=True)
     p_th.add_argument("--thumbnail", required=True)
     p_th.set_defaults(func=cmd_set_thumbnail)
+
+    p_rs = sub.add_parser("reschedule", help="Đổi thời gian hẹn lịch đăng (publishAt) cho video private")
+    p_rs.add_argument("--channel", choices=list(CHANNELS.keys()), required=True)
+    p_rs.add_argument("--video-id", required=True)
+    p_rs.add_argument("--publish-at", required=True, help="ISO-8601 UTC, vd: 2026-12-21T22:00:00Z")
+    p_rs.set_defaults(func=cmd_reschedule)
 
     args = p.parse_args()
     args.func(args)

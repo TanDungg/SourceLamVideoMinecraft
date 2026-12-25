@@ -26,4 +26,4 @@ description: >-
 - Kiểm tra nhanh 12 khung hình bằng `python tools/make_keyframes.py EP0XX` trước khi render.
 - Chỉ xuất **1 bản Master 2K duy nhất (`1440×2560`, 24fps)**: `EP0XX-1440p.mp4` (cờ `g++ -std=gnu++17 -w -O3 -ffast-math -fopenmp`, cấm `-march=native`).
 - Chạy QA tự động: `python tools/qa_gocpho.py EP0XX`.
-- Lên lịch đồng bộ theo chu kỳ **2 ngày đăng – nghỉ 1 ngày** lúc **`19:30 VN` (`12:30 UTC`)** cho cả YouTube (`youtube_manager.py --channel goc_pho`) và Fanpage Facebook (`facebook_manager.py` / `caption_fb.txt`), cập nhật đầy đủ Video ID vào `STUDIO_MANAGER.md`.
+- Lên lịch đồng bộ theo chu kỳ **2 ngày đăng – nghỉ 1 ngày** lúc **`10:00 VN` (`03:00 UTC`)** cho cả YouTube (`youtube_manager.py --channel goc_pho`) và Fanpage Facebook (`facebook_manager.py` / `caption_fb.txt`), cập nhật đầy đủ Video ID vào `STUDIO_MANAGER.md`.
